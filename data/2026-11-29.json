@@ -570,7 +570,7 @@
         },
         {
           "id": "X1",
-          "headline_md": "**St. Peters**: rain all day (100%), high near **49°** then falling to about 45° this afternoon, low around **29°** tonight",
+          "headline_md": "**St. Peters**: rain through the afternoon (100% chance), high near **49°** then falling to about 45° this afternoon, low around **29°** tonight",
           "summary_md": "North winds 6–21 mph with gusts to 40, then clearing tonight; the Wind Advisory (X3) is the only active alert.",
           "source": {
             "name": "NWS",
@@ -581,7 +581,7 @@
         },
         {
           "id": "X2",
-          "headline_md": "**Berkeley**: rain all day (100%), high near **50°** then falling to about 44° this afternoon, low around **31°** tonight",
+          "headline_md": "**Berkeley**: rain through the afternoon (100% chance), high near **50°** then falling to about 44° this afternoon, low around **31°** tonight",
           "summary_md": "Gusts to 40 mph and a slight chance of rain before 7 PM CT; the Wind Advisory (X3) is the only active alert.",
           "source": {
             "name": "NWS",
