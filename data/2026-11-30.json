@@ -1,0 +1,626 @@
+{
+ "date": "2026-11-30",
+ "title": "Morning Brief - Prem",
+ "intro_md": "Type \"more on G3\" (or any code) here, or tap More info on the brief page and paste the request here, and I'll dig into it.",
+ "sections": [
+  {
+   "id": "world",
+   "title": "World",
+   "icon": "🌍",
+   "body_md": null,
+   "items": [
+    {
+     "id": "W1",
+     "headline_md": "Update: **Spain's conservative People's Party won Sunday's snap election** and, with the far-right **Vox**, has enough seats to govern",
+     "summary_md": "With over 98% counted, the PP had 133 seats, the Socialists 115 and Vox 52; Pedro Sánchez conceded after eight years in power.",
+     "source": {
+      "name": "One Turn",
+      "url": "https://oneturn.news/day/2026-11-30/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "W2",
+     "headline_md": "Update: **Iran says a third oil tanker hit a mine in the Strait of Hormuz**, and the US says it destroyed an Iranian boat trying to lay mines",
+     "summary_md": "Iran blamed \"misleading assurances\" from the US; shipping through the strait remains below prewar levels.",
+     "source": {
+      "name": "One Turn",
+      "url": "https://oneturn.news/day/2026-11-30/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "W3",
+     "headline_md": "**Rodrigo Duterte's drug-war trial opens at the ICC** in The Hague",
+     "summary_md": "The 81-year-old former Philippine president faces crimes against humanity charges and would be the first former head of state convicted by the court.",
+     "source": {
+      "name": "One Turn",
+      "url": "https://oneturn.news/day/2026-11-30/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "W4",
+     "headline_md": "**The Houthis and the Saudi-led coalition traded strikes**, and **Pakistan is sending troops** to Saudi Arabia",
+     "summary_md": "The Houthis said they hit Saudi gas sites and Jeddah's port; the coalition struck the Houthi-held port of Ras Isa.",
+     "source": {
+      "name": "One Turn",
+      "url": "https://oneturn.news/day/2026-11-30/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "W5",
+     "headline_md": "**Ebola has killed 6,025 people in DR Congo**, its largest outbreak on record",
+     "summary_md": "Trials of two experimental vaccines are due to start Monday in the east of the country.",
+     "source": {
+      "name": "One Turn",
+      "url": "https://oneturn.news/day/2026-11-30/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "W6",
+     "headline_md": "**A magnitude 7.5 earthquake struck near Alaska's Aleutian Islands** Sunday, prompting US tsunami warnings",
+     "summary_md": "A magnitude 7.4 quake was also reported off Russia's Kamchatka Peninsula.",
+     "source": {
+      "name": "One Turn",
+      "url": "https://oneturn.news/day/2026-11-30/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "W7",
+     "headline_md": "**Estonia is closing its border crossings with Russia for at least six months** starting Monday evening",
+     "summary_md": "Estonia cited a foiled arson attempt at a drone facility.",
+     "source": {
+      "name": "One Turn",
+      "url": "https://oneturn.news/day/2026-11-30/"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Business",
+   "icon": "💼",
+   "body_md": null,
+   "items": [
+    {
+     "id": "B1",
+     "headline_md": "**SpaceX and Tesla are discussing an all-stock merger** valued around **$3.4 trillion**, the WSJ reports",
+     "summary_md": "A deal could come by year-end or soon after and would be the largest on record; neither company has announced one.",
+     "source": {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/business/markets/spacex-tesla-near-34-trillion-merger-largest-corporate-deal-in-history-wsj-1.500766082"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "B2",
+     "headline_md": "**Targa Resources will buy Kinetik** in a cash-and-stock deal valued at about **$13.3 billion** including debt",
+     "summary_md": "Kinetik holders get $56 a share or unit; the deal is expected to close in Q1 2027.",
+     "source": {
+      "name": "Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261130895671/en/Targa-Resources-Corp.-to-Acquire-Kinetik-Holdings-Inc.-in-an-Immediately-Accretive-Transaction"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "B3",
+     "headline_md": "**Clariant agreed to buy Ashland for $74 a share in cash**, an enterprise value of about **$4.7 billion**",
+     "summary_md": "Clariant is also selling its Adsorbents unit to Minerals Technologies for $957 million; closing is expected toward the end of 2027.",
+     "source": {
+      "name": "Clariant",
+      "url": "https://www.clariant.com/en/corporate/news/2026/11/clariant-to-become-a-global-consumer-solutions-leader-through-the-acquisition-of-ashland-and-the-div"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "B4",
+     "headline_md": "**US shoppers spent a record $13.1 billion online on Black Friday** (+11.1%), Adobe says, and Cyber Monday is forecast at **$15.1 billion**",
+     "summary_md": "That would be the first single day above $15 billion in US online spending.",
+     "source": {
+      "name": "Adobe",
+      "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "B5",
+     "headline_md": "Update: **OPEC+ agreed in principle to hold Q1 2027 output targets** at Sunday's meeting and pushed its capacity review to end-March",
+     "summary_md": "Iraq and Kazakhstan objected that their capacity assessments were too low, Reuters reported.",
+     "source": {
+      "name": "Argus",
+      "url": "https://argus.yeomniverse.com/en/archive/2026-11-30/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "B6",
+     "headline_md": "**China's factory activity shrank in November for a second month** on weak demand and high costs",
+     "summary_md": "Copper is down 16.9% over the month.",
+     "source": {
+      "name": "One Turn",
+      "url": "https://oneturn.news/day/2026-11-30/"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "title": "Games & mobile",
+   "icon": "🎮",
+   "body_md": null,
+   "items": [
+    {
+     "id": "G1",
+     "headline_md": "Mobile: hyper-casual **Car Stunt Ramp Race** (Zamsolutions) jumped to **+752K installs a week** and **Bus Simulator - Bus Games 3D** (Jima Apps) to **+549K**, both 10×+",
+     "summary_md": "Both are on PlayStore Radar's breakout list for the week.",
+     "source": {
+      "name": "PlayStore Radar",
+      "url": "https://playstoreradar.com/signals"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "G2",
+     "headline_md": "Mobile: KRAFTON's **BGMI Air** is the week's biggest breakout at **+12M installs a week**",
+     "summary_md": "It has 10M total installs, up from almost nothing the week before.",
+     "source": {
+      "name": "PlayStore Radar",
+      "url": "https://playstoreradar.com/signals"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "G3",
+     "headline_md": "**Jagex confirmed a RuneScape data breach** and wants every RuneScape and Old School RuneScape player to change their password",
+     "summary_md": "Emails were exposed and hashed passwords and authenticator data may have been; authenticator apps are disabled for now.",
+     "source": {
+      "name": "Warp Pipes",
+      "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-11-30"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "G4",
+     "headline_md": "**Dragon Quest Monsters: The Withered World** launches **Thursday, Dec. 3**, alongside **Xenoblade Chronicles 3 – Switch 2 Edition** and **Rayman Legends Retold**",
+     "summary_md": "Monster Hunter Wilds follows on Switch 2 on Friday, Dec. 4.",
+     "source": {
+      "name": "Warp Pipes",
+      "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-11-30"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "G5",
+     "headline_md": "**Ratatan has sold 200,000+ copies**, with version 1.3.0 due mid-December",
+     "summary_md": "It's 25% off on Steam from tonight at 9 PM CT through Dec. 7.",
+     "source": {
+      "name": "Warp Pipes",
+      "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-11-30"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "emulation",
+   "title": "Video Game Emulation",
+   "icon": "🕹️",
+   "body_md": "**Wii U lifter watch: still not public.** u/Mindstormman's GitHub still has 0 public repos, and GitHub searches for \"Wii U lifter\", \"WiiURecomp\" and Wii U static recompilation turn up only per-game projects (e.g. the Super Mario 3D World and Mario Kart 8 native repos, BOTWRecomp), not a general lifter. GTA VI: still **no public release and no verified playable build** (E2). Reddit (r/decomps, r/emulation, r/decomp) couldn't be read today (JSON/RSS blocked or 404), so this section relies on GitHub, EmuNews and news sites. Routine emulator builds: shadPS4 pre-releases (Nov 28–29), RPCS3, Dolphin and Eden nightlies, nothing milestone-level.",
+   "items": [
+    {
+     "id": "E1",
+     "headline_md": "**Astro Bot (PS5) in PC VR (AstroHybrid-VR)** v0.1.15 fixes 16 GB graphics cards running out of video memory",
+     "summary_md": "Released Nov. 29 after v0.1.14 fixed a crash when loading levels; you need your own copy of the game.",
+     "source": {
+      "name": "GitHub",
+      "url": "https://github.com/evertec82/AstroHybrid-VR/releases/tag/v0.1.15"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "E2",
+     "headline_md": "Update: **GTA VI (Xbox Series) on PC (ScarlettPort)** v0.5.9 adds FSR 3 frame generation, and a tester reached Chapter 1 at about **17 fps**",
+     "summary_md": "Notebookcheck reports 12–14 fps on an RTX 3060; no project is fully playable or publicly released, and the tracker warns that downloads claiming to be the game may be malware.",
+     "source": {
+      "name": "UFD Tech",
+      "url": "https://tech.ufdmedia.com/trackers/gta-vi-pc-port/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "E3",
+     "headline_md": "**Super Mario Odyssey (Switch) on PC (Super Odyssey PC Recomp)** v1.1.0 fixes Vulkan shader issues and adds motion controls",
+     "summary_md": "v1.0.11 hours earlier ended long freezes on RTX 50-series cards when new areas load.",
+     "source": {
+      "name": "GitHub",
+      "url": "https://github.com/Simon3Sarkis/super-odyssey-pc-recomp/releases/tag/v1.1.0"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "E4",
+     "headline_md": "New: **Super Mario Bros. 35 (Switch) on PC (bros35)** brings the battle-royale Mario back as a native Windows, Linux/Steam Deck and Android game",
+     "summary_md": "v1.0.3 fixes bots being knocked out right after the start.",
+     "source": {
+      "name": "GitHub",
+      "url": "https://github.com/gminustwo/bros35/releases/tag/v1.0.3"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "E5",
+     "headline_md": "New: **Star Wars: Rogue Squadron (N64) on PC (Rogue Squadron 64 Recompiled)** fixes multiplayer crashes and high-frame-rate stutter",
+     "summary_md": "It runs on Windows, Linux, macOS and Android.",
+     "source": {
+      "name": "EmuNews",
+      "url": "https://www.emunews.fr/en/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "E6",
+     "headline_md": "New: **Daytona USA 2: Power Edition (Xbox Series) on PC** recomp gets its second release",
+     "summary_md": "It fixes the cash display during yellow flags and a paint-set menu error.",
+     "source": {
+      "name": "EmuNews",
+      "url": "https://www.emunews.fr/en/"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "movies",
+   "title": "Movies",
+   "icon": "🎬",
+   "body_md": "**Domestic top 10, Thanksgiving weekend Fri–Sun Nov 27–29, 2026 (Sunday estimates, The Numbers; Monday actuals not out yet)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [The Hunger Games: Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $56.8m | −52% | $231.7m | 2 | 4.0k | Lionsgate | 68% | 94% | 55 |\n| 2 | new | [Focker-in-Law](https://www.rottentomatoes.com/m/focker_in_law) | $26.4m | new | $39.5m | 1 | 3.4k | Univ. | 33% | 87% | 40 |\n| 3 | new | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $20.0m | new | $32.0m | 1 | 3.7k | Disney | 65% | 89% | 56 |\n| 4 | 3 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $8.4m | +8% | $47.6m | 3 | 3.0k | Para. | 54% | 90% | 46 |\n| 5 | 2 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $6.9m | −26% | $22.7m | 4 | 2.7k | Amazon | 90% | 98% | 68 |\n| 6 | 4 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $4.4m | −34% | $56.0m | 4 | 2.5k | WB | 49% | 87% | 46 |\n| 7 | new | [Hershey](https://www.rottentomatoes.com/m/hershey) | $4.1m | new | $7.0m | 1 | 2.3k | Angel | 17% | 93% | 35 |\n| 8 | new | [Cliff Booth](https://www.rottentomatoes.com/m/the_further_mis-adventures_of_cliff_booth) | $2.7m | new | $4.2m | 1 | 0.3k | Netflix | 77% | 91% | 68 |\n| 9 | – | [Paper Tiger](https://www.rottentomatoes.com/m/paper_tiger) | $2.0m | +506% | $4.0m | 3 | 1.3k | Neon | 88% | 69% | 81 |\n| 10 | 12 🟢⬆ | [Club Kid](https://www.rottentomatoes.com/m/club_kid) | $1.6m | +17% | $6.2m | 4 | 1.1k | A24 | 98% | 97% | 81 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: GKIDS' **Godzilla Minus Zero** (No. 5 → No. 12), A24's **You Can See Everything** (No. 6 → unranked, $1.5m) and Searchlight's **Wild Horse Nine** (No. 7 → No. 11). The Numbers lists no prior rank for Paper Tiger, so Prev shows –; Cliff Booth is Netflix's *The Further Mis-Adventures of Cliff Booth*. Scores checked about 5:10 AM CT Nov. 30. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/11/27), [Box Office Mojo](https://www.boxofficemojo.com/weekly/2026W47/) (distributors), [Deadline](https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/) (Focker-in-Law = Universal domestically), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+   "items": [
+    {
+     "id": "V1",
+     "headline_md": "Update: **Sunrise on the Reaping** took **$83.5M over the five-day holiday** and **$419M worldwide**, already past Ballad of Songbirds & Snakes' lifetime gross",
+     "summary_md": "Deadline says the domestic total of $231.6M is 17% ahead of Mockingjay Part 2 at the same point.",
+     "source": {
+      "name": "Deadline",
+      "url": "https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "V2",
+     "headline_md": "Update: Disney's **$200M Hexed** opened to just **$57M worldwide** ($32M five-day domestic), behind **Focker-in-Law's $60.5M**",
+     "summary_md": "Focker-in-Law cost $90M net, split between Universal and Paramount.",
+     "source": {
+      "name": "Deadline",
+      "url": "https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "V3",
+     "headline_md": "**All films took about $221M over Thanksgiving's five days**, the third best since Covid",
+     "summary_md": "That's down 24% from last year and 48% from 2024's record $424.9M.",
+     "source": {
+      "name": "Deadline",
+      "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "V4",
+     "headline_md": "Netflix's **The Further Mis-Adventures of Cliff Booth** made **$4.16M in five days** in just 252 theaters, after AMC gave its IMAX screens to the film",
+     "summary_md": "Deadline says that helped Regal theaters over-index on Hunger Games by 18%.",
+     "source": {
+      "name": "Deadline",
+      "url": "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "V5",
+     "headline_md": "Neon's **Paper Tiger** jumped **506%** to $2.0M as it widened to 1,322 theaters",
+     "summary_md": "Its total is now about $4.0M after three weeks.",
+     "source": {
+      "name": "The Numbers",
+      "url": "https://www.the-numbers.com/box-office-chart/weekend/2026/11/27"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "V6",
+     "headline_md": "Opening Friday: Universal's **Violent Night 2**, which Boxoffice Pro's early forecast put at **$8M–$12M**",
+     "summary_md": "That forecast dates from Nov. 6; the first film opened to $13.4M in 2022.",
+     "source": {
+      "name": "Boxoffice Pro",
+      "url": "https://www.boxofficepro.com/long-range-forecast-will-moviegoers-say-ho-ho-ho-or-no-no-no-to-violent-night-2/"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "icon": "🤖",
+   "body_md": null,
+   "items": [
+    {
+     "id": "A1",
+     "headline_md": "**Nvidia's Jensen Huang faces Congress this week**: a closed-door House interview Tuesday and a public Senate Banking hearing **Thursday at 9 AM CT**",
+     "summary_md": "Lawmakers want to know whether advanced chips reached China; White House adviser Kevin Hassett said some may have reached bad actors.",
+     "source": {
+      "name": "Argus",
+      "url": "https://argus.yeomniverse.com/en/archive/2026-11-30/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "A2",
+     "headline_md": "AI app builder **Rocket** will **shut down Dec. 31** after a planned $40M–$50M round fell through",
+     "summary_md": "Rocket claims 1.5M+ users and urges them to export code and data now.",
+     "source": {
+      "name": "Yuphora",
+      "url": "https://yuphora.com/news/tech-news-roundup-2026-11-30"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "A3",
+     "headline_md": "**Five malicious AI model repositories on Hugging Face** were downloaded **2,428 times**, two hiding a Windows trojan",
+     "summary_md": "All five were later flagged as disabled.",
+     "source": {
+      "name": "AI.info",
+      "url": "https://ai.info/daily/2026-11-30"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "A4",
+     "headline_md": "China's **EngineAI** showed two foundation models for humanoid robots and plans **$150M** in support for partners",
+     "summary_md": "The models are Awaken-HI and EngineAI-BFM, shown at its developer conference in Shenzhen.",
+     "source": {
+      "name": "AI.info",
+      "url": "https://ai.info/daily/2026-11-30"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "A5",
+     "headline_md": "**Simon Willison says newer AI models can draw illustrations as editable code**, after testing Gemini 4 Neon on a poster",
+     "summary_md": "He argues that gives more control over each element than regular image generators.",
+     "source": {
+      "name": "AI.info",
+      "url": "https://ai.info/daily/2026-11-30"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech, app stores & ads",
+   "icon": "📱",
+   "body_md": null,
+   "items": [
+    {
+     "id": "T1",
+     "headline_md": "Ads: **France's Senate voted for a 3% tax on search, social, video and AI firms that use news**, starting January 2027",
+     "summary_md": "It's provisional until the rest of the parliamentary process; the Senate also voted to scrap YouTube's tax break.",
+     "source": {
+      "name": "PPC Land",
+      "url": "https://ppc.land/3-tax-on-search-social-and-ai-firms-using-news-wins-french-senate-vote/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "T2",
+     "headline_md": "Ads: **Poland fined marketplace Allegro PLN 54.7 million** over a tree-planting campaign it says misled shoppers",
+     "summary_md": "The regulator says the promised new trees were never planted.",
+     "source": {
+      "name": "PPC Land",
+      "url": "https://ppc.land/poland-fines-allegro-pln-54-7m-over-millions-of-promised-trees-never-planted/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "T3",
+     "headline_md": "Wallets: **Florida and Rhode Island won't add driver's licenses to Apple Wallet** anytime soon",
+     "summary_md": "Apple's list shows 16 states plus Puerto Rico supported.",
+     "source": {
+      "name": "Yuphora",
+      "url": "https://yuphora.com/news/tech-news-roundup-2026-11-30"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "T4",
+     "headline_md": "**GrapheneOS accuses Google of using \"a phony security check\"** to keep Google Wallet tap-to-pay off its phones",
+     "summary_md": "None of its suggested payment alternatives work in North America.",
+     "source": {
+      "name": "Yuphora",
+      "url": "https://yuphora.com/news/tech-news-roundup-2026-11-30"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "T5",
+     "headline_md": "**New Balance Japan says 3.74 million customer records were exposed** through supplier PLAID's KARTE analytics service",
+     "summary_md": "Card details and passwords were not involved, the company says.",
+     "source": {
+      "name": "Yuphora",
+      "url": "https://yuphora.com/news/tech-news-roundup-2026-11-30"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "T6",
+     "headline_md": "**Uber and Nuro started driverless testing of Lucid Gravity SUVs** on public roads ahead of a 2027 robotaxi service",
+     "summary_md": "TechCrunch says a couple of dozen vehicles are involved.",
+     "source": {
+      "name": "Yuphora",
+      "url": "https://yuphora.com/news/tech-news-roundup-2026-11-30"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Markets",
+   "icon": "📈",
+   "body_md": null,
+   "items": [
+    {
+     "id": "M1",
+     "headline_md": "Futures at 4:56 AM CT: **S&P 500 +0.6%** (7,349.75), **Dow +0.3%** (50,984), **Nasdaq-100 +1.1%** (27,059.50)",
+     "summary_md": "Tech and chip stocks are extending last week's rebound, Yahoo Finance reports.",
+     "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ES=F/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "M2",
+     "headline_md": "Premarket at 5:02 AM CT: **Sandisk +8.3%**, **Coherent +5.8%**, **Micron +5.4%**, **Seagate +5.1%**; **Shopify −1.8%** leads decliners",
+     "summary_md": "Moves are against Friday's close among the 500 largest US stocks and the Nasdaq-100.",
+     "source": {
+      "name": "Regards of Wallstreet",
+      "url": "https://www.regardsofwallstreet.com/premarket"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "M3",
+     "headline_md": "**SK Hynix rose 11.4% in Seoul** after doubling its daily buyback, and its US-listed shares were up 6% premarket (about 3:30 AM CT)",
+     "summary_md": "Marvell, which reports Dec. 1, was up 3.6% early.",
+     "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-rise-tech-stocks-102541646.html"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "M4",
+     "headline_md": "Commodities at 4:56 AM CT: **WTI $83.95 (+1.1%)**, **gold $3,688.50 (+0.5%)**",
+     "summary_md": "Oil is still headed for its first monthly loss in five months.",
+     "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CL=F/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "M5",
+     "headline_md": "Crypto at 5:06 AM CT: **Bitcoin $59,641 (−0.5%)**, **Ether $1,663.67 (+0.6%)**",
+     "summary_md": "Both are little changed over the past 24 hours.",
+     "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "title": "Weather",
+   "icon": "🌤️",
+   "body_md": "**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nSource: [api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/80,81/forecast/hourly) (LSX 80,81 for St. Peters, [90,80](https://api.weather.gov/gridpoints/LSX/90,80/forecast/hourly) for Berkeley), fetched 5:05 AM CT. Dry all day. No ice storm or tornado threat for St. Louis area in the next 7 days ([NWS St. Louis AFD](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD), [SPC](https://www.spc.noaa.gov/products/outlook/)). Neither city has active NWS alerts, and the 7-day NWS forecast has no snow, sleet or freezing rain (highs reach the 60s Wed–Fri). SPC has no severe areas near Missouri Days 1–3; its Day 4 (Thursday) 15% severe area runs from central/east Texas to Louisiana and Mississippi, not St. Louis. **Heads-up:** rain moves in Thursday night (95–100% chance, slight chance of thunderstorms) and lingers Friday (40%). NWS St. Louis puts the odds at ~75% for at least 0.50 in. and ~25% for at least 1.00 in. (The LSX Hazardous Weather Outlook couldn't be pulled from the NWS API this morning.)",
+   "items": [
+    {
+     "id": "X1",
+     "headline_md": "**St. Peters**: patchy fog 7–8 AM, then sunny, high near **47°** easing to about 43° this afternoon, low around **32°** tonight; dry (0%)",
+     "summary_md": "No active alerts.",
+     "source": {
+      "name": "NWS",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "X2",
+     "headline_md": "**Berkeley**: sunny, high near **46°** easing to about 42° this afternoon, low around **34°** tonight; dry (0%)",
+     "summary_md": "No active alerts.",
+     "source": {
+      "name": "NWS",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "worth-reading",
+   "title": "Worth reading in full",
+   "icon": "📖",
+   "body_md": null,
+   "items": [
+    {
+     "id": "R1",
+     "headline_md": "**Assault on women's rights has reached 'fever pitch', leaders warn**",
+     "summary_md": "A Guardian survey of prominent human rights experts traces how well-funded networks are rolling back rights for women and minority groups, worth reading for the big picture.",
+     "source": {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/assault-on-womens-rights-has-reached-fever-pitch-leaders-warn"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  }
+ ]
+}
