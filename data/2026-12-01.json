@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-01",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) in chat, or tap **More info** on the brief page and paste the request into chat, and I'll dig in. All times CT.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "**Kim Jong Un is in Beijing on his first state visit to China**",
+          "summary_md": "He held talks with Xi Jinping at the Great Hall of the People Tuesday; it's the first state visit by a North Korean leader in 44 years.",
+          "source": {
+            "name": "One Turn",
+            "url": "https://oneturn.news/day/2026-12-01/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "Update: **Pedro Sánchez quit as Spain's Socialist leader** after Sunday's defeat",
+          "summary_md": "He also stepped down as Socialist International president and won't take his seat in parliament.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Sweden's parliament reelected Ulf Kristersson as prime minister**, ending a 78-day deadlock",
+          "summary_md": "He passed on the third vote, 127 for, 158 against and 63 abstaining (175 no votes were needed to block him).",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Iran threatened US companies' Middle East data centers** if Washington resumes strikes",
+          "summary_md": "Security council secretary Mohsen Rezaei told CNN it would trigger \"the greatest economic crisis of the century.\"",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**A UN investigation found Israel committed war crimes in Lebanon**, including murder and forcible transfer",
+          "summary_md": "Lebanon says Israeli attacks since March have killed more than 4,300 people.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://financialnewsletter.com/reuters-market-news/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W6",
+          "headline_md": "**Israel cleared a first pilot international stabilization force for Gaza**, led by Moroccan and Ugandan troops",
+          "summary_md": "A Board of Peace blueprint proposes $2.45 billion for reconstruction; Israel says no rebuilding before Hamas disarms.",
+          "source": {
+            "name": "One Turn",
+            "url": "https://oneturn.news/day/2026-12-01/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**Ford will stop making cars in Germany by mid-2028**, cutting about 2,300 jobs in Cologne",
+          "summary_md": "It cited high costs, Chinese competition and EU rules pushing EVs.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://financialnewsletter.com/reuters-market-news/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Euro zone inflation eased more than expected in November**",
+          "summary_md": "It stayed close to twice the ECB's target, so a December rate hike is still seen as likely.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://financialnewsletter.com/reuters-market-news/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**Prada's owner is rebranding as 1913 Group**",
+          "summary_md": "The change follows the addition of Versace to the group last year.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://financialnewsletter.com/reuters-market-news/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**Westfield mall owner URW will use CCTV data on shoppers** to drive growth",
+          "summary_md": "The operator is rolling out technology to analyze shopper traffic from its camera feeds.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://financialnewsletter.com/reuters-market-news/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B5",
+          "headline_md": "**The WEF board aims to elect Christine Lagarde as chair on Friday**, a source says",
+          "summary_md": "Lagarde is the outgoing European Central Bank chief.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://financialnewsletter.com/reuters-market-news/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Mobile ads: **Voodoo launched Helix and Block Blast maker Hungry Studio launched Hungry Exchange**, opening their in-house ad tech to other publishers",
+          "summary_md": "Helix is certified on AppLovin MAX and Unity LevelPlay, plugs in in under two hours and already runs in 350+ games; they follow Miniclip's AdSurge.",
+          "source": {
+            "name": "Mobilegamer.biz",
+            "url": "https://mobilegamer.biz/voodoo-and-hungry-studio-have-launched-their-own-ad-products/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "**GTA VI's second patch (title update 930.087.001, v1.003.000)** is rolling out on PS5 and Xbox",
+          "summary_md": "The ~1 GB update has 100+ fixes, led by progress blockers across all chapters, crashes and a weather bug that blocked rain.",
+          "source": {
+            "name": "Gadgets 360",
+            "url": "https://www.gadgets360.com/games/news/gta-6-second-update-patch-fix-issues-crashes-weather-bug-rockstar-12400502"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**Valve cancelled the February 2027 Steam Next Fest** to clear its store review backlog",
+          "summary_md": "It aims to debut a revised review process with more staff for the June edition.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-01"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**Spec Ops: The Line studio Yager filed for insolvency**",
+          "summary_md": "About 80 employees are reportedly affected at the Tencent-majority-owned Berlin studio.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-01"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**GTA VI's soundtrack is the first game album to hit No. 1 on the Billboard 200**",
+          "summary_md": "It moved 165,000 equivalent units in a week, including 57,000 vinyl copies.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-01"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G6",
+          "headline_md": "**World of Warcraft: Talebound**, a standalone PvE action-RPG mode, launches today",
+          "summary_md": "It sits apart from the rest of WoW.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-01"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** u/Mindstormman's GitHub still shows 0 public repos, and GitHub searches for \"Wii U lifter\", \"WiiURecomp\" and Wii U static recompilation found no general lifter. Reddit r/decomps was readable today (it now bans GTA VI repo links); r/emulation and r/decomp weren't checked directly. Also out today: Xbox Series emulator/runner **sixmoon** 1.1.2 (lower memory use), Xenia Edge builds, **Paper Mario (N64) on PC (Paper Mario: Recompiled)** v0.1.15 and **Dragon Ball Fusions (3DS) on PC (fuseport)** v0.1.1.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "Update: **GTA VI (Xbox Series) on PC (ScarlettPort)** v0.6.0 claims 4–5x open-world frame rates and adds PS5 save import",
+          "summary_md": "Lead dev Trippy reports 12–17 FPS on an RTX 3060/Ryzen 5 5600X (up from ~3 FPS), says it's still CPU-bound and not very playable; it ships no game files and needs your own dump.",
+          "source": {
+            "name": "TweakTown",
+            "url": "https://www.tweaktown.com/news/115022/gta-6-pc-port-scarlettport-says-you-can-now-import-your-ps5-save-and-keep-playing-on-pc/index.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**ASTRO BOT, Sons of Sparta and SAROS (PS5) on Apple silicon Macs (NativePS5)** v1.4.5, per an r/decomps announcement",
+          "summary_md": "A pinned post says your own PS5 games can be recompiled to run natively on M-series Macs; the GitHub repo documents ASTRO BOT support with your own dump, but I couldn't confirm the v1.4.5 release there.",
+          "source": {
+            "name": "r/decomps",
+            "url": "https://www.reddit.com/r/decomps/new/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Metal Gear Solid: The Twin Snakes (GameCube) on PC, Mac, Linux and Android (Twin Snakes Recomp)** v1.0.1",
+          "summary_md": "Adds mods, Android touch controls and 48:9 support, restores bump maps and fixes a post-credits crash.",
+          "source": {
+            "name": "EmuNews",
+            "url": "https://www.emunews.fr/en/updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Xenosaga Episode I (PS2) on PC (Xenosaga Episode I PC port)** v0.1.37 for Windows and Linux",
+          "summary_md": "Needs your own USA disc image (.iso) and Vulkan; the packages contain no game data.",
+          "source": {
+            "name": "EmuNews",
+            "url": "https://www.emunews.fr/en/updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**Mario Party Superstars (Switch) on PC (MPS Recomp)** 0.2.0 stops the end-of-party crash",
+          "summary_md": "Parties now reach the results screen; it also speeds board loading and fixes AMD lighting glitches.",
+          "source": {
+            "name": "EmuNews",
+            "url": "https://www.emunews.fr/en/updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E6",
+          "headline_md": "**Super Mario RPG (Switch) on PC (SMRPG Recomp)** 0.55.0-beta smooths battles above 60 FPS",
+          "summary_md": "It also adds a shadow-resolution setting (4096 default) and fixes frame-generation trails.",
+          "source": {
+            "name": "EmuNews",
+            "url": "https://www.emunews.fr/en/updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, Thanksgiving weekend Fri–Sun Nov 27–29, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [The Hunger Games: Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $56.2m | −53% | $231.2m | 2 | 4.0k | Lionsgate | 67% | 94% | 55 |\n| 2 | new | [Focker-in-Law](https://www.rottentomatoes.com/m/focker_in_law) | $25.6m | new | $38.7m | 1 | 3.4k | Univ. | 34% | 87% | 40 |\n| 3 | new | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $20.1m | new | $32.0m | 1 | 3.7k | Disney | 67% | 89% | 56 |\n| 4 | 3 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $8.6m | +10% | $47.7m | 3 | 3.0k | Para. | 55% | 90% | 46 |\n| 5 | 2 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $6.9m | −26% | $22.8m | 4 | 2.7k | Amazon | 90% | 98% | 68 |\n| 6 | 4 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $4.4m | −35% | $55.8m | 4 | 2.5k | WB | 49% | 87% | 46 |\n| 7 | new | [Hershey](https://www.rottentomatoes.com/m/hershey) | $4.1m | new | $7.0m | 1 | 2.3k | Angel | 20% | 93% | 35 |\n| 8 | new | [Cliff Booth](https://www.rottentomatoes.com/m/the_further_mis-adventures_of_cliff_booth) | $2.6m | new | $4.1m | 1 | 0.3k | Netflix | 77% | 91% | 68 |\n| 9 | – | [Paper Tiger](https://www.rottentomatoes.com/m/paper_tiger) | $1.9m | +484% | $3.9m | 3 | 1.3k | Neon | 88% | 69% | 81 |\n| 10 | 12 🟢⬆ | [Club Kid](https://www.rottentomatoes.com/m/club_kid) | $1.6m | +17% | $6.2m | 4 | 1.1k | A24 | 98% | 96% | 81 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Actuals trimmed the Sunday estimates (e.g. Focker-in-Law $26.4m → $25.6m). Dropped out: **Godzilla Minus Zero** (No. 5 → No. 13), **You Can See Everything** (No. 6 → No. 12) and **Wild Horse Nine** (No. 7 → No. 11). Box Office Mojo's chart differs at the bottom (it has Wild Horse Nine 10th and Club Kid at $0.6m) and lists Focker-in-Law under Paramount International; Universal is the domestic distributor. Scores checked about 5:15 AM CT. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/11/27), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W48/) (distributors), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "**Disney dropped the first trailer for Star Wars: Starfighter**, with Ryan Gosling as rogue pilot Kade Auberon",
+          "summary_md": "Shawn Levy's standalone film is set about five years after The Rise of Skywalker and opens May 28, 2027.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/news/star-wars-starfighter-trailer-ryan-gosling-2-1236855139/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "Opening Friday: **Tony Gilroy's Behemoth!** (Searchlight, limited), with Pedro Pascal as a former prodigy cellist, plus Brad Bird's **Ray Gunn**",
+          "summary_md": "They join Violent Night 2 in a packed Dec. 4 slate.",
+          "source": {
+            "name": "Knivy",
+            "url": "https://knivy.xyz/blog/w49-preview-thanksgiving-ends-weak-hexed-stumbles-trinity-and-a-packed-dec-4-tqdKK6IB82Cp_xCnnZZ3"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Domestic box office is up more than 18% on 2025 at about $9.22B year to date**, despite a soft Thanksgiving",
+          "summary_md": "Rentrak's figures via CNBC put the five-day holiday near $217M.",
+          "source": {
+            "name": "Knivy",
+            "url": "https://knivy.xyz/blog/w49-preview-thanksgiving-ends-weak-hexed-stumbles-trinity-and-a-packed-dec-4-tqdKK6IB82Cp_xCnnZZ3"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**The Summer I Turned Pretty: The Movie** got a late-June 2027 theatrical date",
+          "summary_md": "Deadline reported the release date Monday.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/v/box-office/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V5",
+          "headline_md": "Specialty: **Focus Features' Elsinore more than doubled (+114%)** to $0.5m in 135 theaters, and **All of a Sudden** opened on 2 screens",
+          "summary_md": "Deadline calls it a dense indie weekend ahead of the Gotham Awards; figures from The Numbers.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/v/box-office/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**Anthropic delayed pretraining its next frontier model by at least six weeks**, to January",
+          "summary_md": "It wants more time to secure model weights and improve alignment, and asked rival labs to adopt similar pacing.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**OpenAI countersued Apple** over alleged trade-secret theft and interference with hardware suppliers",
+          "summary_md": "Apple called the countersuit a distraction from its earlier suit against OpenAI.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Google will let users keep search history while opting out of AI training** with it",
+          "summary_md": "The reversal followed criticism from consumer groups and a law firm's probe.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**Nvidia unveiled a compact supercomputer for space-based data centers** as lawmakers scrutinize its CEO",
+          "summary_md": "It's also adding security and compliance roles and will require some non-US AI cloud customers to run GPU-location monitoring software.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://financialnewsletter.com/reuters-market-news/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A5",
+          "headline_md": "**Amazon introduced AI office apps Quick Docs, Sheets and Slides**",
+          "summary_md": "Quick Docs enters preview in December, with Sheets and Slides in January 2027.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "App Store: **Apple removed MySupport**, a fake iPhone diagnostic app hiding **UltraMob government spyware**",
+          "summary_md": "Researchers say it sat on the store about six months and could access location, audio, photos and WhatsApp data.",
+          "source": {
+            "name": "iTechPost",
+            "url": "https://www.itechpost.com/articles/237935/20261201/apples-app-store-faces-security-concerns-after-government-spyware-discovery.htm"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Ads: **Google stops publishing its iOS Mobile Ads SDK to CocoaPods** when the Specs repo goes read-only **tomorrow, Dec. 2**",
+          "summary_md": "Existing builds are unaffected, but new SDK and mediation-adapter versions will need Swift Package Manager.",
+          "source": {
+            "name": "Google Ads Developer Blog",
+            "url": "https://ads-developers.googleblog.com/2026/11/prepare-for-cocoapods-read-only-mode.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "Design tools: **Episode** turns Figma files, Claude Design exports, URLs or prompts into editable landing pages and ads",
+          "summary_md": "It supports A/B variations with real visitors and has a free plan.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T4",
+          "headline_md": "**Cursor is folding its coding products in with SpaceXSI's under the Grok Build brand**",
+          "summary_md": "The renamed desktop app promises performance improvements.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T5",
+          "headline_md": "**Apple brought Siri AI to the second-gen HomePod mini** in the 27.3 betas",
+          "summary_md": "It also announced news-publisher partnerships to expand Siri AI's news answers.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Futures at 5:00 AM CT: **Dow +0.2%**, **S&P 500 +0.3%**, **Nasdaq-100 +0.2%**",
+          "summary_md": "Stocks steadied after November's AI sell-off; the S&P 500 fell 3.1% in November, its worst month since March (Benzinga).",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Premarket at 4:33 AM CT: **Rubrik −18%+** after earnings; **Marvell +1.75%** and **Okta −1.9%** ahead of results tonight",
+          "summary_md": "MongoDB also reports after the close.",
+          "source": {
+            "name": "Benzinga",
+            "url": "https://www.benzinga.com/markets/equities/26/12/63735401/stock-market-today-dow-sp-500-and-nasdaq-100-futures-rise-as-investors-focus-on-jensen-huang-hearings-nvda-mrvl-rbrk-in-spotlight"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Rates at 4:33 AM CT: **10-year Treasury 4.97%**, 2-year 4.766%; CME FedWatch prices a **94.6% chance of a Fed hike** in December",
+          "summary_md": "ISM manufacturing and October JOLTS are due this morning.",
+          "source": {
+            "name": "Benzinga",
+            "url": "https://www.benzinga.com/markets/equities/26/12/63735401/stock-market-today-dow-sp-500-and-nasdaq-100-futures-rise-as-investors-focus-on-jensen-huang-hearings-nvda-mrvl-rbrk-in-spotlight"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "Commodities at 4:33 AM CT: **WTI ~$83.67 (+1.5%)**, **gold ~$3,650.54 (+0.65%)**",
+          "summary_md": "The dollar index was down 0.19% at 104.19.",
+          "source": {
+            "name": "Benzinga",
+            "url": "https://www.benzinga.com/markets/equities/26/12/63735401/stock-market-today-dow-sp-500-and-nasdaq-100-futures-rise-as-investors-focus-on-jensen-huang-hearings-nvda-mrvl-rbrk-in-spotlight"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M5",
+          "headline_md": "Crypto at 4:33 AM CT: **Bitcoin $60,747 (+2.2% over 24 hours)**",
+          "summary_md": "Ether's price wasn't in my sources this morning.",
+          "source": {
+            "name": "Benzinga",
+            "url": "https://www.benzinga.com/markets/equities/26/12/63735401/stock-market-today-dow-sp-500-and-nasdaq-100-futures-rise-as-investors-focus-on-jensen-huang-hearings-nvda-mrvl-rbrk-in-spotlight"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nSource: [api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/80,81/forecast/hourly) (LSX 80,81 for St. Peters, [90,80](https://api.weather.gov/gridpoints/LSX/90,80/forecast/hourly) for Berkeley; grid updated 4:26 AM CT), fetched 5:08 AM CT. Dry all day.\n\nNo ice storm or tornado threat for St. Louis area in the next 7 days ([NWS St. Louis AFD](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD), [SPC](https://www.spc.noaa.gov/products/outlook/)). Neither point has active NWS alerts; NWS says the coming systems are plain rain with no winter precipitation. SPC's Day 3 (Thursday) slight risk is east Texas into the Lower Mississippi Valley, and its Day 4–8 outlook has no severe area near Missouri. **Heads-up:** widespread rain Thursday into Friday (100% Thursday night, with possible thunderstorms); NWS St. Louis gives ~90% odds of 0.25\"+, ~60% of 0.50\"+, ~30% of 0.75\"+ and ~10% of 1\"+. Another round of rain is forecast Saturday night into Sunday (60–80%).",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: sunny, high near **56°** easing to about 51° this afternoon, low around **37°** tonight; dry (0%), no alerts",
+          "summary_md": "Wednesday warms to about 62°; rain and storms Thursday night (100%).",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: sunny, high near **55°** easing to about 51° this afternoon, low around **38°** tonight; dry (0%), no alerts",
+          "summary_md": "Wednesday near 61°; showers and storms Thursday night (100%).",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**Odesa's residents bear brunt of Black Sea blockade as Putin seeks to make city unlivable**",
+          "summary_md": "Luke Harding's on-the-ground report shows what Russia's war of attrition on civilians looks like in one historic port city.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/30/odesa-black-sea-blockade-vladimir-putin-city-unlivable-russia-ukraine-war-civilians"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
