@@ -1,0 +1,604 @@
+{
+ "date": "2026-12-02",
+ "title": "Morning Brief - Prem",
+ "intro_md": "Type \"more on G3\" (or any code) in chat, or tap **More info** on the brief page and paste the request into chat, and I'll dig in. All times CT.",
+ "sections": [
+  {
+   "id": "world",
+   "title": "World",
+   "icon": "🌍",
+   "body_md": null,
+   "items": [
+    {
+     "id": "W1",
+     "headline_md": "Update: **Iran's Revolutionary Guards claim four tankers hit mines in the Strait of Hormuz in 24 hours**, and Trump says the US no longer needs a deal",
+     "summary_md": "Trump said \"we don't think we need an agreement any longer\" and will keep the naval blockade; Iran says it has plans to break the blockade. The tanker claims weren't independently confirmed.",
+     "source": {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "W2",
+     "headline_md": "**A rare daytime Russian strike on Kyiv killed at least five** and damaged the British ambassador's residence",
+     "summary_md": "Zelenskyy said Russia fired 40 missiles and nearly 100 drones; UK PM Andy Burnham said all staff were safe.",
+     "source": {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "W3",
+     "headline_md": "**At least 224 migrants died when a boat bound for Spain capsized off Mauritania**",
+     "summary_md": "The boat left Bargny, Senegal; 171 of the 395 people aboard survived, a local official told the BBC.",
+     "source": {
+      "name": "BBC",
+      "url": "https://www.bbc.com/news/articles/cqkg7d1z4yv1o"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "W4",
+     "headline_md": "**Israeli extremists torched two Palestinian churches in the West Bank**, badly damaging one in the Christian village of Taybeh",
+     "summary_md": "US Ambassador Mike Huckabee called the attackers \"Israeli terrorists\"; separately, Gadi Eisenkot says he's close to forming Israel's next government.",
+     "source": {
+      "name": "Globe TV",
+      "url": "https://globetv.app/news/world-news-24-hours-december-2-2026"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "W5",
+     "headline_md": "**Senate Democrats picked Chuck Schumer as majority leader** over Chris Van Hollen, 38–12",
+     "summary_md": "Democrats take control of the Senate on Jan. 3 after flipping nine seats in the midterms.",
+     "source": {
+      "name": "One Turn",
+      "url": "https://oneturn.news/news/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "W6",
+     "headline_md": "**Congo began the first vaccine trial against the Bundibugyo Ebola strain** behind its record outbreak",
+     "summary_md": "First doses were given in Bunia, Ituri; the outbreak has killed more than 6,000 and no vaccine is approved for this strain.",
+     "source": {
+      "name": "One Turn",
+      "url": "https://oneturn.news/news/"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "business",
+   "title": "Business",
+   "icon": "💼",
+   "body_md": null,
+   "items": [
+    {
+     "id": "B1",
+     "headline_md": "**Warren Buffett died Tuesday at 96**, Berkshire Hathaway announced",
+     "summary_md": "He retired as chairman in September; Berkshire says it will honor him at its next annual meeting.",
+     "source": {
+      "name": "Berkshire Hathaway",
+      "url": "https://www.berkshirehathaway.com/dec0126.pdf"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "B2",
+     "headline_md": "**Major League Baseball locked out its players** early Wednesday in a salary-cap fight that could threaten the 2027 season",
+     "summary_md": "The labor deal expired at 10:59 PM CT Tuesday; the lockout freezes free-agent signings and trades.",
+     "source": {
+      "name": "AP",
+      "url": "https://apnews.com/article/mlb-lockout-220b246da55c482cba2f517a3cf3e371"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "B3",
+     "headline_md": "**Marvell raised its fiscal 2028 revenue outlook to over $22 billion**, but shares fell 6% after hours",
+     "summary_md": "Investors are still worried about its pending $115 billion all-stock purchase of Lumentum, now targeted to close by end-2027.",
+     "source": {
+      "name": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/marvell-forecasts-quarterly-revenue-largely-above-estimates-5059756"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "B4",
+     "headline_md": "**LNG investor MidOcean bid A$3.4 billion (US$2.3 billion) to lift its Santos stake to 9.99%**",
+     "summary_md": "The A$10.50-a-share offer is a 16.9% premium; an analyst called it an attempt to build a blocking stake.",
+     "source": {
+      "name": "Reuters",
+      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/lng-investor-midocean-launches-us23-billion-bid-to-increase-santos-stake/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "B5",
+     "headline_md": "**Five NATO countries ordered 400+ BAE CV90 combat vehicles** in a €5.5 billion ($6 billion) deal",
+     "summary_md": "Buyers are Finland, Lithuania, the Netherlands, Norway and Sweden.",
+     "source": {
+      "name": "Axios",
+      "url": "https://www.axios.com/technology/2026/12/01"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "title": "Games & mobile",
+   "icon": "🎮",
+   "body_md": null,
+   "items": [
+    {
+     "id": "G1",
+     "headline_md": "Mobile: hyper-casual **Hole It 3D** (Supersonic) climbed 46 spots to **No. 8 in US Games**, and **Coin Bounce!** (Mobsmile) rose 33 to No. 7 in US Simulation",
+     "summary_md": "Also on today's charts: Drop Fake's DCKO: Super Hero Fighting Game went live in the US after about two months of testing.",
+     "source": {
+      "name": "scaling.games",
+      "url": "https://scaling.games/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "G2",
+     "headline_md": "Mobile ads: **Huuuge Games' ad revenue fell 36% in Q3** to $565K while direct-to-consumer sales hit a record 45.4% of revenue",
+     "summary_md": "Player spending also declined.",
+     "source": {
+      "name": "PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/ad-revenue-and-player-spending-decline-at-huuuge-games-but-d2c-reaches-record-high/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "G3",
+     "headline_md": "**The Sandbox launched Studio**, an AI-native tool for building and selling multiplayer browser games, with 120+ games at launch",
+     "summary_md": "Games share by single link and take payments through Xsolla.",
+     "source": {
+      "name": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/the-sandbox-studio-launches-enabling-creators-to-turn-concept-prototypes-into-published-monetizable-multiplayer-games-302953674.html"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "G4",
+     "headline_md": "Update: **Kirby and the World Beyond comes to Switch 2 on March 4, 2027**, and pre-orders are open at $69.99",
+     "summary_md": "A Kirby Edition Joy-Con 2 set ($109.99) launches the same day.",
+     "source": {
+      "name": "HowToVideoGame",
+      "url": "https://howtovideogame.com/gaming-news-december-1-2026/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "G5",
+     "headline_md": "**Microsoft is close to selling Arkane Lyon**, and its Marvel Blade game has slipped to 2028",
+     "summary_md": "The deal would let Blade still launch day one on Game Pass; Ubisoft is no longer the likely buyer.",
+     "source": {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "G6",
+     "headline_md": "**Modern Warfare 4 Season 1 Reloaded goes live today at 11 AM CT**, and Marathon's Symbiosis update lands Dec. 8 at noon CT",
+     "summary_md": "MW4 adds a PvE-only DMZ lobby option; Marathon adds the Bishop shell and a Deathmatch beta.",
+     "source": {
+      "name": "HowToVideoGame",
+      "url": "https://howtovideogame.com/gaming-news-december-1-2026/"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "emulation",
+   "title": "Video Game Emulation",
+   "icon": "🕹️",
+   "body_md": "**Wii U lifter watch: still not public.** u/Mindstormman's GitHub still shows 0 public repos, and GitHub searches for \"Wii U lifter\", \"WiiURecomp\" and Wii U static recompilation found no general lifter (only per-game Wii U recomps already out, such as Mario Kart 8 and Super Mario 3D World native ports). Reddit: r/decomps' page was partly readable (it still bans GTA VI repo links; nothing on the lifter); r/emulation and r/decomp returned 403/429 and couldn't be read. Also out: Super Nintendo decomp ports **Stunt Race FX Remastered** v1.0 and **Boss Rally (brally)** v1.0, and PS3 emulator **RPCS3** bumped to 0.0.44 ([EmuNews](https://www.emunews.fr/en/)). No new GTA VI PC release today; the tracker [can-i-run-leonida.net](https://can-i-run-leonida.net/status) logs only a README update (\"Stage 16\") to the still-online VIctory-Hydra fork.",
+   "items": [
+    {
+     "id": "E1",
+     "headline_md": "Update: **GTA VI (Xbox Series) on PC (VIctory, ScarlettPort and others)**: Take-Two's second DMCA wave got GitHub to block about **7,800 repos**",
+     "summary_md": "GitHub blocked VIctory-NVIDIA and ScarlettPort around 12:46–12:57 PM CT Tuesday under 11 notices (VIctory, victory-fork, Vice-Tay, AnyXboxX and Vilocity were hit too); GitHub rejected the anti-circumvention claim but acted on copyright, and some forks remain up.",
+     "source": {
+      "name": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/7-800-GitHub-repos-for-GTA-6-PC-ports-vanish-after-largest-Take-Two-DMCA-takedown-yet.1464613.0.html"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "E2",
+     "headline_md": "**Donkey Kong Bananza (Switch 2) on PC (DKB Recomp)** v0.5.5 fixes the smashing frame drops and frozen USB controllers",
+     "summary_md": "Out 10:11 PM CT Tuesday; it adds a field-of-view setting, speeds up Linux on AMD and Intel GPUs and lowers memory use. It ships no game data.",
+     "source": {
+      "name": "GitHub",
+      "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.5.5"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "E3",
+     "headline_md": "**Pokémon Pokopia (Switch 2) on PC (Recompia)** v0.22.0 makes each profile its own player and fixes a big batch of co-op bugs",
+     "summary_md": "Out 2:22 PM CT Tuesday, followed by hotfixes 0.22.1–0.22.3 overnight (latest 11:42 PM CT); everyone in a co-op group needs the same version.",
+     "source": {
+      "name": "GitHub",
+      "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.22.0"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "E4",
+     "headline_md": "**Monster Hunter Generations Ultimate (Switch) on PC and Android (MHGU Recomp)** 0.21.1 runs up to 3x faster on Linux and Android",
+     "summary_md": "It also adds support for CPUs without AVX2 (SSE4), an SGSR 2 upscaler on Android and faster mod loading.",
+     "source": {
+      "name": "GitHub",
+      "url": "https://github.com/morerokk/MHGURecomp/releases"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "E5",
+     "headline_md": "**PS2 emulator ARMSX2 3.0** (Android/ARM) adds a PS2 Mode with BIOS startup and memory card management",
+     "summary_md": "3.0 landed late Monday and 3.0.1 overnight; it also adds remote play over IPv6.",
+     "source": {
+      "name": "EmuNews",
+      "url": "https://www.emunews.fr/en/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "E6",
+     "headline_md": "**X-Men Origins: Wolverine – Uncaged Edition (Xbox 360) on Switch homebrew (XMOW-nx)** reached v1.0",
+     "summary_md": "The dev says future updates will mostly be bug fixes; it's tested on a real Switch.",
+     "source": {
+      "name": "GitHub",
+      "url": "https://github.com/ramonDias07/XMOW-nx/releases"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "movies",
+   "title": "Movies",
+   "icon": "🎬",
+   "body_md": "**Domestic top 10, Thanksgiving weekend Fri–Sun Nov 27–29, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [The Hunger Games: Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $56.2m | −53% | $231.2m | 2 | 4.0k | Lionsgate | 67% | 94% | 55 |\n| 2 | new | [Focker-in-Law](https://www.rottentomatoes.com/m/focker_in_law) | $25.6m | new | $38.7m | 1 | 3.4k | Univ. | 35% | 87% | 40 |\n| 3 | new | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $20.1m | new | $32.0m | 1 | 3.7k | Disney | 67% | 89% | 56 |\n| 4 | 3 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $8.6m | +10% | $47.7m | 3 | 3.0k | Para. | 55% | 90% | 46 |\n| 5 | 2 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $6.9m | −26% | $22.8m | 4 | 2.7k | Amazon | 90% | 98% | 68 |\n| 6 | 4 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $4.4m | −35% | $55.8m | 4 | 2.5k | WB | 49% | 87% | 46 |\n| 7 | new | [Hershey](https://www.rottentomatoes.com/m/hershey) | $4.1m | new | $7.0m | 1 | 2.3k | Angel | 23% | 93% | 35 |\n| 8 | new | [Cliff Booth](https://www.rottentomatoes.com/m/the_further_mis-adventures_of_cliff_booth) | $2.6m | new | $4.1m | 1 | 0.3k | Netflix | 77% | 91% | 68 |\n| 9 | – | [Paper Tiger](https://www.rottentomatoes.com/m/paper_tiger) | $1.9m | +484% | $3.9m | 3 | 1.3k | Neon | 88% | 69% | 81 |\n| 10 | 12 🟢⬆ | [Club Kid](https://www.rottentomatoes.com/m/club_kid) | $1.6m | +17% | $6.2m | 4 | 1.1k | A24 | 98% | 96% | 81 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Same weekend as yesterday's chart (no new weekend yet); scores rechecked about 5:15 AM CT (Focker-in-Law now 35%, Hershey 23% on RT). Dropped out: **Godzilla Minus Zero** (No. 5 → No. 13), **You Can See Everything** (No. 6 → No. 12), **Wild Horse Nine** (No. 7 → No. 11). Distributors per Box Office Mojo. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/11/27), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W48/), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+   "items": [
+    {
+     "id": "V1",
+     "headline_md": "**Sir Michael Caine died at 93**, ending a career of more than 100 films",
+     "summary_md": "The two-time Oscar winner starred in Zulu, Alfie, The Italian Job and Get Carter and played Alfred in Nolan's Batman films.",
+     "source": {
+      "name": "BBC",
+      "url": "https://www.bbc.com/news/articles/cqqnkze7xzwo"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "V2",
+     "headline_md": "Monday: **Sunrise on the Reaping pushed its domestic total to $234.7m** with $3.5m, while Hexed fell 85% from Sunday",
+     "summary_md": "Focker-in-Law ($1.5m) passed $40m domestic.",
+     "source": {
+      "name": "The Numbers",
+      "url": "https://www.the-numbers.com/box-office-chart/daily/2026/11/30"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "V3",
+     "headline_md": "Opening Friday: **Universal's Violent Night 2**, which Boxoffice Pro's long-range forecast puts at **$8M–$12M**",
+     "summary_md": "The first film opened to $13.4M in 2022.",
+     "source": {
+      "name": "Boxoffice Pro",
+      "url": "https://www.boxofficepro.com/long-range-forecast-will-moviegoers-say-ho-ho-ho-or-no-no-no-to-violent-night-2/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "V4",
+     "headline_md": "**Netflix dropped the trailer for The Take**, a Manhattan bank-heist thriller with Robert Pattinson and Denzel Washington",
+     "summary_md": "Fernando Meirelles directs; it streams Jan. 15, 2027.",
+     "source": {
+      "name": "Deadline",
+      "url": "https://deadline.com/2026/12/the-take-trailer-robert-pattinson-netflix-1237236898/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "V5",
+     "headline_md": "**Christopher Nolan praised Iñárritu's box-office flop Digger**, saying \"people will be talking about this film forever\"",
+     "summary_md": "Ben Affleck has also defended the Tom Cruise film.",
+     "source": {
+      "name": "Deadline",
+      "url": "https://deadline.com/2026/12/christopher-nolan-defends-digger-tom-cruise-box-office-1237237729/"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "icon": "🤖",
+   "body_md": null,
+   "items": [
+    {
+     "id": "A1",
+     "headline_md": "**OpenAI's GPT-6.2 Astra cracked the UK AI Security Institute's hardest cyber test in 5 hours 18 minutes**, at a cost of about $50",
+     "summary_md": "Human experts took five months to build the test; the UK's NCSC urged organisations to reassess their cyber resilience now.",
+     "source": {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "A2",
+     "headline_md": "**Amazon released Ergo, its first open-weight model**: 1.1 trillion parameters, built for coding and long-running agent tasks",
+     "summary_md": "It runs at 400+ tokens a second on Bedrock with Trainium3, and Amazon is pitching it as a way to keep enterprise prompts private.",
+     "source": {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "A3",
+     "headline_md": "Update: **Nvidia's Jensen Huang testified for about 12 hours behind closed doors**, and a House Democrat says a fuller probe starts in January",
+     "summary_md": "Nvidia's general counsel testifies to the House today, and Huang faces a public Senate Banking hearing Thursday.",
+     "source": {
+      "name": "Investing.com",
+      "url": "https://za.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-4604959"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "A4",
+     "headline_md": "**Cerebras jumped about 20% premarket Tuesday on a multi-year Nvidia partnership** to split AI inference across both companies' chips",
+     "summary_md": "Nvidia GPUs would handle prompts and Cerebras systems would generate output, via Cerebras Cloud.",
+     "source": {
+      "name": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/cerebras-shares-jump-on-nvidia-tieup-to-speed-up-ai-agents-5058684"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "A5",
+     "headline_md": "Update: **Apple's amended lawsuit alleges OpenAI stole at least 481 trade secrets**",
+     "summary_md": "It follows OpenAI's countersuit; none of the allegations have been proven in court.",
+     "source": {
+      "name": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "title": "Tech, app stores & ads",
+   "icon": "📱",
+   "body_md": null,
+   "items": [
+    {
+     "id": "T1",
+     "headline_md": "App Store: **Apple's automatic price changes take effect tomorrow, Dec. 3**, in Botswana, Colombia, Egypt, Rwanda and Türkiye",
+     "summary_md": "Auto-renewing subscriptions aren't affected; from Jan. 1 some app categories also become subject to California sales tax.",
+     "source": {
+      "name": "Apple Developer",
+      "url": "https://developer.apple.com/news/?id=4o5ie73a"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "T2",
+     "headline_md": "Ads: **The Trade Desk launched Open Measurement**, free multi-touch attribution using Attain and Circana purchase data",
+     "summary_md": "It replaces last-click as its default; buyers quoted by Digiday want proof of incrementality before moving budgets.",
+     "source": {
+      "name": "Digiday",
+      "url": "https://digiday.com/media-buying/the-trade-desk-debuts-open-measurement-hoping-it-will-move-the-needle-on-where-advertisers-spend-should-go/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "T3",
+     "headline_md": "Design tools: **Figma opened code layers and Figma Specs to open beta** and made Payload the built-in backend for Figma Make",
+     "summary_md": "Its MCP server can also now turn agent-generated HTML into editable layers and generate images.",
+     "source": {
+      "name": "Figma",
+      "url": "https://help.figma.com/hc/en-us/articles/43663368947863-What-s-new-from-Config-India-2026"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "T4",
+     "headline_md": "**Apple is exploring selling its hardware directly through AI chatbots**, per job postings",
+     "summary_md": "Axios calls it a shift for a company that has always tightly controlled how its products are sold.",
+     "source": {
+      "name": "Axios",
+      "url": "https://www.axios.com/technology/2026/12/01"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "T5",
+     "headline_md": "**Google reportedly plans to turn Search into a personal agent** from 2027 that can email, shop and call businesses for you",
+     "summary_md": "The idea comes from an internal strategy paper and raises privacy and advertising questions.",
+     "source": {
+      "name": "The Neuron",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "T6",
+     "headline_md": "**Microsoft will retire its To Do app in June 2027**",
+     "summary_md": "Business users move to Planner; consumers will need another app.",
+     "source": {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "title": "Markets",
+   "icon": "📈",
+   "body_md": null,
+   "items": [
+    {
+     "id": "M1",
+     "headline_md": "Futures at 5:04 AM CT: **Dow +0.1%**, **S&P 500 −0.3%**, **Nasdaq-100 −1%**",
+     "summary_md": "Tech's three-day rebound stalled after Huang's testimony, and investors are weighing Buffett's death; Macy's reports before the bell and Salesforce after the close.",
+     "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "M2",
+     "headline_md": "Premarket at 5:04 AM CT: **Nvidia −2%**; **Marvell** fell 6% after hours Tuesday",
+     "summary_md": "Nvidia slid after lawmakers criticized Huang's testimony (see A3); Marvell's drop came despite a raised outlook (see B3).",
+     "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "M3",
+     "headline_md": "Rates: **10-year Treasury yield 5.05%** at Tuesday's close; FedWatch puts a 25-basis-point hike next week near 90% and a 50-point hike at 10%",
+     "summary_md": "Bets on the larger hike rose from 4% a day earlier; ADP jobs data are due this morning.",
+     "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "M4",
+     "headline_md": "Commodities at 5:00 AM CT: **WTI $87.55 (+1.3%)**, **Brent $96.16 (+1.5%)**, **gold $3,656.20 (+0.8%)**",
+     "summary_md": "Oil is climbing on the Hormuz mine claims (see W1).",
+     "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CL=F/"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "M5",
+     "headline_md": "Crypto at 5:10 AM CT: **Bitcoin ~$59,700**, **Ether ~$1,669**, both roughly flat",
+     "summary_md": "Bitcoin was up 0.1% and Ether 0.4% versus Yahoo's previous close.",
+     "source": {
+      "name": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "weather",
+   "title": "Weather",
+   "icon": "🌤️",
+   "body_md": "**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nSource: [api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/80,81/forecast/hourly) (LSX 80,81 for St. Peters, [90,80](https://api.weather.gov/gridpoints/LSX/90,80/forecast/hourly) for Berkeley; grid updated 3:31 AM CT), fetched 5:04 AM CT. Dry all day.\n\nNo ice storm or tornado threat for St. Louis area in the next 7 days ([NWS St. Louis AFD](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD), [SPC](https://www.spc.noaa.gov/products/outlook/)). Neither point has active NWS alerts and the 3:25 AM CT AFD lists none for Missouri; it forecasts only rain with highs in the 60s until a cold front Sunday brings seasonable temperatures. SPC: no severe areas today; Thursday's slight risk (a couple of tornadoes possible) is east Texas into the Lower Mississippi Valley; Friday's marginal risk is Mississippi/Alabama into Georgia/Tennessee; the Day 4–5 (Sat–Sun) 15% areas are north/central Texas to the ArkLaMiss, not Missouri. **Heads-up:** widespread rain arrives late Thursday afternoon into early Friday (100% Thursday night), roughly 0.25–0.50\" to 0.60–0.75\" with the most in the southeast of the forecast area, an embedded thunderstorm possible; NWS expects only nuisance ponding. A second widespread rain comes late Saturday through Sunday (80% Saturday night), with upper-end totals of 1–1.5\" through early Monday. The NWS St. Louis Hazardous Weather Outlook couldn't be retrieved this run.",
+   "items": [
+    {
+     "id": "X1",
+     "headline_md": "**St. Peters**: partly sunny and mild, high near **63°**, low around **45°** tonight; dry (0%), no alerts",
+     "summary_md": "Thursday is near 64° before rain Thursday night (100%); rain again Saturday night (80%).",
+     "source": {
+      "name": "NWS",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+     },
+     "details_md": null,
+     "details_updated": null
+    },
+    {
+     "id": "X2",
+     "headline_md": "**Berkeley**: partly sunny, high near **62°**, low around **46°** tonight; dry (0%), no alerts",
+     "summary_md": "Thursday is near 64° with rain Thursday night (100%); Friday reaches about 68°.",
+     "source": {
+      "name": "NWS",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  },
+  {
+   "id": "worth-reading",
+   "title": "Worth reading in full",
+   "icon": "📖",
+   "body_md": null,
+   "items": [
+    {
+     "id": "R1",
+     "headline_md": "**The rest is chat: how we became obsessed with watching people talk**",
+     "summary_md": "A Guardian long read on why video podcasts of people talking in armchairs now dominate our media diets, and what that does to trust and attention.",
+     "source": {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk"
+     },
+     "details_md": null,
+     "details_updated": null
+    }
+   ]
+  }
+ ]
+}
