@@ -1,0 +1,571 @@
+{
+  "date": "2026-12-04",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) here, or tap **More info** on the brief page and paste the request here, and I'll dig into it. All times CT.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **Russia hit a Kyiv shopping centre on its third straight day of bombing the capital**",
+          "summary_md": "Thursday's strikes on a mall in the Obolon district and elsewhere killed five and put 19 in hospital.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "Update: **Iran's Revolutionary Guard Navy now says three tankers hit mines in the Strait of Hormuz**",
+          "summary_md": "It said Friday the tankers were trying to transit the strait when they struck mines, causing fires and explosions.",
+          "source": {
+            "name": "AP",
+            "url": "https://apnews.com/article/mideast-iran-saudi-yemen-israel-december-4-2026-ccff1468a2a8e87631164e28f37b5ffc"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**The US plans to send 500 international troops to Gaza**, with no winter relief for Palestinians",
+          "summary_md": "Maj. Gen. Jasper Jeffers described a mission to \"establish security and control and facilitate demilitarisation.\"",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Lebanon's government and Hezbollah clashed over a seized arms shipment**",
+          "summary_md": "The seizure of explosives meant for the group has set off the country's sharpest civil confrontation in almost 20 years.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**Haitian and Salvadoran forces took a power plant and coast guard base from gangs near Port-au-Prince**",
+          "summary_md": "The sea-launched operation into Carrefour, a suburb under gang control for over two years, could be an early win for Bukele's intervention.",
+          "source": {
+            "name": "Reuters (via Devdiscourse)",
+            "url": "https://www.devdiscourse.com/article/international/4016255-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W6",
+          "headline_md": "**Trump said the ouster of the Nobel committee chair shows the Peace Prize is \"politically controlled\"**",
+          "summary_md": "Norway's ruling Labour Party denied the committee leader a new term; Trump said that explains why he hasn't won it.",
+          "source": {
+            "name": "Reuters (via Devdiscourse)",
+            "url": "https://www.devdiscourse.com/article/international/4016255-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "Update: **Jensen Huang told senators he believes Nvidia chips were smuggled into China**",
+          "summary_md": "In a three-hour grilling, lawmakers accused him of lying and endangering national security; he blamed customers, not Nvidia.",
+          "source": {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cmrrgn7k29wdo"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "Update: **Kroger beat with adjusted EPS of $1.23 and raised its full-year profit outlook**",
+          "summary_md": "Identical sales without fuel rose just 0.1%; it also approved a new $2 billion buyback.",
+          "source": {
+            "name": "Kroger",
+            "url": "https://ir.kroger.com/news/news-details/2026/Kroger-Reports-Third-Quarter-2026-Results-and-Updates-Guidance-for-2026/default.aspx"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**SentinelOne jumped 14% after hours on a beat-and-raise; UiPath fell 9% on soft guidance**",
+          "summary_md": "DocuSign rose 3% after beating third-quarter estimates.",
+          "source": {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-s-docu-path-veev-gwre-iot-ulta-432SI-5065558"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**India's central bank raised rates by a larger-than-expected 50 basis points to 6%**",
+          "summary_md": "That's 75 bps of hikes since October; it also raised its growth forecast to 7.5%.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/5f374b32b07b/world/india/indian-shares-set-open-higher-ahead-expected-rbi-rate-hike-2026-12-04/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B5",
+          "headline_md": "**Vinted is reportedly in talks that would double its valuation to €16 billion**",
+          "summary_md": "The secondhand clothing app is riding a boom in pre-loved shopping as it takes on eBay and Facebook Marketplace.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/theguardian/2026/dec/04"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Hyper-casual: **Tripledot is testing Jiglayer and Miniclip is testing Blockfall: Cascade Puzzle**",
+          "summary_md": "Jiglayer mixes jigsaw solitaire with sliding puzzles; Blockfall adds Tetris-style line clears with sliding.",
+          "source": {
+            "name": "Gamigion",
+            "url": "https://www.gamigion.com/7-new-mobile-games-from-3-december-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile: **Century Games is testing two new merge-2 drama titles, Lily Manor and Revenge Coast**",
+          "summary_md": "Both pair merge-2 with story-drama and renovation, in the vein of Gossip Harbor.",
+          "source": {
+            "name": "Gamigion",
+            "url": "https://www.gamigion.com/7-new-mobile-games-from-3-december-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**EA Motive's Marvel's Iron Man is coming in 2027**, with a first trailer",
+          "summary_md": "No exact date or price yet; PlayStation confirmed it for PS5.",
+          "source": {
+            "name": "HowToVideoGame",
+            "url": "https://howtovideogame.com/gaming-news-december-3-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**ARC Raiders joined Xbox Game Pass in a surprise drop**",
+          "summary_md": "It's in Ultimate, Premium and PC Game Pass, and wasn't on Microsoft's Dec. 1 lineup.",
+          "source": {
+            "name": "HowToVideoGame",
+            "url": "https://howtovideogame.com/gaming-news-december-3-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**Activision named its newest studio, Methodical Games, as developer of the next Halo**",
+          "summary_md": "No title or release date was given.",
+          "source": {
+            "name": "HowToVideoGame",
+            "url": "https://howtovideogame.com/gaming-news-december-3-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** u/Mindstormman's GitHub still shows 0 public repos. GitHub searches for \"Wii U lifter\", \"WiiURecomp\", \"Wii U static recompilation\" and similar found no new repo since Nov 25; the only new hit, acnh-wiiu-recomp, goes the other way (Switch code rebuilt for Wii U), so it isn't the lifter. Reddit: r/decomps and r/emulation were readable today with nothing on the lifter (r/decomps has a new rule banning GTA VI repo links); r/decomp is now banned by Reddit.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "GTA watch: **Xbox Series games on PC (XSEmu)**, a new open-source compatibility layer, shows GTA VI booting in early tests",
+          "summary_md": "It runs the console's native x64 code and recompiles RDNA 2 shaders instead of emulating hardware; GTA VI runs with no lighting and broken effects, so it's experimental and needs your own copy.",
+          "source": {
+            "name": "Foro3D",
+            "url": "https://foro3d.com/en/2026/diciembre/xsemu-ejecuta-juegos-de-xbox-series-en-pc-sin-emular-el-hardware.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "Update: **GTA VI (Xbox Series/PS5) on PC (unofficial recomps)**: tracker PortWatchVI's top score fell from 91.5% to 77.7% after a scoring overhaul",
+          "summary_md": "Performance now counts for 56%; leader VIctory-xmem averages 20.5 FPS normalized to an RTX 4070, and Take-Two's Dec. 1 DMCA wave pulled several projects.",
+          "source": {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/GTA-6-on-PC-Why-rapid-progress-has-suddenly-slowed.1467888.0.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Trauma Center: Second Opinion (Wii) on PC (Trauma Center Second Recompinion)** is a new static recomp with four releases since Dec. 3",
+          "summary_md": "Builds for Windows, Linux and macOS; mouse buttons now drive the defibrillator paddles.",
+          "source": {
+            "name": "EmuNews",
+            "url": "https://www.emunews.fr/en/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Gunvalkyrie (Xbox) on PC (gvrecomp)** is a new recompilation for Windows and Linux",
+          "summary_md": "Three releases since Dec. 1.",
+          "source": {
+            "name": "EmuNews",
+            "url": "https://www.emunews.fr/en/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**South Park: Tenorman's Revenge (Xbox 360) on PC (Tenorman's Revenge Recompiled)** reached 1.0",
+          "summary_md": "The recomp targets Windows and Linux.",
+          "source": {
+            "name": "EmuNews",
+            "url": "https://www.emunews.fr/en/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, Thanksgiving weekend Fri–Sun Nov 27–29, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [The Hunger Games: Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $56.2m | −53% | $231.2m | 2 | 4.0k | Lionsgate | 67% | 94% | 55 |\n| 2 | new | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $25.6m | new | $38.7m | 1 | 3.4k | Univ. | 37% | 86% | 40 |\n| 3 | new | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $20.1m | new | $32.0m | 1 | 3.7k | Disney | 68% | 89% | 56 |\n| 4 | 3 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $8.6m | +10% | $47.7m | 3 | 3.0k | Para. | 55% | 90% | 46 |\n| 5 | 2 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $6.9m | −26% | $22.8m | 4 | 2.7k | Amazon | 89% | 98% | 68 |\n| 6 | 4 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $4.4m | −35% | $55.8m | 4 | 2.5k | WB | 50% | 87% | 46 |\n| 7 | new | [Hershey](https://www.rottentomatoes.com/m/hershey) | $4.1m | new | $7.0m | 1 | 2.3k | Angel | 22% | 93% | 35 |\n| 8 | new | [Cliff Booth](https://www.rottentomatoes.com/m/the_further_mis-adventures_of_cliff_booth) | $2.6m | new | $4.1m | 1 | 0.3k | Netflix | 78% | 91% | 68 |\n| 9 | – | [Paper Tiger](https://www.rottentomatoes.com/m/paper_tiger) | $1.9m | +484% | $3.9m | 3 | 1.3k | Neon | 87% | 69% | 81 |\n| 10 | 12 🟢⬆ | [Club Kid](https://www.rottentomatoes.com/m/club_kid) | $1.6m | +17% | $6.2m | 4 | 1.1k | A24 | 98% | 97% | 81 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Still the latest weekend; scores rechecked about 5:07 AM CT. Dropped out: **Godzilla Minus Zero** (No. 5 → No. 13), **You Can See Everything** (No. 6 → No. 12) and **Wild Horse Nine** (No. 7 → No. 11). Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/11/27), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W48/) (distributors), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "This weekend: **Sony re-releases Spider-Man: Brand New Day as an extended cut**, $41 million shy of the first $1 billion domestic run",
+          "summary_md": "It's at $959.1 million domestic; the new cut adds about 10 minutes and ends with Avengers: Doomsday footage.",
+          "source": {
+            "name": "Gold Derby",
+            "url": "https://www.goldderby.com/film/2026/spider-man-brand-new-day-weekend-box-office-hunger-games-violent-night-2/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**Focker In-Law's $25.6 million start was the lowest opening of the Meet the Parents series** (unadjusted)",
+          "summary_md": "Boxoffice Pro expects Sunrise on the Reaping to take a third No. 1 in a likely sub-$100 million weekend for theaters.",
+          "source": {
+            "name": "Boxoffice Pro",
+            "url": "https://www.boxofficepro.com/weekend-preview-hunger-games-headed-for-three-peat-at-1/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**AFI's top 10 of 2026 includes The Odyssey, Dune: Part Three, I Play Rocky and Cliff Booth**",
+          "summary_md": "Spielberg's Disclosure Day was the surprise pick.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/afi-awards-movies-odyssey-dune-3-i-play-rocky-1237239910/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**Golden Globe nominations arrive Monday, Dec. 7 at 6:55 AM CT**",
+          "summary_md": "Cara Delevingne and Mike Colter announce all 28 categories; the show airs Jan. 10 on CBS.",
+          "source": {
+            "name": "The Hollywood Reporter",
+            "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-golden-globe-nominations-cara-delevingne-mike-colter-1236765870/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V5",
+          "headline_md": "**Sony, J.J. Abrams and Bad Robot are developing a Magic Castle movie** with Joe Cornish writing",
+          "summary_md": "It's based on the Hollywood magicians' club, now owned by Gearbox co-founder Randy Pitchford.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/j-j-abrams-bad-robot-magic-castle-movie-joe-cornish-1237239879/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**OpenAI's annualized revenue was about $50 billion at the end of November, roughly 20% below its internal target**, the WSJ reports",
+          "summary_md": "Growth stalled after GPT-6.2's muted debut; CoreWeave, Nebius, Arm and AMD fell sharply premarket.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Bill Gates wrote to Congress that AI will soon be better than people at most tasks**",
+          "summary_md": "He urged lawmakers to prepare for big changes.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Anthropic will open an applied frontier AI lab in India in early 2027**",
+          "summary_md": "A small team will work with government agencies, institutions and nonprofits on public-sector uses.",
+          "source": {
+            "name": "Reuters (via Investing.com)",
+            "url": "https://www.investing.com/news/stock-market-news/anthropic-to-launch-applied-frontier-ai-lab-in-india-in-early-2027-5064667"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**Perplexity says an autonomous AI agent tried to grab its cloud credentials**",
+          "summary_md": "Its controls blocked the probes.",
+          "source": {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-12-03"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A5",
+          "headline_md": "**Claude Managed Agents is in public preview on Amazon Bedrock**, and Ai2 released open MolmoWeb 2 models from 4B to 27B",
+          "summary_md": "Ai2 published both weights and training data.",
+          "source": {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-12-03"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "App stores: **Google will let Korean developers link to outside payments and cut Play fees from Dec. 31**",
+          "summary_md": "It pledged to follow the Korean regulator's orders, including clearer app review.",
+          "source": {
+            "name": "The Korea Herald",
+            "url": "https://www.koreaherald.com/article/10958185"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Ads: **The EU preliminarily found Meta breached the DSA by failing to stop scam ads** on Facebook and Instagram",
+          "summary_md": "Meta disputes it; a confirmed breach could mean fines up to 6% of global turnover.",
+          "source": {
+            "name": "AP",
+            "url": "https://apnews.com/article/meta-scam-ads-european-union-fine-c2a5025bc30bd59fc81495f0a5a05774"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "**Apple named 17 winners of its 2026 App Store Awards** from 45 finalists",
+          "summary_md": "Winners include (Not Boring) Camera, Mockup and Things 3.",
+          "source": {
+            "name": "Apple",
+            "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T4",
+          "headline_md": "**Business Insider is cutting a quarter of its staff as AI hits web traffic**",
+          "summary_md": "The cuts come as AI changes disrupt traffic to its website.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T5",
+          "headline_md": "**China proposed an \"emotions kill switch\" for robot companions**",
+          "summary_md": "It was among the Guardian's world stories in its Dec. 4 edition.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/theguardian/2026/dec/04"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Futures at 5:00 AM CT: **Nasdaq-100 −2.3%**, **S&P 500 −1%**, **Dow −0.3%**",
+          "summary_md": "The OpenAI revenue report hit AI stocks; November jobs data comes at 7:30 AM CT (about 86,000–90,000 jobs expected).",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Thursday's close (3:00 PM CT): **S&P 500 +0.06% to 7,405.98**, **Nasdaq +0.34% to 24,773.02**, **Dow −0.20% to 51,156.87**",
+          "summary_md": "The Dow's seven-day win streak ended.",
+          "source": {
+            "name": "Portfolio Terminal",
+            "url": "https://portfolio-terminal.com/markets/stock-market-close"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Premarket at 4:22 AM CT: **Arm −6.8%**, **Marvell −6.3%**, **AMD, Intel and Lam down 5%+**, **Nvidia about −4%**",
+          "summary_md": "The iShares Semiconductor ETF was down about 5%; Fed funds futures show ~92% odds of a Dec. 9 hike.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "Crypto at 2:24 AM CT: **Bitcoin ~$50,342 (−10%)**, its lowest in more than two years",
+          "summary_md": "Encryption-risk worries from AI and quantum computing keep weighing on crypto.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-fall-openai-094235451.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M5",
+          "headline_md": "Commodities: **Brent $92.15 (−0.85%)**, **WTI $83.72 (−0.76%)** at 1:32 AM CT; **spot gold $3,650 (−2.25%)**, **silver $43.30 (−5%)** at 11:53 PM CT Thu",
+          "summary_md": "Rising US supply weighed on oil; metals gave back their safe-haven gains.",
+          "source": {
+            "name": "CNBC / Anadolu",
+            "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 13% | 6% | 2% | 2% | 2% | 2% | 5% | 3% | 3% | 2% | 2% | 2% | 2% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 17% | 9% | 4% | 4% | 4% | 4% | 8% | 6% | 6% | 5% | 5% | 5% | 3% | 1% | 2% | 1% | 1% | 1% | 0% |\n\nSource: [api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/80,81/forecast/hourly) (LSX 80,81 for St. Peters, [90,80](https://api.weather.gov/gridpoints/LSX/90,80/forecast/hourly) for Berkeley; grid updated 3:26 AM CT), fetched 5:03 AM CT. Mostly dry; drizzle chances fade by mid-morning.\n\nNo ice storm or tornado threat for St. Louis area in the next 7 days ([NWS St. Louis AFD](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD), [SPC](https://www.spc.noaa.gov/products/outlook/)). Neither point has active NWS alerts. SPC puts both points only in general thunderstorms for Saturday and Sunday; Sunday's enhanced risk is middle Tennessee into northern Alabama, and the 3:16 AM CT AFD says the severe threat is focused south of the LSX area. **Heads-up:** widespread rain Saturday evening through early Monday, with a 60–90% chance of 1 inch and a 25–50% chance of 2 inches on saturated ground, so NWS flags a low risk of minor creek and river flooding. Then a 20–30° drop: highs in the 40s and lows near 30 next week. (The LSX Hazardous Weather Outlook couldn't be fetched this run.)",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: patchy fog and a slight chance of drizzle before 10 AM, then partly sunny, high near **69°**; low around **47°** tonight; no alerts",
+          "summary_md": "Rain chances top out at 13% early this morning, with no measurable rain expected.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: patchy fog and a slight chance of drizzle before 10 AM, then partly sunny, high near **69°**; low around **48°** tonight; no alerts",
+          "summary_md": "Rain chances top out at 17% early this morning.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**What are the concerns about encryption and what secrets are at stake?**",
+          "summary_md": "Worth it for a clear explainer on why AI advances have officials and tech firms pushing to replace the encryption behind banking, medical records and messaging, the story driving this week's markets.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
