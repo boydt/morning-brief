@@ -1,0 +1,538 @@
+{
+  "date": "2026-12-05",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) here, or tap **More info** on the brief page and paste the request here, and I'll dig into it. All times CT.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "**A US F-16 went down near the Strait of Hormuz; the pilot was rescued**",
+          "summary_md": "Trump said nobody knows exactly what happened; CENTCOM confirmed the rescue, and the WSJ reported a US drone vessel picked him up.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "Update: **US forces destroyed a second Iranian sea drone trying to lay mines in Hormuz**",
+          "summary_md": "CENTCOM said an aircraft hit the IRGC drone Thursday, the second such strike in a week.",
+          "source": {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261205/8ea3364f78e142f986a99d25006bcd49/c.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Iran says Hormuz stays closed until seven conditions are met**",
+          "summary_md": "President Pezeshkian said Tehran is open to talks with Washington but wants guarantees against new attacks and compensation, while Trump said more strikes would \"make sense.\"",
+          "source": {
+            "name": "World Watch",
+            "url": "https://worldwatch.media/en/digest/2026-12-05"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**John Bolton was sentenced to six months in prison** and fined over $2 million",
+          "summary_md": "He pleaded guilty to unlawfully keeping national defense information; the judge said probation wasn't enough.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**The Supreme Court cleared the way for the first US military execution since 1961**",
+          "summary_md": "It denied Fort Hood shooter Nidal Hasan's stay request with no dissents; he faces a firing squad.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W6",
+          "headline_md": "**Russia told the IAEA five people died at the Sarov nuclear center** during an explosives experiment",
+          "summary_md": "Separately, Indonesian police said Papua independence clashes on Dec. 1–2 killed at least 62.",
+          "source": {
+            "name": "World Watch",
+            "url": "https://worldwatch.media/en/digest/2026-12-05"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**The US unexpectedly lost 6,000 jobs in November**; unemployment dipped to 4%",
+          "summary_md": "Economists expected +86,000, October was revised down to +144,000, and wages rose 0.2% on the month.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Nvidia delayed its quarterly SEC filing over material weaknesses in internal controls**",
+          "summary_md": "It had promised on Nov. 17 to file within weeks; separately, House chairmen said Jensen Huang said \"I do not recall\" 138 times in a sworn interview.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/202612048254/dow-jones-top-company-headlines-at-7-pm-et-nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-openai"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**The SEC says brokerage Freedom Holding ran a $4 billion fraud** promising hot IPO shares",
+          "summary_md": "The agency says it faked holdings in deals like Airbnb.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/202612048254/dow-jones-top-company-headlines-at-7-pm-et-nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-openai"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**Cable One says it's \"at bankruptcy's doorstep\"** over a blocked $480 million acquisition",
+          "summary_md": "Its lawyer said it needs a judge to lift a restraining order to negotiate a rescue deal.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/202612048254/dow-jones-top-company-headlines-at-7-pm-et-nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-openai"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B5",
+          "headline_md": "**The OECD raised its 2026 global growth forecast to 3.2%**, and Christine Lagarde will chair the World Economic Forum",
+          "summary_md": "OECD sees 3.3% in 2027 and 2028; Lagarde starts at the WEF in the second half of March after leaving the ECB.",
+          "source": {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261205/8ea3364f78e142f986a99d25006bcd49/c.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Hyper-casual: **Circle Games' stack-sort puzzler Tidy Room! hit No. 4 on the US iOS free chart**",
+          "summary_md": "The Tencent-backed Istanbul studio passed 700,000 downloads in about a week with 150,000+ peak daily installs, using a sorting loop borrowed from China's mini-game scene.",
+          "source": {
+            "name": "Gamigion",
+            "url": "https://www.gamigion.com/how-a-tencent-backed-turkish-studio-took-the-stack-sort-puzzle-trend-to-4-on-the-us-ios-free-chart/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile: **Dispatch launches on mobile Dec. 9, and AdHoc confirmed Season 2**",
+          "summary_md": "Season 1 choices carry over and Aaron Paul returns; no date or platforms yet.",
+          "source": {
+            "name": "How To Video Game",
+            "url": "https://howtovideogame.com/gaming-news-december-4-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "Update: **Marvel's Iron Man was pulled from The Game Awards after an August leak**, Bloomberg says",
+          "summary_md": "EA still plans another big announcement at the Dec. 10 show; the Dec. 3 trailer drew a reported 14 million views in under a day.",
+          "source": {
+            "name": "Gagadget",
+            "url": "https://gagadget.com/en/737132-leak-pulled-marvels-iron-man-from-the-game-awards-bloomberg-says/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**Marvel's Wolverine got a free update with a permadeath mode**",
+          "summary_md": "\"The Death of Wolverine\" resets your story on one death, plus four Nightmare Trials and a new suit on PS5.",
+          "source": {
+            "name": "How To Video Game",
+            "url": "https://howtovideogame.com/gaming-news-december-4-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**Genshin Impact Version 7.3 arrives Dec. 16**",
+          "summary_md": "HoYoverse named it \"The World She Loves\" with two event wishes on day one.",
+          "source": {
+            "name": "How To Video Game",
+            "url": "https://howtovideogame.com/gaming-news-december-4-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** u/Mindstormman's GitHub still shows 0 public repos, and a GitHub search for \"Wii U lifter\", \"WiiURecomp\" and \"Wii U recomp\" turned up no new lifter repo (only homebrew and the older BOTW decomp). r/decomps and r/emulation were readable today via WebFetch with nothing on the lifter; old.reddit.com is now login-only.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "GTA watch update: **GTA VI (Xbox Series) on PC (Darner, formerly VIctory-NVIDIA)** got a Dec. 3 build about 30% faster",
+          "summary_md": "A benchmark shows high-30s to 40 FPS at 1440p with DLSS Quality on an RTX 5080; ray tracing works but drops to the high 20s with pacing issues. Unofficial, needs a leaked build, and Take-Two keeps issuing takedowns.",
+          "source": {
+            "name": "Digital Citizen",
+            "url": "https://www.digitalcitizen.life/unofficial-gta-6-pc-port-reaches-40-fps-at-1440p-on-rtx-5080-with-a-30-performance-improvement/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Pikmin 4 (Switch) on PC (Pluckomp)** hit its first alpha, v0.2.0",
+          "summary_md": "The static recompilation boots, plays the opening and first level, saves, and adds FSR 1 plus experimental FSR 3.1 and DLSS; it needs your own dump and keys.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/TheDemandingNinja/Pluckomp/releases/tag/v0.2.0"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Switch emulator NXEmu** posted 217 FPS in a Tears of the Kingdom scene vs. the TOTK recomp",
+          "summary_md": "The poster's test of a PGO build in a pull request on an RTX 5070 Ti; the recomp still uses less RAM and CPU, and Eden hit 94 FPS in the same scene.",
+          "source": {
+            "name": "r/emulation",
+            "url": "https://www.reddit.com/r/emulation/new/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Tenchu Z (Xbox 360) on PC (TenchuZ-PC)** is fully playable as a native Windows/Linux port",
+          "summary_md": "Built with XenonRecomp-style static recompilation, it adds 60+ FPS, up to 4x resolution, HDR10, texture-pack mods and experimental System Link; bring your own disc.",
+          "source": {
+            "name": "r/decomps",
+            "url": "https://www.reddit.com/r/decomps/new/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**Kid Icarus: Uprising (3DS) on PC (UprisingRecompiled)** v0.3.7 is 22–42% faster",
+          "summary_md": "A compiler and Vulkan overhaul, multi-key bindings and Switch 2 controller USB support, on Windows, Linux and macOS.",
+          "source": {
+            "name": "EmuNews",
+            "url": "https://www.emunews.fr/en/updates/2.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, Thanksgiving weekend Fri–Sun Nov 27–29, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [The Hunger Games: Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $56.2m | −53% | $231.2m | 2 | 4.0k | Lionsgate | 67% | 94% | 55 |\n| 2 | new | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $25.6m | new | $38.7m | 1 | 3.4k | Univ. | 38% | 86% | 40 |\n| 3 | new | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $20.1m | new | $32.0m | 1 | 3.7k | Disney | 69% | 89% | 57 |\n| 4 | 3 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $8.6m | +10% | $47.7m | 3 | 3.0k | Para. | 55% | 90% | 46 |\n| 5 | 2 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $6.9m | −26% | $22.8m | 4 | 2.7k | Amazon | 89% | 98% | 68 |\n| 6 | 4 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $4.4m | −35% | $55.8m | 4 | 2.5k | WB | 50% | 87% | 45 |\n| 7 | new | [Hershey](https://www.rottentomatoes.com/m/hershey) | $4.1m | new | $7.0m | 1 | 2.3k | Angel | 22% | 93% | 35 |\n| 8 | new | [Cliff Booth](https://www.rottentomatoes.com/m/the_further_mis-adventures_of_cliff_booth) | $2.6m | new | $4.1m | 1 | 0.3k | Netflix | 77% | 91% | 68 |\n| 9 | – | [Paper Tiger](https://www.rottentomatoes.com/m/paper_tiger) | $1.9m | +484% | $3.9m | 3 | 1.3k | Neon | 87% | 69% | 81 |\n| 10 | 12 🟢⬆ | [Club Kid](https://www.rottentomatoes.com/m/club_kid) | $1.6m | +18% | $6.2m | 4 | 1.1k | A24 | 98% | 97% | 81 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Still the latest reported weekend (Dec 4–6 estimates arrive Sunday); grosses and scores rechecked about 5:20 AM CT. Dropped out: **Godzilla Minus Zero** (No. 5 → No. 13), **You Can See Everything** (No. 6 → No. 12) and **Wild Horse Nine** (No. 7 → No. 11). Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/11/27), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W48/) (distributors), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "This weekend: **Violent Night 2 made $950,000 in Thursday previews**, tracking for $10–12 million",
+          "summary_md": "Universal's R-rated sequel with David Harbour and Kristen Bell cost $25 million; the original opened to $13 million.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/box-office/box-office-violent-night-2-previews-1236964867/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**Hunger Games: Sunrise on the Reaping is forecast for a third straight No. 1** at $20–28 million",
+          "summary_md": "Boxoffice Pro expects a sub-$100 million overall weekend with weak newcomers, including Behemoth! and the extended Spider-Man re-release.",
+          "source": {
+            "name": "Boxoffice Pro",
+            "url": "https://www.boxofficepro.com/weekend-preview-hunger-games-headed-for-three-peat-at-1/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**The first Spider-Man: Beyond the Spider-Verse trailer is playing only in theaters** before the Brand New Day re-release",
+          "summary_md": "It goes online Monday; Sony also shared a new poster.",
+          "source": {
+            "name": "Gizmodo",
+            "url": "https://gizmodo.com/the-first-spider-man-beyond-the-spider-verse-trailer-is-now-in-theaters-2000849345"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**Zoë Kravitz will direct The Void Wife** for Skydance's Republic Pictures",
+          "summary_md": "A genre-bending apocalypse comedy from Kate Folk's short story, adapted by Succession writer Will Arbery.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/zoe-kravitz-the-void-wife-1237240938/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "Update: **The NSA reportedly asked OpenAI and Anthropic to pause AI cryptography research**",
+          "summary_md": "NYT and FT report the request followed private findings; the UK's NCSC said \"that discovery is valid\" but there's no immediate danger.",
+          "source": {
+            "name": "heise online",
+            "url": "https://www.heise.de/en/news/NSA-asked-OpenAI-and-Anthropic-to-pause-AI-cryptography-research-11548799.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**China-linked hackers likely used an AI tool called Artex to break into US government systems**, including CIA and FBI networks",
+          "summary_md": "The New York Times reported it, citing US officials.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-5-2026/4148543"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**MiniMax launched M4, a 2.74-trillion-parameter model, with open weights promised \"within weeks\"**",
+          "summary_md": "It has 66 billion active parameters and a 1M-token context and was trained on Chinese compute.",
+          "source": {
+            "name": "Bitdoze",
+            "url": "https://www.bitdoze.com/news/2026-12-04/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**Alibaba released Qwen4-35B-A3B**, an Apache-2.0 multimodal model with a 1M-token context",
+          "summary_md": "It runs about 3.8B active parameters and has day-one llama.cpp and vLLM support.",
+          "source": {
+            "name": "Bitdoze",
+            "url": "https://www.bitdoze.com/news/2026-12-04/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A5",
+          "headline_md": "**Anthropic is being fast-tracked into the Nasdaq-100** weeks after its market debut",
+          "summary_md": "Index inclusion is the latest boost for a stock that's been on a tear.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/202612048254/dow-jones-top-company-headlines-at-7-pm-et-nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-openai"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "Ads: **YouTube is weighing letting advertisers buy through outside ad-tech firms** like The Trade Desk and Yahoo",
+          "summary_md": "It would reverse a decade-old Google-tools-only policy, possibly as soon as Q1; The Trade Desk rose 7%+ on the report.",
+          "source": {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/youtube-discusses-opening-ad-sales-to-outside-firms-the-information-reports-5067572"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "App stores: **iPhone Duo-optimized apps doubled to 400,000 in about two weeks**",
+          "summary_md": "Games lag; App Store iPhone Game of the Year Ball x Pit still isn't optimized for the foldable.",
+          "source": {
+            "name": "AppleInsider",
+            "url": "https://appleinsider.com/articles/26/12/04/number-of-iphone-duo-optimized-apps-doubles-again-in-two-weeks"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "**DoorDash says hackers used AI tools to expose customer data**",
+          "summary_md": "It's the latest company hit by an AI-aided cyberattack.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/202612048254/dow-jones-top-company-headlines-at-7-pm-et-nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-openai"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": "Weekend: US stock and index futures markets are closed until Sunday evening. Gold left out: sources this run gave conflicting Friday prices.",
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Friday's close (3:34 PM CT report): **S&P 500 −1.47%**, **Nasdaq 100 −2.59%**, **Dow −0.77%**",
+          "summary_md": "An OpenAI revenue-slowdown report and weak payrolls hit AI stocks, wiping out the week's gains.",
+          "source": {
+            "name": "Barchart",
+            "url": "https://www.barchart.com/story/news/9148025/stocks-end-sharply-lower-on-tech-worries-and-weak-us-payrolls"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Movers Friday: **CoreWeave −12%+**, **Arm −10%+**, **Oracle −9%+**, **AMD and Broadcom −7%+**",
+          "summary_md": "The iShares Semiconductor ETF fell 6%+; crypto miners MARA and Galaxy dropped 12%+.",
+          "source": {
+            "name": "Barchart",
+            "url": "https://www.barchart.com/story/news/9148025/stocks-end-sharply-lower-on-tech-worries-and-weak-us-payrolls"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Crypto at 4:55 AM CT: **Bitcoin ~$43,616 (−14.8% in 24 hours)**",
+          "summary_md": "Encryption-security fears tied to AI and quantum advances are driving the selloff.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/BTC-USD/history/?p=BTC-USD"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "Oil Friday settle: **WTI $83.15 (−$1.21)**, **Brent $91.63 (−$1.31)**",
+          "summary_md": "Prices slid on risk-off mood and record US output despite Hormuz risks.",
+          "source": {
+            "name": "Newsquawk",
+            "url": "https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-121-lower-at-8315bbl"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M5",
+          "headline_md": "Rates: **10-year Treasury yield fell to 5.01%**; markets price a 100% chance of a Fed hike Dec. 8–9",
+          "summary_md": "Michigan sentiment rose to a 10-month high of 55.7 and 1-year inflation expectations eased to 3.5%.",
+          "source": {
+            "name": "Barchart",
+            "url": "https://www.barchart.com/story/news/9148025/stocks-end-sharply-lower-on-tech-worries-and-weak-us-payrolls"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "**Hourly chance of precipitation today, Sat Dec 5 (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 2% | 2% | 2% | 2% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 3% | 6% | 11% | 20% 🌧 | 33% 🌧 | 48% 🌧 |\n| Berkeley | 2% | 2% | 2% | 2% | 2% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 3% | 6% | 10% | 18% 🌧 | 30% 🌧 | 44% 🌧 |\n\nSource: [api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/80,81/forecast/hourly) (LSX 80,81 for St. Peters, [90,80](https://api.weather.gov/gridpoints/LSX/90,80/forecast/hourly) for Berkeley; grid updated 3:56 AM CT), fetched about 5:15 AM CT. Dry all day; light rain chances start building after 9 PM.\n\nNo ice storm or tornado threat for St. Louis area in the next 7 days ([NWS St. Louis AFD](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD), [SPC](https://www.spc.noaa.gov/products/outlook/)). Neither point has active NWS alerts. SPC's severe risk areas are south of us (southern Plains/Ark-La-Tex tonight, Tennessee Valley Sunday; Monday none). **Heads-up:** NWS (3:19 AM CT AFD) expects widespread rain and a few thunderstorms tonight into Sunday, mostly midnight to sunrise, with a 70–90% chance of 1 inch and 30–50% chance of 2 inches; brief 1-inch-per-hour bursts but a minimized flash-flood threat, and any Sunday storms carry a low chance of strong wind. Then highs in the 40s and lows in the 30s (upper 20s in spots) all week. (The LSX Hazardous Weather Outlook returned no product this run.)",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: mostly cloudy, high near 58, low around 51 tonight; rain arrives after 9 PM",
+          "summary_md": "Rain and possible thunderstorms overnight (100% chance), 70–90% odds of 1 inch+ by Sunday; Sunday high near 64 then falling. No active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: mostly cloudy, high near 59, low around 52 tonight; rain arrives after 9 PM",
+          "summary_md": "Same overnight rain and storm chances (100%), Sunday high near 64 with gusts to 22 mph. No active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**GTA 6 on PC: Why rapid progress has suddenly slowed**",
+          "summary_md": "A clear look at how the PortWatchVI scoring overhaul and Take-Two's takedowns reset expectations for the unofficial GTA VI ports.",
+          "source": {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/GTA-6-on-PC-Why-rapid-progress-has-suddenly-slowed.1467888.0.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
