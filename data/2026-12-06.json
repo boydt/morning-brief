@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-06",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) here, or tap **More info** on the brief page and paste the request here, and I'll dig into it. All times CT. It's Sunday, so US markets are closed; stock futures reopen at 5 PM CT.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **Iran's military says the US F-16 that crashed near Hormuz was shot down by another US F-16**",
+          "summary_md": "Iran's Khatam al-Anbiya headquarters blamed a CENTCOM misidentification, and the semi-official Mehr agency withdrew its earlier claim that Iranian air defenses downed the jet; CENTCOM didn't immediately comment.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.investing.com/news/world-news/irans-military-blames-friendly-fire-for-us-f16-crash-mehr-retracts-claim-iran-downed-jet-5068735"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "Update: **The Army executed Fort Hood gunman Nidal Hasan by firing squad**, the first US military execution since 1961",
+          "summary_md": "Hasan, who killed 13 people in 2009, was pronounced dead at 1:17 PM CT Saturday at Fort Hood.",
+          "source": {
+            "name": "Stars and Stripes",
+            "url": "https://www.stripes.com/branches/army/2026-12-05/army-execution-nidal-hasan-fort-hood-23670821.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Militants killed 8 hostages, including an Australian and two South Africans, at Pakistan's Reko Diq mining camp**",
+          "summary_md": "Pakistan says all seven attackers in Balochistan are dead, and Barrick has suspended operations at the copper and gold project.",
+          "source": {
+            "name": "AP",
+            "url": "https://apnews.com/article/pakistan-mine-attack-balochistan-foreign-hostages-4ff3de6b25722bbe7c1442e28301a68b"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Israel's Gadi Eisenkot faces a midnight deadline tonight (Israel time) to form a government and unseat Netanyahu**",
+          "summary_md": "He was expected to declare he can form one even without a final answer from United Torah Judaism; otherwise he can ask for 14 more days.",
+          "source": {
+            "name": "Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-expected-to-declare-today-that-he-can-form-government-even-without-answer-from-utj/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**A Russian missile strike on Kyiv killed two people and injured 17** overnight into Friday",
+          "summary_md": "Private homes were destroyed in the Dniprovskyi district, and a 15-year-old boy was among the injured.",
+          "source": {
+            "name": "Ukrinform",
+            "url": "https://www.ukrinform.net/rubric-ato/4191932-russian-attacks-on-kyiv-kill-two-injure-17-across-four-districts.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W6",
+          "headline_md": "**Iran says it has opened talks with Gulf states on a new regional security framework**",
+          "summary_md": "FM Abbas Araghchi said at the Doha Forum that \"some form of dialogue\" has begun, and he met Saudi FM Faisal bin Farhan.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/middle-east/iran-s-araghchi-says-some-form-of-dialogue-has-begun-with-gulf-states/4149000"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W7",
+          "headline_md": "**Marine Le Pen met Giorgia Meloni in Rome today**, a thaw ahead of 2027 elections",
+          "summary_md": "The two right-wing leaders are still divided on Ukraine, NATO and the EU budget.",
+          "source": {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/12/06/le-pen-meets-italian-pm-meloni-as-she-eyes-european-alliances"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**TSMC says its Arizona investment is still $265 billion**, not $365 billion",
+          "summary_md": "After the chairman announced \"an additional $100 billion\" at a groundbreaking with Trump, TSMC told Reuters that figure was already part of the $265 billion total; the White House still says $365 billion.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.investing.com/news/stock-market-news/tsmc-says-it-has-not-increased-investment-in-arizona-factory-5068464"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**MUFG agreed to buy up to 75% of Thailand's Bank of Ayudhya for up to $5.61 billion**",
+          "summary_md": "It would be the biggest Southeast Asian deal by a Japanese bank, and GE is selling its 25.33% stake; Thai approval is needed because foreign ownership is capped at 49%.",
+          "source": {
+            "name": "The Edge (Reuters)",
+            "url": "https://theedgemalaysia.com/article/mufg-buys-us56b-stake-thai-lender"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Hyper-casual: **Puzzle players grew 6.2% and casual players 4.1% around GTA VI's launch week**, while strategy and RPG lost players",
+          "summary_md": "Freecash data shows strategy and RPG were the only mobile genres to lose players in the US and UK during launch week (Nov 16–22).",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/mobile-strategy-games-see-biggest-player-declines-following-gta-6-launch/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile: **HoYoverse launched its life sim Petit Planet worldwide** on PC, iOS and Android",
+          "summary_md": "The free-to-play game passed 10 million pre-registrations, and a Switch 2 version is planned for 2027.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**Fortnite Infinite lets battle royale winners carry their loadout into another live match**",
+          "summary_md": "Epic's \"next era\" also adds a limited-time first-person battle royale mode as Fortnite nears its 10th anniversary.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**The Talos Principle 3 arrives March 11, 2027**",
+          "summary_md": "Croteam's trilogy finale is coming to PC, PS5 and Xbox Series X|S.",
+          "source": {
+            "name": "Polygon",
+            "url": "https://www.polygon.com/the-talos-principle-3-release-date/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** GitHub searches for \"Wii U lifter\", \"wiiu lifter\" and new Wii U recomp repos (created since Dec 3) found no lifter repo, only older tools such as RebrewU and nWiiURecomp. (u/Mindstormman's GitHub profile couldn't be read this run because GitHub rate-limited the request.) r/decomps and r/emulation were readable via WebFetch with nothing on the lifter. Also out this week: **Super Mario RPG (Switch) on PC (SMRPG Recomp)** beta 0.61.0 and **Metal Gear Solid: The Twin Snakes (GameCube) on PC (Twin Snakes Recomp 1.0)** ([Recomp weekly](https://recompsoftware.com/this-week/)).",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "Update: **Demon's Souls remake (PS5) on Windows (Regaliant)** has had 11 releases since Nov 23; 0.1.10 adds the US version",
+          "summary_md": "It runs the game's own x86-64 code with Windows versions of the PS5 system libraries and Vulkan graphics, with no CPU emulation; it needs a decrypted v1.07 copy, and online doesn't work.",
+          "source": {
+            "name": "Recomp weekly (Dec 6)",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "GTA watch update: **GTA VI (Xbox Series/PS5) on PC (unofficial recomps)**: Take-Two has now had nearly 14,000 GitHub repos removed since Nov 24",
+          "summary_md": "21 more notices on Dec 1 and 3 hit VIctory, XCL, ScarlettPort and a Leonida continuation; fake GTA VI ports and KytyPS5 builds carrying malware are also spreading on GitHub, so avoid them.",
+          "source": {
+            "name": "Recomp weekly (Dec 6)",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Bandai Namco had GitHub remove Tekken 6 (Xbox 360), Ace Combat 6 (Xbox 360), Ace Combat X (PSP) and Rage Racer PC recomps**",
+          "summary_md": "Two Dec 3 DMCA notices took down 41 repos; the Tekken notice also argues that the ReXGlue SDK's built-in Xbox 360 decryption breaks US anti-circumvention law.",
+          "source": {
+            "name": "Recomp weekly (Dec 6)",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Star Wars Rogue Squadron III: Rebel Strike (GameCube) on PC (Red Three)** is playable start to finish",
+          "summary_md": "The fork of Rogue Leader recomp Red Two runs on Windows and Linux with co-op, split-screen versus and up to 4K; Red Two hit v1.5 the same day.",
+          "source": {
+            "name": "Recomp weekly (Dec 6)",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**Soulcalibur II (Xbox) on PC, Mac, Linux and Android (Soulcalibur II Recomp)** left beta at 1.0",
+          "summary_md": "Link and Heihachi are built from your own GameCube and PS2 discs; 1.1.0 on Dec 4 added CRT output and online fixes.",
+          "source": {
+            "name": "Recomp weekly (Dec 6)",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E6",
+          "headline_md": "**Sonic Adventure (Dreamcast) decomp** posted its first release candidate",
+          "summary_md": "It rebuilds all 247 binaries byte for byte and adds a 60 fps mode, 16:9 widescreen and bug fixes, for testing on real Dreamcast hardware.",
+          "source": {
+            "name": "Recomp weekly (Dec 6)",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, Thanksgiving weekend Fri–Sun Nov 27–29, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [The Hunger Games: Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $56.2m | −53% | $231.2m | 2 | 4.0k | Lionsgate | 67% | 94% | 55 |\n| 2 | new | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $25.6m | new | $38.7m | 1 | 3.4k | Univ. | 38% | 86% | 40 |\n| 3 | new | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $20.1m | new | $32.0m | 1 | 3.7k | Disney | 69% | 90% | 57 |\n| 4 | 3 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $8.6m | +10% | $47.7m | 3 | 3.0k | Para. | 55% | 90% | 46 |\n| 5 | 2 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $6.9m | −26% | $22.8m | 4 | 2.7k | Amazon | 88% | 98% | 68 |\n| 6 | 4 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $4.4m | −35% | $55.8m | 4 | 2.5k | WB | 50% | 87% | 45 |\n| 7 | new | [Hershey](https://www.rottentomatoes.com/m/hershey) | $4.1m | new | $7.0m | 1 | 2.3k | Angel | 22% | 93% | 35 |\n| 8 | new | [Cliff Booth](https://www.rottentomatoes.com/m/the_further_mis-adventures_of_cliff_booth) | $2.6m | new | $4.1m | 1 | 0.3k | Netflix | 77% | 91% | 68 |\n| 9 | – | [Paper Tiger](https://www.rottentomatoes.com/m/paper_tiger) | $1.9m | +484% | $3.9m | 3 | 1.3k | Neon | 87% | 69% | 81 |\n| 10 | 12 🟢⬆ | [Club Kid](https://www.rottentomatoes.com/m/club_kid) | $1.6m | +18% | $6.2m | 4 | 1.1k | A24 | 98% | 97% | 81 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Still the latest fully reported weekend: Dec 4–6 Sunday estimates usually post later Sunday morning (Saturday projections are in V1–V3). Grosses and scores rechecked about 5:10 AM CT (I Play Rocky's critics score is now 88%, Hexed's audience score 90%). Dropped out: **Godzilla Minus Zero** (No. 5 → No. 13), **You Can See Everything** (No. 6 → No. 12) and **Wild Horse Nine** (No. 7 → No. 11). Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/11/27), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W48/) (distributors), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "This weekend (Saturday projections): **Sunrise on the Reaping is headed for a third straight No. 1 with about $22 million**",
+          "summary_md": "That would tie Mockingjay Part 1's $22 million, though the whole weekend is pegged near $77.5 million, down 50% from last year's record frame.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**Violent Night 2 is opening to about $8 million at No. 3**, below its $10–12 million tracking",
+          "summary_md": "That's about 40% under the first film's $13.4 million start, after a $3.05 million Friday.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/news/box-office-hunger-games-sunrise-on-reaping-violent-night-2-1236966561/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Disney's Hexed is set to fall 69% to about $6.3 million** in its second weekend",
+          "summary_md": "Deadline calls it a bomb, and Sony's Spider-Man: Brand New Day re-release adds about $4.85 million for a $936.9 million total.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**Indian film Vrushakarma is projected at about $1.75 million from just 355 theaters**, good for No. 9",
+          "summary_md": "Its $505,000 Friday gave it one of the strongest per-theater averages in the top 10.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**OpenAI says an AI model disproved the smooth 4D Poincaré conjecture**",
+          "summary_md": "Its model built infinitely many distinct smooth 4D spheres; Nature says this would close a century-old topology saga if verified, and peer review is still pending.",
+          "source": {
+            "name": "Nature",
+            "url": "https://www.nature.com/articles/d41586-026-03994-0"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Chinese AI developers are trying to distill Google's Gemini 4** after Anthropic and OpenAI locked down Claude and GPT-6",
+          "summary_md": "Google DeepMind is blocking suspicious accounts, including enterprise ones, according to The Information.",
+          "source": {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Google released MedGemma 2**, an open healthcare model family with a 4B on-device version",
+          "summary_md": "It handles medical text and image reasoning, tool calling and FHIR queries, and the larger model is a 26B mixture-of-experts.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "App stores + ads: **Apple removed 19 fake Meta Ads Manager apps that stole Facebook logins**",
+          "summary_md": "Two of them ran as paid App Store search ads above Meta's official app for more than a day after Apple approved them between Nov 18 and 30.",
+          "source": {
+            "name": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "**Yo, the one-word messaging app, is back** with Apple Watch, CarPlay, widgets and end-to-end encryption",
+          "summary_md": "The minimalist app returned on Dec. 5.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1050940/yo-social-app-back"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": "US stock futures reopen at 5 PM CT tonight, so there are no overnight index quotes yet. Friday's close and movers were in yesterday's brief.",
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Crypto at about 5:03 AM CT: **Bitcoin ~$44,993**, **Ether ~$1,413** (Coinbase spot)",
+          "summary_md": "That's above yesterday's 4:55 AM CT reading of about $43,616, after bitcoin slid below $50,000 last week on encryption-security worries.",
+          "source": {
+            "name": "Coinbase",
+            "url": "https://www.coinbase.com/price/bitcoin"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Week ended Dec 4: **S&P 500 essentially flat (−0.01%)**, **Nasdaq Composite +0.2%**",
+          "summary_md": "Sharp Friday drops in Nvidia and other AI stocks wiped out Wall Street's gain for the week.",
+          "source": {
+            "name": "AP",
+            "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "**Hourly chance of precipitation today, Sun Dec 6 (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 100% 🌧 | 78% 🌧 | 46% 🌧 | 13% | 13% | 12% | 10% | 13% | 16% 🌧 | 23% 🌧 | 31% 🌧 | 40% 🌧 | 48% 🌧 | 50% 🌧 | 53% 🌧 | 38% 🌧 | 24% 🌧 | 16% 🌧 | 7% |\n| Berkeley | 100% 🌧 | 92% 🌧 | 60% 🌧 | 16% 🌧 | 13% | 11% | 9% | 11% | 13% | 24% 🌧 | 36% 🌧 | 41% 🌧 | 46% 🌧 | 46% 🌧 | 47% 🌧 | 37% 🌧 | 26% 🌧 | 17% 🌧 | 9% |\n\nSource: [api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/80,81/forecast/hourly) (LSX 80,81 for St. Peters, [90,80](https://api.weather.gov/gridpoints/LSX/90,80/forecast/hourly) for Berkeley), fetched about 5:01 AM CT. Storms end by about 8 AM, then a lull before light rain chances build from mid-afternoon into the evening.\n\nNeither point has active NWS alerts. No ice storm threat in the next 7 days: NWS expects a dry, seasonable work week, with highs in the mid-40s to mid-50s and lows in the upper 20s to mid-30s ([NWS St. Louis AFD](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD)). SPC sees no thunderstorms nationally on Tuesday ([SPC](https://www.spc.noaa.gov/products/outlook/)). SPC's day 4–8 page was stale this run (dated Dec 2), and the LSX Hazardous Weather Outlook returned no product.",
+      "items": [
+        {
+          "id": "X3",
+          "headline_md": "⚠️ **A couple of strong to severe storms are possible this afternoon, mainly southeast of St. Louis (3–6 PM CT)**",
+          "summary_md": "NWS St. Louis says quarter-size hail and possibly a weak, brief tornado are the main threats, but the risk is low and conditional and most likely in southeast Missouri and southwest Illinois; SPC's Enhanced risk is farther east (Southeast into the Ohio and Tennessee valleys).",
+          "source": {
+            "name": "NWS St. Louis AFD",
+            "url": "https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: storms end by about 8 AM; cloudy, high near 64, then falling to around 55 in the afternoon, with gusts to 28 mph",
+          "summary_md": "Rain chances are 80% today and 50% tonight before 11 PM, with a low around 33; no active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: storms end by about 8 AM; cloudy, high near 65, then falling to around 55 in the afternoon, with gusts to 26 mph",
+          "summary_md": "Rain chances are 90% today and 50% tonight before 11 PM, with a low around 34; no active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**Nature: OpenAI claims another maths breakthrough as the Poincaré conjecture falls to AI**",
+          "summary_md": "It's the clearest explainer of what the claimed proof says and what mathematicians still need to check before AI can be credited with it.",
+          "source": {
+            "name": "Nature",
+            "url": "https://www.nature.com/articles/d41586-026-03994-0"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
