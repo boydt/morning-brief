@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-07",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) here, or tap **More info** on the brief page and paste the request here, and I'll dig into it. All times CT.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **Gadi Eisenkot says he has formed Israel's new government** and will put it to a Knesset confidence vote",
+          "summary_md": "He told President Herzog hours before his 28-day mandate was due to expire at midnight Sunday (Israel time).",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "Update: **CENTCOM now says the F-16 lost near Hormuz on Friday was hit by another US aircraft**",
+          "summary_md": "Its preliminary assessment says the pilot ejected after incorrect targeting during IRGC drone and missile threats toward shipping and US forces.",
+          "source": {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261207/22fae33ce1f14574a8ca467e22887620/c.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Yemen's Houthis say they struck Al Faisaliah Tower in Riyadh**",
+          "summary_md": "They called it retaliation for Saudi airstrikes on Sanaa a day earlier and claimed a direct hit.",
+          "source": {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261207/22fae33ce1f14574a8ca467e22887620/c.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Iran's IRGC Navy says an oil tanker exploded after hitting a naval mine east of the Strait of Hormuz**",
+          "summary_md": "It said the tanker was sailing an \"unauthorized\" route.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**The death toll from attacks on Berom villages in Nigeria's Plateau State has risen to at least 98**",
+          "summary_md": "A community leader said 11 people are still missing after the Thursday–Friday attacks in Barkin Ladi; who was behind them isn't clear.",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W6",
+          "headline_md": "**Adama Barrow won another term in Gambia's presidential election**",
+          "summary_md": "The Independent Electoral Commission announced the results.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W7",
+          "headline_md": "**The Republican Turkish Party (CTP) won Northern Cyprus's general election with 40.18%**",
+          "summary_md": "The UBP was second with 31.58%, per unofficial preliminary results from all 998 polling stations.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-7-2026/4150020"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "Update: **Attorney General Todd Blanche says the Justice Department has no evidence Nvidia or Jensen Huang committed a crime**",
+          "summary_md": "It follows Nvidia's notice Friday that its 10-Q will be late over material weaknesses in internal controls.",
+          "source": {
+            "name": "Saxo",
+            "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Wall Street's 23-hour, five-day trading schedule went live Sunday evening**",
+          "summary_md": "Five exchanges started extended hours, letting Asian investors trade US shares in their own business day, with AI stocks dominating activity.",
+          "source": {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**LG Energy Solution halted production at its plants worldwide after a suspected cyberattack**",
+          "summary_md": "Separately, Standard Chartered had digital-banking outages in several markets after a weekend cybersecurity move.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/20261207869/dow-jones-top-company-headlines-at-3-am-et-standard-chartered-suffers-digital-banking-outages-lg"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**Samsung is weighing a $15 billion purchase of AI cooling firm Modexus**, a report says",
+          "summary_md": "Modexus makes cooling systems for hyperscalers.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/20261207869/dow-jones-top-company-headlines-at-3-am-et-standard-chartered-suffers-digital-banking-outages-lg"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B5",
+          "headline_md": "**Icahn Enterprises has hired restructuring counsel as its debt prices slide**",
+          "summary_md": "It's working with White & Case ahead of a significant debt maturity.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/20261207869/dow-jones-top-company-headlines-at-3-am-et-standard-chartered-suffers-digital-banking-outages-lg"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Hyper-casual: **Rovio's Angry Birds Match, a match-three game, is in soft launch**, and a second title, Angry Birds Smash, is in the works",
+          "summary_md": "Smash is being developed by Cypher Games in Turkey; no other details yet.",
+          "source": {
+            "name": "Mobi.gg",
+            "url": "https://mobi.gg/en/news/mobile-game-news-recap-275/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile: **Krafton's BGMI Air, a ~1GB lite version of Battlegrounds Mobile India, launches Dec. 10** on Android and iOS",
+          "summary_md": "It shares accounts and cross-play with BGMI and has passed 17 million pre-registrations.",
+          "source": {
+            "name": "Moneycontrol",
+            "url": "https://www.moneycontrol.com/technology/krafton-announces-bgmi-air-for-android-and-ios-launch-date-download-size-and-features-article-14097928.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "Mobile: **My Hero Ultra Rumble is out on Android and iOS**, and DC K.O. hits mobile Feb. 25, 2027",
+          "summary_md": "Mobi.gg's weekly recap also notes Blasphemous 2 is coming to mobile in March 2027.",
+          "source": {
+            "name": "Mobi.gg",
+            "url": "https://mobi.gg/en/news/mobile-game-news-recap-275/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**Path of Exile 2's free-to-play 1.0 launches Dec. 11 at 1 PM CT** on PC, Mac, PS5 and Xbox",
+          "summary_md": "Realms close 12 hours earlier, and the download is about 150 GB.",
+          "source": {
+            "name": "How To Video Game",
+            "url": "https://howtovideogame.com/gaming-news-december-6-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**Power Rangers: Battle for the Grid was delisted, and its online services end Dec. 31**",
+          "summary_md": "Offline modes such as Arcade, Story and local versus stay playable.",
+          "source": {
+            "name": "How To Video Game",
+            "url": "https://howtovideogame.com/gaming-news-december-6-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** Web and GitHub searches found only game-specific Wii U recomps and older tools (RebrewU, nWiiURecomp, plus 0-star repos like CafeRecomp and BotWRecomp that can't be verified), nothing matching the announced multi-game lifter. GitHub's API rate-limited some checks. r/emulation was readable via WebFetch; r/decomps loaded but showed spam, so it's worth a browser check.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Mario Kart World (Switch 2) on PC (mkw-recomp)** runs smoother than emulation in XDA's hands-on",
+          "summary_md": "It translates the game's AArch64 code to C ahead of time and NVN2 graphics to Vulkan, aiming for 60fps on high-end GPUs; there's no online, and menus and audio have known issues.",
+          "source": {
+            "name": "XDA",
+            "url": "https://www.xda-developers.com/i-tried-switch-2-mario-kart-world-on-pc-without-emulator-performance-blew-me-away/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Ninja Gaiden Black (Xbox) on PC, Linux and Android (Ninja Gaiden Black Recompiled)** keeps updating after 1.0",
+          "summary_md": "1.1.0 added separate volume sliders and a field-of-view setting, and v1.1.2 posted today; you need your own copy.",
+          "source": {
+            "name": "Recomp weekly",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Skate 3 (Xbox 360) on PC (Skate 3 Recomp 2.1.0)** got its first release since July",
+          "summary_md": "It fixes a sign-in loop and AMD Direct3D 12 hangs, adds an experimental Apple Silicon Mac build, and keeps saves from 2.x.",
+          "source": {
+            "name": "Recomp weekly",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Gamate (1990 handheld) emulator core Gam8 v0.2 for RetroArch**",
+          "summary_md": "It's built on MAME's driver and adds palettes, LCD ghosting to fix flicker and two-player link play, with Windows, Linux, Android and handheld-OS builds.",
+          "source": {
+            "name": "r/emulation",
+            "url": "https://www.reddit.com/r/emulation/new/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 4–6, 2026 (Sunday estimates, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $21.8m | −61% | $267.8m | 3 | 3.6k | Lionsgate | 67% | 94% | 55 |\n| 2 | 2 ➖ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $9.1m | −64% | $54.2m | 2 | 3.4k | Univ. | 37% | 86% | 40 |\n| 3 | new | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $7.5m | new | $7.5m | 1 | 3.0k | Univ. | 43% | 80% | 48 |\n| 4 | 3 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $7.2m | −64% | $41.9m | 2 | 3.8k | Disney | 69% | 89% | 57 |\n| 5 | – | [Spider-Man: Brand New Day](https://www.rottentomatoes.com/m/spider_man_brand_new_day) | $5.0m | +152,525% | $964.1m | 19 | 2.2k | Sony | 90% | 97% | 66 |\n| 6 | 4 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $4.2m | −51% | $54.3m | 4 | 2.7k | Para. | 55% | 90% | 46 |\n| 7 | 5 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $3.2m | −53% | $28.3m | 5 | 2.6k | Amazon | 88% | 98% | 68 |\n| 8 | new | [Behemoth!](https://www.rottentomatoes.com/m/behemoth_2026) | $2.7m | new | $2.7m | 1 | 2.1k | Disney | 80% | 87% | 71 |\n| 9 | 6 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $1.6m | −62% | $58.1m | 5 | 1.9k | WB | 50% | 87% | 45 |\n| 10 | 7 🔴⬇ | [Hershey](https://www.rottentomatoes.com/m/hershey) | $1.2m | −70% | $10.1m | 2 | 1.7k | Angel | 22% | 93% | 35 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Spider-Man: Brand New Day was No. 42 a week earlier per Box Office Mojo (The Numbers shows \"–\"). Dropped out: **Cliff Booth** (No. 8 → No. 11), **Paper Tiger** (No. 9 → No. 17) and **Club Kid** (No. 10 → No. 12). Box Office Mojo also lists India's **Vrushakarma** at No. 9 ($1.75m, 355 theaters), which The Numbers doesn't chart; the table follows The Numbers. Scores checked about 5:20 AM CT. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/04), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W49/) (distributors), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "**Violent Night 2 debuted to $7.5 million, well below the original's $13.4 million**",
+          "summary_md": "The $25 million sequel got a B+ CinemaScore and has $11.6 million worldwide.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**Sunrise on the Reaping has $502 million worldwide after a third straight No. 1**",
+          "summary_md": "It has already passed The Ballad of Songbirds and Snakes' entire $363 million global run.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Tony Gilroy's Behemoth!, starring Pedro Pascal, opened soft at No. 8**",
+          "summary_md": "Audiences gave it a B+ CinemaScore, but too few showed up, Variety says.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "Update: **Spider-Man: Brand New Day jumped back to No. 5, playing in 2,239 theaters**",
+          "summary_md": "That's up from 14 theaters a week earlier per Box Office Mojo, putting its domestic total at $964.1 million.",
+          "source": {
+            "name": "Box Office Mojo",
+            "url": "https://www.boxofficemojo.com/weekend/2026W49/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V5",
+          "headline_md": "**\"DunesDay\" on Dec. 18 (Dune: Part III and Avengers: Doomsday) is expected to be the biggest combined weekend ever**",
+          "summary_md": "Analysts expect the year's last two weeks to make up for a weak October and November.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V6",
+          "headline_md": "**Post-Thanksgiving weekend totals were down about 48%–49% from last week**",
+          "summary_md": "Boxoffice Pro tallied $73.5 million overall, compared with last year's record $156.2 million post-Thanksgiving frame led by Five Nights at Freddy's 2.",
+          "source": {
+            "name": "Boxoffice Pro",
+            "url": "https://www.boxofficepro.com/weekend-box-office-hunger-games-takes-its-third-crown/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**ARC Prize awarded its first grand prize after four teams topped 85% on ARC-AGI-2**",
+          "summary_md": "Yi-Chia Chen led at 91.25%; Tufa Labs topped ARC-AGI-3 at 72.56%, and that track's $700,000 grand prize is still unclaimed.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**YouTube will stop paying subscription royalties for music made entirely by AI**",
+          "summary_md": "Artists also get a tool to flag synthetic copies of their voices and request removal.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Anthropic shares fell 2.5% premarket after Dario Amodei repeated his call for a global AI slowdown**",
+          "summary_md": "He said a pause that includes China should be pursued, though he sees a very low chance of it happening.",
+          "source": {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**Amazon released Chronos-3**, downloadable forecasting models that can factor in written context about upcoming events",
+          "summary_md": "Amazon reports about 30% lower forecast error when text is included, on its own benchmark.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "App stores: **Apple is reportedly weighing an AI-agent storefront for third-party agents**, per Bloomberg's Mark Gurman",
+          "summary_md": "Another option would let developers bundle agents with their apps so Siri can call on them; neither has been announced.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Ads: **WPP Media now sees ad spending growing 11% in 2026, helped by AI**",
+          "summary_md": "Generative search is the fastest-growing category, expected to hit nearly $23 billion next year.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/20261207869/dow-jones-top-company-headlines-at-3-am-et-standard-chartered-suffers-digital-banking-outages-lg"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "Ads: **OpenAI's CFO says its ad business hit a $3 billion annualized run rate on Cyber Monday**",
+          "summary_md": "That's less than a month after it reached $2 billion, though the CFO says that pace will take time to become steady.",
+          "source": {
+            "name": "TEXXR (TechCrunch)",
+            "url": "https://texxr.com/2026/12/07"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T4",
+          "headline_md": "**SpaceX is offering Tesla owners discounted Starlink hardware and a free month of unlimited roaming**",
+          "summary_md": "The offer expires Dec. 31.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/20261207869/dow-jones-top-company-headlines-at-3-am-et-standard-chartered-suffers-digital-banking-outages-lg"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Futures at 12:26 AM CT: **S&P 500 −0.43% (7,273.25)**, **Nasdaq 100 −0.85% (26,710.25)**, **Dow −0.29% (50,664)**",
+          "summary_md": "They briefly rose on the DOJ's comments about Nvidia, then turned lower ahead of this week's Fed decision.",
+          "source": {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Movers: **Nvidia fell as much as 3.7% in the new overnight session** before partly recovering; **LG Energy Solution shares fell** after its cyberattack",
+          "summary_md": "Saxo's Monday morning note covers Nvidia; Dow Jones reported the LG move.",
+          "source": {
+            "name": "Saxo",
+            "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Crypto at about 11:27 PM CT Sunday: **Bitcoin ~$47,500 (+2%)**, **Ether ~$1,483**",
+          "summary_md": "Bitcoin is bouncing after a ~23% drop last week, its worst week since June 2022.",
+          "source": {
+            "name": "CoinDesk",
+            "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "Commodities at about 8:01 PM CT Sunday: **Brent $91.60 (−3¢)**, **WTI $83.10 (−5¢)**; **gold down 0.5%**",
+          "summary_md": "Oil slipped for a third straight session on supply and US growth worries.",
+          "source": {
+            "name": "Moneycontrol",
+            "url": "https://www.moneycontrol.com/news/business/stocks/commodity-corner-oil-extends-losing-streak-gold-slips-0-5-ahead-of-fed-meeting-14097299.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M5",
+          "headline_md": "Rates: **markets fully price a 25-basis-point Fed hike Wednesday, Dec. 9**, with November CPI out Thursday",
+          "summary_md": "Treasury yields eased after Friday's weak jobs report.",
+          "source": {
+            "name": "Saxo",
+            "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days: no active NWS alerts for either point, SPC shows no severe storms expected today through Wednesday, and NWS St. Louis expects a mostly dry, seasonable week ([NWS LSX discussion](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD), [SPC](https://www.spc.noaa.gov/products/outlook/)).\n\n**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nSource: api.weather.gov hourly forecast (probabilityOfPrecipitation), fetched about 5:05 AM CT.",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: sunny, high near 48 (falling to about 44 this afternoon), low around 28 tonight",
+          "summary_md": "0% chance of precipitation all day; no active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: sunny, high near 47 (falling to about 43 this afternoon), low around 30 tonight",
+          "summary_md": "0% chance of precipitation all day; no active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**The Independent AI: \"Hype or fact\" on last week's biggest AI claims**",
+          "summary_md": "A plain-English check on the AI-found encryption weaknesses and DeepMind's AI-formalized math papers, separating what's verified from what isn't, which matters as those stories move markets.",
+          "source": {
+            "name": "The Independent AI",
+            "url": "https://theindependentai.com/news/2026-12-06"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
