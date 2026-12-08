@@ -315,7 +315,7 @@
       "items": [
         {
           "id": "A1",
-          "headline_md": "**Angel's Zero A.D.: The Birth of Christ opens Friday, Dec. 11**, with a $10M–$15M long-range forecast",
+          "headline_md": "**Nvidia, OpenAI, Microsoft and Notion formed an \"Interoperable Context\" working group to share agent context**",
           "summary_md": "Anthropic and Google weren't among the listed collaborators.",
           "source": {
             "name": "IT Pro",
@@ -494,7 +494,7 @@
         {
           "id": "X2",
           "headline_md": "**Berkeley**: sunny, high near 50 (falling to about 45 this afternoon), low around 31 tonight",
-          "summary_md": "The listing points to ads coming to Google's Gemini chatbot, per PPC Land.",
+          "summary_md": "0% chance of precipitation all day, light southwest wind, no active alerts.",
           "source": {
             "name": "NWS",
             "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
@@ -516,7 +516,7 @@
           "summary_md": "A ground-level look at families returning to bombed-out Damascus neighborhoods like Jobar with little outside help, a good read on what peace actually looks like.",
           "source": {
             "name": "Reuters (via Investing.com)",
-            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+            "url": "https://www.investing.com/news/world-news/two-years-after-assads-fall-syrians-rebuild-largely-on-their-own-5070314"
           },
           "details_md": null,
           "details_updated": null
