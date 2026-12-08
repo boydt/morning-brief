@@ -1,0 +1,527 @@
+{
+  "date": "2026-12-08",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) here, or tap **More info** on the brief page and paste the request here, and I'll dig in. All times CT.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "**Trump says the US would pull troops from Asia, Europe and Africa and halt foreign aid if the government shuts down**",
+          "summary_md": "He posted on Truth Social that a Democrat-forced shutdown would also end aid to Ukraine; the WSJ reports Hegseth drafted a memo along the same lines.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "Update: **Eisenkot formally notified the Knesset speaker he has formed a government**",
+          "summary_md": "The confidence vote must happen no later than Dec. 14, per The Times of Israel.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Iran says it halted direct contacts with the US but is open to talks with VP Vance**",
+          "summary_md": "FM Araghchi told Tucker Carlson that contacts with envoy Witkoff stopped and all communication now goes through mediators.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Militants killed eight people, including three foreigners, at Barrick's Reko Diq copper-gold mine in Pakistan**",
+          "summary_md": "The Baloch Liberation Front claimed the weekend attack in Balochistan.",
+          "source": {
+            "name": "Reuters (via Devdiscourse)",
+            "url": "https://www.devdiscourse.com/article/international/4017970-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**Nigeria was declared Ebola-free** after a 42-day monitoring period with no new cases",
+          "summary_md": "Its only confirmed case, a Swiss traveler, was evacuated and recovered.",
+          "source": {
+            "name": "Reuters (via Devdiscourse)",
+            "url": "https://www.devdiscourse.com/article/international/4017970-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W6",
+          "headline_md": "**Australian police charged an accountant accused of spying for China's Ministry of State Security**",
+          "summary_md": "He allegedly gathered information on senior officials and a pro-Hong Kong democracy activist.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/world/china/man-arrested-australia-accused-spying-china-2026-12-08/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**Tesla and SpaceX called off merger talks after failing to agree on valuation**",
+          "summary_md": "Tesla shares fell 10.36% Monday; SpaceX dipped 2.89% and says it will stick to its stand-alone strategy.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Bessent says Iran's oil revenue could hit zero by the end of December**",
+          "summary_md": "Iran's Araghchi said Tehran would reopen the Strait of Hormuz if the US meets conditions from earlier talks.",
+          "source": {
+            "name": "Benzinga",
+            "url": "https://www.benzinga.com/markets/equities/26/12/63943636/stock-market-today-dow-jones-sp-500-futures-rise-as-iran-signals-hormuz-offer-bessent-flags-zero-iran-oil-revenue-tol-bkv-lulu-in-focus"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**Nielsen will split into four companies, handing its advertiser tools to DV (formerly DoubleVerify)**",
+          "summary_md": "The TV measurement business moves under a new parent, Nielsen Co., led by Karthik Rao.",
+          "source": {
+            "name": "PPC Land",
+            "url": "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**China's COMAC announced orders for more than 200 jets as the Zhuhai air show opened**",
+          "summary_md": "China's biggest air show also showcased stealth fighters and drones, with US Air Force officials attending.",
+          "source": {
+            "name": "Reuters (via Devdiscourse)",
+            "url": "https://www.devdiscourse.com/article/international/4017970-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Hyper-casual: **Bus Fever Party (14.9m), Paper.io 2 (14m) and Meowdoku (12m) were top-10 downloads in November**",
+          "summary_md": "Block Blast rebounded to No. 2 with 23.2m, per AppMagic data.",
+          "source": {
+            "name": "Mobilegamer.biz",
+            "url": "https://mobilegamer.biz/novembers-mobile-game-download-chart-free-fire-block-blast-roblox-pubg-mobile-flash-more/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile: **Roblox knocked Honor of Kings off the top-grossing spot in November**",
+          "summary_md": "Honor of Kings fell to No. 4 with $63.2m, down 39% month over month.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/november-2026-mobile-game-charts/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**The Game Awards is Thursday, Dec. 10 (show 7 PM CT)**, including a one-night GTA VI music performance",
+          "summary_md": "Confirmed reveals include The Witcher 4, per Polygon's roundup.",
+          "source": {
+            "name": "The Game Awards",
+            "url": "https://thegameawards.com/news"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**Ananta, NetEase's urban open-world RPG, hits PS5 on Jan. 15, 2027**",
+          "summary_md": "A new single-player gameplay trailer shows martial arts combat and multi-character missions.",
+          "source": {
+            "name": "PlayStation Blog",
+            "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**Bonfire Studios is closing and Arkheron shuts down Dec. 31**",
+          "summary_md": "All modes are free until then, and the studio plans to refund game and add-on purchases.",
+          "source": {
+            "name": "Arkheron",
+            "url": "https://www.arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** GitHub/web searches turned up only older or game-specific Wii U recomps; r/decomps (read via WebFetch) has no post about it. **GTA watch:** no new credible GTA VI PC development in the last 24 hours; Take-Two's DMCA notices (nearly 14,000 repos removed since Nov. 24) remain the latest, and Rockstar still hasn't announced a PC version.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Super Mario RPG (Switch) on PC (SMRPG Recomp)** is in beta for Windows and Linux",
+          "summary_md": "Built on the LASRecomp runtime, 0.62.1-beta (Dec. 7) offers up to 8K, 240 fps, DLSS/FSR frame generation and mods from your own 1.0.0/1.0.1 files.",
+          "source": {
+            "name": "Recomp",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Zelda: Tears of the Kingdom (Switch) on PC (TotK recomp 0.5.2)** fixes low-memory slowdowns",
+          "summary_md": "The Dec. 5 update also cuts device-lost crashes and installs via RecompLauncher.",
+          "source": {
+            "name": "Recomp",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Xbox 360 recompilation toolkit ReXGlue SDK 0.13.0** shipped, its third release in three weeks",
+          "summary_md": "It has breaking changes with migration notes; Bandai Namco's Tekken 6 DMCA notice singled out its built-in executable decryption.",
+          "source": {
+            "name": "Recomp",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Phantasy Star (Master System) on Windows, Android and Mac (PSModern 1.10.0)** rebuilt routine by routine in C++",
+          "summary_md": "US and Brazilian versions play start to finish from your own cartridge dump; 1.10.0 adds Japanese text support.",
+          "source": {
+            "name": "r/decomps",
+            "url": "https://www.reddit.com/r/decomps/new/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**Atari 7800 emulator A7800DS 5.3 (Nintendo DS)** gains speed, and **GBA emulator Hades 1.2.1** fixes cheats on Windows",
+          "summary_md": "A7800DS adds about four frames plus ~10 fps in Tower Toppler; Hades also stops old quick-save crashes.",
+          "source": {
+            "name": "Retro Replay",
+            "url": "https://retro-replay.com/week-in-emulation-november-30-december-7-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 4–6, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $22.1m | −61% | $268.2m | 3 | 3.6k | Lionsgate | 67% | 94% | 55 |\n| 2 | 2 ➖ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $9.0m | −65% | $54.2m | 2 | 3.4k | Univ. | 37% | 86% | 40 |\n| 3 | new | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $7.6m | new | $7.6m | 1 | 3.0k | Univ. | 44% | 81% | 47 |\n| 4 | 3 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $7.0m | −65% | $41.7m | 2 | 3.7k | Disney | 69% | 89% | 57 |\n| 5 | – | [Spider-Man: Brand New Day](https://www.rottentomatoes.com/m/spider_man_brand_new_day) | $5.0m | +152,681% | $964.1m | 19 | 2.2k | Sony | 90% | 97% | 66 |\n| 6 | 4 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $4.3m | −50% | $54.4m | 4 | 2.7k | Para. | 55% | 90% | 46 |\n| 7 | 5 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $3.2m | −54% | $28.2m | 5 | 2.6k | Amazon | 88% | 98% | 68 |\n| 8 | new | [Behemoth!](https://www.rottentomatoes.com/m/behemoth_2026) | $2.7m | new | $2.7m | 1 | 2.1k | Disney | 78% | 87% | 85 |\n| 9 | 6 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $1.6m | −63% | $58.1m | 5 | 1.9k | WB | 50% | 87% | 19 |\n| 10 | 7 🔴⬇ | [Hershey](https://www.rottentomatoes.com/m/hershey) | $1.2m | −70% | $10.1m | 2 | 1.7k | Angel | 22% | 93% | 35 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Actuals replace yesterday's Sunday estimates (Sunrise on the Reaping finished at $22.1m, not $21.8m). Dropped out: **Cliff Booth** (No. 8 → No. 11), **Paper Tiger** (No. 9 → No. 17) and **Club Kid** (No. 10 → No. 12). Scores checked about 5:15 AM CT. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/04), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W49/) (distributors), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "**Angel's Zero A.D.: The Birth of Christ opens Thursday-Friday, Dec. 11**, with a $10M–$15M long-range forecast",
+          "summary_md": "From Sound of Freedom director Alejandro Monteverde, it lands a week ahead of Avengers: Doomsday and Dune: Part Three.",
+          "source": {
+            "name": "Boxoffice Pro",
+            "url": "https://www.boxofficepro.com/long-range-forecast-zero-a-d-the-birth-of-christ-takes-aim-at-the-pre-dooomsday-dune-box-office/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**A24 raised $400 million at a reported $5 billion valuation**",
+          "summary_md": "XN led the round; Variety notes You Can See Everything just became the UK's top non-concert documentary ever.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/news/a24-raises-400-million-studio-valued-5-billion-1236967541/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**The next Simpsons film is The Simpsons vs. The Future: The Movie**, out Sept. 3, 2027",
+          "summary_md": "Its teaser parodies Avengers: Doomsday.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/new-the-simpsons-movie-unveils-trailer-title-1237242975/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**The New York Times agreed to buy Letterboxd for $330 million**",
+          "summary_md": "The film-logging social app is one of the biggest movie-fan platforms online.",
+          "source": {
+            "name": "PPC Land",
+            "url": "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**Angel's Zero A.D.: The Birth of Christ opens Friday, Dec. 11**, with a $10M–$15M long-range forecast",
+          "summary_md": "Anthropic and Google weren't among the listed collaborators.",
+          "source": {
+            "name": "IT Pro",
+            "url": "https://www.itpro.com/artificial-intelligence/agentic-ai/nvidia-openai-and-microsoft-team-up-on-agent-interoperability-consortium"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Meta's Muse assistant went live in the EU on Dec. 7**",
+          "summary_md": "Meta says it asks before purchases or emails and doesn't use chats for ads; the Commission flagged digital-competition compliance.",
+          "source": {
+            "name": "AI Podium",
+            "url": "https://ai-podium.com/ai-news-top-10-8-december-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**California's Assure Act (AB 1) would put outside auditors inside big AI labs** and let the state pause models",
+          "summary_md": "A separate bill would let the state impose compute limits.",
+          "source": {
+            "name": "AI Podium",
+            "url": "https://ai-podium.com/ai-news-top-10-8-december-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**OpenAI chief scientist Jakub Pachocki called for a hard, enforceable cap on model capability**",
+          "summary_md": "Reported in PPC Land's roundup of Monday, Dec. 7 news.",
+          "source": {
+            "name": "AI Podium",
+            "url": "https://ai-podium.com/ai-news-top-10-8-december-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A5",
+          "headline_md": "**Korea's national AI datacenter at NHN Cloud was breached through a known-insecure Nvidia driver**",
+          "summary_md": "Attackers compromised a hypervisor; NHN says no personal data was involved.",
+          "source": {
+            "name": "AI Podium",
+            "url": "https://ai-podium.com/ai-news-top-10-8-december-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A6",
+          "headline_md": "**Cohere released open-weight Transcribe 2 and Transcribe 2 Nano** speech-recognition models",
+          "summary_md": "Apache-2.0 models at 2B and 450M parameters, claiming the top of Hugging Face's Open ASR Leaderboard.",
+          "source": {
+            "name": "Bitdoze",
+            "url": "https://www.bitdoze.com/news/2026-12-08/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "Ads: **Magnite will buy Yospace, a dynamic ad insertion company, from RTL Deutschland**",
+          "summary_md": "The deal adds streaming/live ad insertion to Magnite's CTV platform and should close in early January.",
+          "source": {
+            "name": "GlobeNewswire",
+            "url": "https://www.globenewswire.com/news-release/2026/12/08/3416968/0/en/magnite-to-acquire-yospace-adding-leading-dynamic-ad-insertion-technology-to-its-full-stack-ctv-platform.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Ads: **A Google DeepMind job listing shows it building an ads team for the Gemini app**",
+          "summary_md": "It's the clearest sign yet that ads are coming to Google's chatbot.",
+          "source": {
+            "name": "PPC Land",
+            "url": "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "Update: **DoorDash's breach turned out to cover 273.9 million email addresses**",
+          "summary_md": "Hackers used AI tools in the breach, DoorDash said last week.",
+          "source": {
+            "name": "PPC Land",
+            "url": "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Futures at 5:00 AM CT: **S&P 500 +0.5%**, **Nasdaq 100 +0.9%**, **Dow +0.2%** as chip stocks recover",
+          "summary_md": "The Fed's two-day meeting starts today, and traders see at least a 25-basis-point hike Wednesday as locked in.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Movers at 4:07 AM CT: **Toll Brothers −9.45% premarket** after Q4 earnings; **BKV +12.8%**",
+          "summary_md": "Tesla fell 10.36% Monday after Tesla and SpaceX ended merger talks (B1). The 10-year Treasury yield was 5.01%.",
+          "source": {
+            "name": "Benzinga",
+            "url": "https://www.benzinga.com/markets/equities/26/12/63943636/stock-market-today-dow-jones-sp-500-futures-rise-as-iran-signals-hormuz-offer-bessent-flags-zero-iran-oil-revenue-tol-bkv-lulu-in-focus"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Crypto at 4:07 AM CT: **Bitcoin ~$47,490 (+0.18%)**",
+          "summary_md": "Yahoo says it slipped back below $48,000 after stabilizing from a sell-off.",
+          "source": {
+            "name": "Benzinga",
+            "url": "https://www.benzinga.com/markets/equities/26/12/63943636/stock-market-today-dow-jones-sp-500-futures-rise-as-iran-signals-hormuz-offer-bessent-flags-zero-iran-oil-revenue-tol-bkv-lulu-in-focus"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "Commodities Tuesday morning: **Brent $89.70 (−0.3%)**, **gold ~$3,781** (little changed)",
+          "summary_md": "Oil fell a fourth straight session as steady Gulf exports outweighed tanker attacks; Anadolu didn't give a quote time.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/economy/global-markets-trade-mixed-as-tech-selling-pressure-eases/4151631"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days: no active NWS alerts for either point, SPC sees no severe storms Tue–Thu, and NWS St. Louis expects near-normal temps with only chances of light rain Thursday and Saturday night/Sunday (a minority of models hint at some wet snow this weekend; not a forecast threat).\n\n**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nSource: [api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/80,81/forecast/hourly) (LSX 80,81 and 90,80), fetched 12/8/2026, 5:09:44 AM CT; [NWS St. Louis discussion](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD); [SPC outlooks](https://www.spc.noaa.gov/products/outlook/).",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: sunny, high near 51 (falling to about 45 this afternoon), low around 29 tonight",
+          "summary_md": "0% chance of precipitation all day, light southwest wind, no active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: sunny, high near 50 (falling to about 45 this afternoon), low around 31 tonight",
+          "summary_md": "The listing points to ads coming to Google's Gemini chatbot, per PPC Land.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**Reuters: \"Two years after Assad's fall, Syrians rebuild largely on their own\"**",
+          "summary_md": "A ground-level look at families returning to bombed-out Damascus neighborhoods like Jobar with little outside help, a good read on what peace actually looks like.",
+          "source": {
+            "name": "Reuters (via Investing.com)",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}

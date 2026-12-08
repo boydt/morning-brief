@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-08",
+      "title": "Morning Brief - Prem",
+      "headline_count": 40,
+      "deep_dive_count": 0
+    },
+    {
       "date": "2026-12-07",
       "title": "Morning Brief - Prem",
       "headline_count": 43,
@@ -415,5 +421,5 @@
       "deep_dive_count": 4
     }
   ],
-  "generated_at": "2026-12-07T11:07:44Z"
+  "generated_at": "2026-12-08T11:13:31Z"
 }
