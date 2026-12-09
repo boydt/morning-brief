@@ -1,0 +1,538 @@
+{
+  "date": "2026-12-09",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) here, or tap More info on the brief page and paste the request here, and I'll dig into it.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "**A Houthi projectile hit a tower in Riyadh, injuring 13 people**",
+          "summary_md": "Saudi Civil Defense said the strike came at 1:27 AM local time (4:27 PM CT Tuesday).",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-9-2026/4152609"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "**AfD's Ulrich Siegmund became Germany's first far-right state premier**",
+          "summary_md": "He won 44 votes in Saxony-Anhalt's parliament on the second ballot and named an all-male, eight-member cabinet.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-9-2026/4152609"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**The US removed Syria from its terrorism-support and arms-embargo export categories**",
+          "summary_md": "A Commerce Department final rule moves Syria into the less restrictive Country Group B; it publishes Thursday.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-9-2026/4152609"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Witkoff and Kushner met Russian aide Yuri Ushakov on a large Russia-Ukraine prisoner swap before Christmas**",
+          "summary_md": "The talks aim to arrange the exchange ahead of the holiday.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-9-2026/4152609"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**Moldova's defence minister resigned amid a military kickback probe**",
+          "summary_md": "Prosecutors ran 108 searches and detained 13 people.",
+          "source": {
+            "name": "Reuters via Devdiscourse",
+            "url": "https://www.devdiscourse.com/article/international/4018582-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W6",
+          "headline_md": "**North Korea fired multiple ballistic missiles toward the sea, South Korea says**",
+          "summary_md": "Seoul reported the launches Wednesday.",
+          "source": {
+            "name": "Reuters via ThePrint",
+            "url": "https://theprint.in/world/north-korea-fires-multiple-ballistic-missiles-towards-sea-south-korea-says/3121836/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**Melrose (owner of GKN Aerospace) is \"minded\" to accept an £8.8bn private-equity takeover**",
+          "summary_md": "Advent and Bain Capital offered up to 705.4p a share, a 31.3% premium; shares jumped 22% in London.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/business/live/2026/dec/09/spotify-cut-400-jobs-asian-markets-slide-worries-nvidia-ai-boom-jcb-federal-reserve-rate-hike-live-updates"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Samsung agreed to buy Modexus Solutions for about $14.5 billion in cash**",
+          "summary_md": "It's one of Samsung's biggest deals.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/20261209362/dow-jones-top-company-headlines-at-1-am-et-rio-tinto-makes-29-billion-bet-to-bolster-us-copper-supply-samsung"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**Rio Tinto will spend $2.9 billion to extend Utah's Kennecott copper mine to at least 2041**",
+          "summary_md": "It expects an extra 1 million metric tons of copper.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/20261209362/dow-jones-top-company-headlines-at-1-am-et-rio-tinto-makes-29-billion-bet-to-bolster-us-copper-supply-samsung"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**Spotify is cutting 400 jobs, about 5% of staff**",
+          "summary_md": "It will close its Netherlands office, shrink engineering in Germany, and may affect about 250 more roles in 2027.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/business/live/2026/dec/09/spotify-cut-400-jobs-asian-markets-slide-worries-nvidia-ai-boom-jcb-federal-reserve-rate-hike-live-updates"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Hyper-casual: **Voodoo's ad network faces doubts over its claimed 15% revenue lift**",
+          "summary_md": "The trade site questions the figure Voodoo uses to pitch its in-house ad network to casual-game publishers.",
+          "source": {
+            "name": "PPC Land",
+            "url": "https://ppc.land/voodoos-ad-network-faces-doubts-over-a-15-revenue-lift-claim/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "**The Witcher 4 briefly showed up on the Xbox Store**, ahead of a teased Game Awards reveal",
+          "summary_md": "CD Projekt Red is aiming for a 2028 release; the listing hints that preorders could come soon.",
+          "source": {
+            "name": "Polygon",
+            "url": "https://www.polygon.com/the-witcher-4-xbox-store-listing/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**GTA VI now streams through the Xbox app on Samsung smart TVs, no console needed**",
+          "summary_md": "You still have to own the game; the cloud time comes from Game Pass, purchased hours, or a free tier with ads.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-09"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**Sony set Dec. 1, 2027 as the last day publishers can order discs for new PlayStation games**",
+          "summary_md": "This confirms that discs for new games end in January 2028 (per Game File).",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-09"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**BAFTA's 2027 Games Awards longlist puts GTA VI, Resident Evil Requiem and Forza Horizon 6 in the running for Best Game**",
+          "summary_md": "It lists 60 games across 17 categories.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-09"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "No public Wii U lifter repo from the r/decomps poster yet (searched GitHub/web; r/decomps' feed was rate-limited, the page only partly readable).",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Animal Crossing: New Horizons (Switch) on PC, Mac, Linux and Android (Project Horizons v1.0.0)**",
+          "summary_md": "The 1.0 static recomp of update 3.0.3 translates the Switch game's code into C++ and runs it on Vulkan.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/project-horizons-acnh-recomp-v1-0-0/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**God of War I & II (PS3 God of War Collection) on PC (gowc-pc v0.1.1)**",
+          "summary_md": "It's a function-by-function C++ decompilation with a Direct3D 12 renderer and FSR.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/god-of-war-collection-pc-decompiled-port-v0-1-1/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Tekken 4 (PS2) on Windows (Tekken 4 Native Recomp v0.1.0)**",
+          "summary_md": "The first release of this static recomp of the PAL disc hits 60 fps on a quad-core PC.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/tekken-4-native-recomp-v0-1-0-windows/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Star Wars Rogue Squadron III (GameCube) on PC (Red Three)**",
+          "summary_md": "It's playable start to finish with co-op and up to 4K, and the Rogue Leader recomp Red Two reached v1.5.",
+          "source": {
+            "name": "Recomp",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**Sonic Adventure (Dreamcast) decomp, first release candidate**",
+          "summary_md": "The byte-matching rebuild adds 60 fps, widescreen and bug fixes for real Dreamcast hardware.",
+          "source": {
+            "name": "Recomp",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E6",
+          "headline_md": "**Pokémon Pokopia (Switch 2) on PS5 (Pokopia-PS5-Recomp 1.3.8)**",
+          "summary_md": "It fixes full-title exports and white-world shaders in its Windows builder.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/pokopia-ps5-recomp-1-3-8-full-title-exports/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 4–6, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $22.1m | −61% | $268.2m | 3 | 3.6k | Lionsgate | 67% | 94% | 55 |\n| 2 | 2 ➖ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $9.0m | −65% | $54.2m | 2 | 3.4k | Univ. | 37% | 86% | 40 |\n| 3 | new | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $7.6m | new | $7.6m | 1 | 3.0k | Univ. | 44% | 81% | 47 |\n| 4 | 3 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $7.0m | −65% | $41.7m | 2 | 3.7k | Disney | 69% | 89% | 57 |\n| 5 | – | [Spider-Man: Brand New Day](https://www.rottentomatoes.com/m/spider_man_brand_new_day) | $5.0m | +152,681% | $964.1m | 19 | 2.2k | Sony | 90% | 97% | 66 |\n| 6 | 4 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $4.3m | −50% | $54.4m | 4 | 2.7k | Para. | 55% | 90% | 46 |\n| 7 | 5 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $3.2m | −54% | $28.2m | 5 | 2.6k | Amazon | 88% | 98% | 68 |\n| 8 | new | [Behemoth!](https://www.rottentomatoes.com/m/behemoth_2026) | $2.7m | new | $2.7m | 1 | 2.1k | Disney | 78% | 87% | 85 |\n| 9 | 6 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $1.6m | −63% | $58.1m | 5 | 1.9k | WB | 50% | 87% | 19 |\n| 10 | 7 🔴⬇ | [Hershey](https://www.rottentomatoes.com/m/hershey) | $1.2m | −70% | $10.1m | 2 | 1.7k | Angel | 22% | 93% | 35 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **Cliff Booth** (No. 8 → No. 11), **Paper Tiger** (No. 9 → No. 17) and **Club Kid** (No. 10 → No. 12). Same weekend as yesterday's brief (actuals); scores carried from yesterday's 5:15 AM CT check. The Dec 11–13 chart arrives Sunday/Monday. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/04), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W49/) (distributors), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "**Jordan Peele's next film is a go at Universal**, eyeing a summer 2027 shoot",
+          "summary_md": "Deadline reports this as an exclusive.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/jordan-peele-next-movie-universal-2-1237243834/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**The Batman director Matt Reeves signed a multi-year first-look deal with Warner Bros.**",
+          "summary_md": "It covers his company 6th & Idaho.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Neon took global rights to Julius Onah's Basquiat biopic Samo Lives**",
+          "summary_md": "Neon bought it outright.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/neon-basquiat-biopic-samo-lives-julius-onah-1237244271/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**Dec. 11–13 is the \"calm before Dunesday\" weekend**, with Angel's Zero A.D. the lone wide opener",
+          "summary_md": "This week's preview sets up the big Dec. 18 weekend.",
+          "source": {
+            "name": "Box Office Watch",
+            "url": "https://boxofficewatch.com/analysis/december-2026-preview"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**QuickBooks is now inside Claude**: US users can categorize transactions, reconcile accounts and manage bills from chat",
+          "summary_md": "Changes need approval by default, and it works with QuickBooks Online only.",
+          "source": {
+            "name": "The Independent AI",
+            "url": "https://theindependentai.com/news/2026-12-09"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Claude helped find a dwarf-planet candidate beyond Neptune in old telescope data**",
+          "summary_md": "Its estimated size is 700–900 km; MIT found the same object independently.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Anthropic now bans using Claude to develop ways to break widely used encryption**",
+          "summary_md": "The rule follows a weakness the labs confirmed in a weaker form of elliptic-curve cryptography.",
+          "source": {
+            "name": "The Independent AI",
+            "url": "https://theindependentai.com/news/2026-12-09"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**Amazon released Ergo, a 1.1-trillion-parameter open-weights model for coding agents**",
+          "summary_md": "It has a 1M-token context window and 55B active parameters.",
+          "source": {
+            "name": "AIBriefs",
+            "url": "https://aibriefs.news/briefing/2026-12-09"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A5",
+          "headline_md": "**Nobel Peace laureates urged AI lab employees to write down their \"red lines\"**",
+          "summary_md": "The open letter was signed by more than 35 people.",
+          "source": {
+            "name": "Reuters via Devdiscourse",
+            "url": "https://www.devdiscourse.com/article/international/4018582-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "App ads: **AppsFlyer says global iOS retargeting spend nearly doubled in 2026**, up 190% in India",
+          "summary_md": "Spend halved in Indonesia and the Philippines.",
+          "source": {
+            "name": "TNGlobal",
+            "url": "https://technode.global/2026/12/09/philippines-indonesia-ios-retargeting-spend-halves-but-global-spend-nearly-doubles-appsflyer/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "App stores: **PropellerAds launched managed Apple Ads campaigns for iOS apps**",
+          "summary_md": "It's aimed at developers new to Apple Ads.",
+          "source": {
+            "name": "PR Newswire",
+            "url": "https://www.prnewswire.com/news-releases/propellerads-launches-managed-apple-ads-campaigns-for-ios-apps-302960755.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "Design tools: **Google's Nano Banana 3 image model makes layered designs with editable text**",
+          "summary_md": "Designers can fix a headline without regenerating the whole image.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T4",
+          "headline_md": "**JPMorgan says it found no evidence of an alleged data leak**",
+          "summary_md": "Jamie Dimon warned that rushing AI-cyber defenses could cause more disruptions.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/20261209362/dow-jones-top-company-headlines-at-1-am-et-rio-tinto-makes-29-billion-bet-to-bolster-us-copper-supply-samsung"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Futures at about 4:00 AM CT: **S&P 500 −0.4%, Nasdaq 100 −0.8%, Dow −0.2%** ahead of today's Fed decision (1:00 PM CT)",
+          "summary_md": "Traders widely expect a 25-basis-point hike; Broadcom reports after the close.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Movers: **Lululemon is exiting footwear and cut its outlook**; **Melrose +22% in London** (about 4:50 AM CT)",
+          "summary_md": "Lululemon now sees full-year revenue of $10.26B–$10.36B.",
+          "source": {
+            "name": "Morningstar / The Guardian",
+            "url": "https://www.morningstar.com/news/dow-jones/20261209362/dow-jones-top-company-headlines-at-1-am-et-rio-tinto-makes-29-billion-bet-to-bolster-us-copper-supply-samsung"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Crypto at 4:59 AM CT: **Bitcoin about $48,578 (+2.73%)**",
+          "summary_md": "The prior close was $47,287.",
+          "source": {
+            "name": "Exa markets",
+            "url": "https://exa.ai/library/markets/crypto/BTC"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "Commodities at 3:34 AM CT: **gold near $3,780, Brent steady around $90.50**",
+          "summary_md": "Silver rose 0.36% to $45.25.",
+          "source": {
+            "name": "Capital Street FX",
+            "url": "https://www.capitalstreetfx.com/market-analysis/daily-commodity-report-09-dec-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days: no active NWS alerts for either point, SPC forecasts no severe storms today through Friday, and NWS St. Louis expects only a cold, light rain late tonight–Thursday (under 0.1\") and more rain Saturday night/Sunday; it gives a low (30%) chance that rain ends as snow Sunday night into Monday morning, with most models keeping that system southeast ([NWS St. Louis discussion](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD), [SPC](https://www.spc.noaa.gov/products/outlook/)). SPC's day 4–8 page still showed a Dec 2 issuance when fetched, so it couldn't be checked.\n\n**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 1% | 1% | 1% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% |\n| Berkeley | 0% | 0% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nSource: [api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/80,81/forecast/hourly) (LSX 80,81 and 90,80), fetched 12/9/2026, 5:02 AM CT. Rain arrives after today's window (after 3–4 AM Thursday).",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: mostly sunny, high near 52 (falling to about 48 this afternoon), low around 37 tonight; rain likely after 3 AM (60%), then Thursday-morning rain (80%) with gusts up to 33 mph",
+          "summary_md": "No active alerts; NWS expects under 0.1\" of rain.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: mostly sunny, high near 52 (about 47 this afternoon), low around 38; chance of rain after 4 AM (50%), then Thursday-morning rain (80%) with gusts up to 33 mph",
+          "summary_md": "No active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**WSJ: Why Boeing can't make wings fast enough to keep up with 737 MAX orders**",
+          "summary_md": "Precision-drilling snags at a decades-old wing plant are slowing Boeing's push to record output, which matters for your new employer.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/20261209362/dow-jones-top-company-headlines-at-1-am-et-rio-tinto-makes-29-billion-bet-to-bolster-us-copper-supply-samsung"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
