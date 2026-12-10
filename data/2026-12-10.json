@@ -507,8 +507,8 @@
         },
         {
           "id": "M4",
-          "headline_md": "Commodities: **Brent $90.17 (+0.55%) and WTI $82.39 (+0.49%)** at 4:51 AM CT; **gold $3,777 (+0.67%)** at 5:10 AM CT",
-          "summary_md": "Oil rose on Strait of Hormuz shipping worries despite higher US inventories.",
+          "headline_md": "Commodities: **Brent $90.17 (+0.55%) and WTI $82.39 (+0.49%)** at 4:51 AM CT; **gold $3,777 (+0.67%)** at 5:10 AM CT ([gold source](https://exa.ai/library/markets/commodity/gold))",
+          "summary_md": "Oil rose on Strait of Hormuz shipping worries despite higher US inventories. Gold price from [Exa markets](https://exa.ai/library/markets/commodity/gold).",
           "source": {
             "name": "TipRanks",
             "url": "https://www.tipranks.com/news/stock-market-today-dec-10-futures-jittery-ahead-of-november-cpi-data"
