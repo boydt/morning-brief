@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-11",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type **\"more on G3\"** (or any code) here, or tap **More info** on the brief page and paste the request here, and I'll dig in. All times CT.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **The Senate votes today on funding the government through March 19**, hours before tonight's shutdown deadline",
+          "summary_md": "Lawmakers are trying to avoid what would be 2026's third shutdown; the House already passed the bill.",
+          "source": {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "Update: **Gadi Eisenkot is now Israel's prime minister** after the Knesset approved his government 58–50, ending Netanyahu's term",
+          "summary_md": "Lieberman is defense minister and Lapid foreign minister; Eisenkot pledged close ties in a first call with Trump.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-11-2026/4155300"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**The House passed a resolution, 213–208, directing Trump to withdraw US forces from hostilities with Iran**",
+          "summary_md": "Sponsor Thomas Massie said the war is 285 days past the War Powers Resolution's 60-day limit.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-11-2026/4155300"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Russia hit Kyiv and Dnipro with 16 ballistic missiles** hours after Putin's annual press conference, where he vowed to keep fighting",
+          "summary_md": "Zelenskyy said the strikes targeted civilian infrastructure; Putin called the full capture of Donetsk region \"inevitable\".",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/11/ukraine-war-briefing-ballistic-missiles-kyiv-dnipro-putin-annual-conference"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**French PM Sébastien Lecornu survived two no-confidence motions** after forcing his social security budget through with Article 49.3",
+          "summary_md": "The National Rally, the largest party, said it would not back the motions.",
+          "source": {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**A hot November CPI (prices up 3.7% from a year earlier) sent US stocks tumbling Thursday**, and Asian and European shares followed Friday",
+          "summary_md": "It feeds worries the Fed will keep hiking in 2027.",
+          "source": {
+            "name": "AP",
+            "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**The Lego family's holding company is buying the 52.5% of Merlin Entertainments it doesn't own** (Legoland, Madame Tussauds)",
+          "summary_md": "Sellers include Blackstone and CPP Investments; Merlin will be fully owned by LEGO Holding.",
+          "source": {
+            "name": "KIRKBI press release",
+            "url": "https://via.ritzau.dk/pressemeddelelse/15307163/legor-brand-owner-announces-agreement-to-acquire-merlin-entertainments?lang=en&publisherId=13562590"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**Finland's Iceye says Leonardo could keep a stake in Avio** if Iceye's planned €2 billion takeover of the Italian rocket maker succeeds",
+          "summary_md": "Iceye said it's open to Leonardo playing a governance role.",
+          "source": {
+            "name": "Reuters via Euronext",
+            "url": "https://live.euronext.com/en/financial-news/finlands-iceye-says-leonardo-could-retain-stake-and-role-avio-if-its-takeover"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Hyper-casual: **CrazyLabs' Sled Surfers is doing about 600K downloads and ~$200K revenue a day**, per Gamigion",
+          "summary_md": "A simple slingshot-and-upgrade loop with an idle-roguelite economy and heavy live-ops, monetized through Google AdMob mediation.",
+          "source": {
+            "name": "Gamigion",
+            "url": "https://www.gamigion.com/sled-surfers-simple-game-massive-numbers/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "**GTA VI won Game of the Year at The Game Awards**, plus seven more awards",
+          "summary_md": "House House's Big Walk took three prizes; Pokémon Pokopia won both categories it was nominated in.",
+          "source": {
+            "name": "VGC",
+            "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**BioShock: Memento Mori was announced, and Certain Affinity is remaking the original BioShock for 2028**",
+          "summary_md": "Among nearly 60 Game Awards announcements.",
+          "source": {
+            "name": "VGC",
+            "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**The Witcher 4 is coming in 2028**, with a trailer showing Geralt and Lady Gaga as a villain",
+          "summary_md": "Dead Rising Wreckoning was also dated for 2028.",
+          "source": {
+            "name": "VGC",
+            "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**The Simpsons: Hit & Run remake is confirmed**, and Switch 2 exclusive The Duskbloods got a March 18 date",
+          "summary_md": "Metro 2039 is set for Feb. 4, 2027.",
+          "source": {
+            "name": "VGC",
+            "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-the-game-awards-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** A GitHub repo search for new Wii U recomp/lifter projects since Dec. 8 found nothing, and GitHub couldn't find a visible account for u/Mindstormman; web search only turned up older tools (RebrewU, CafeRecomp, DolRecomp). **GTA watch:** no new credible GTA VI PC recomp or port news today. Reddit (r/decomps, r/emulation) blocked automated reads today.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Super Mario RPG (Switch) on PC (SMRPG Recomp)** is in beta for Windows and Linux, built on the Link's Awakening recomp runtime",
+          "summary_md": "Up to 8K, 240 fps, DLSS/FSR frame gen and ultrawide; it builds from your own 1.0.0 or 1.0.1 files in 10–20 minutes.",
+          "source": {
+            "name": "Recomp (This week)",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Switch emulator NxEmu 0.8** adds Android, Linux and macOS alongside Windows",
+          "summary_md": "macOS runs game CPU code natively on Apple Silicon with a new Metal renderer; the release also brings a new interface and better compatibility.",
+          "source": {
+            "name": "NxEmu",
+            "url": "https://www.nxemu.com/nxemu-progress-report-dec-2026"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Need for Speed III: Hot Pursuit (PC, 1998) on Windows, PS3 and PS Vita (NFS3)**, a C static recompilation",
+          "summary_md": "Updates 1.2–1.3 add 4K on Windows and Logitech wheel force feedback; Vita runs 24–28 FPS.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/roundup-2026-12-09/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Pokémon Black 2 & White 2 (DS) on Windows (pokeblack2-pc v2026.12.08)**, a static recompilation with no emulator",
+          "summary_md": "It recreates DS memory, graphics and sound, maps the touchscreen to the mouse, and supports English and French ROMs.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/roundup-2026-12-09/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**PS2 emulator for Android ARMSX2 3.0.3** (Dec. 10) now picks which CPU cores its threads use and learns the best layout per game",
+          "summary_md": "A stable release recommended for most users.",
+          "source": {
+            "name": "ARMSX2",
+            "url": "https://armsx2.net/updates/3.0.3"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E6",
+          "headline_md": "**x86-on-ARM emulator FEX 2612.1** (Dec. 11) fixes a fork hang with DiskCache and long-path microSD games",
+          "summary_md": "FEX powers x86 games on ARM64 Linux devices like the Steam Frame.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/FEX-Emu/FEX/releases"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 4–6, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $22.1m | −61% | $268.2m | 3 | 3.6k | Lionsgate | 66% | 94% | 55 |\n| 2 | 2 ➖ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $9.0m | −65% | $54.2m | 2 | 3.4k | Para. | 37% | 86% | 40 |\n| 3 | new | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $7.6m | new | $7.6m | 1 | 3.0k | Univ. | 42% | 81% | 45 |\n| 4 | 3 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $7.0m | −65% | $41.7m | 2 | 3.7k | Disney | 68% | 89% | 57 |\n| 5 | – | [Spider-Man: Brand New Day](https://www.rottentomatoes.com/m/spider_man_brand_new_day) | $5.0m | +152,681% | $964.1m | 19 | 2.2k | Sony | 90% | 97% | 66 |\n| 6 | 4 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $4.3m | −50% | $54.4m | 4 | 2.7k | Para. | 55% | 90% | 46 |\n| 7 | 5 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $3.2m | −54% | $28.2m | 5 | 2.6k | Amazon | 87% | 98% | 68 |\n| 8 | new | [Behemoth!](https://www.rottentomatoes.com/m/behemoth_2026) | $2.7m | new | $2.7m | 1 | 2.1k | Disney | 77% | 85% | 85 |\n| 9 | 6 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $1.6m | −63% | $58.1m | 5 | 1.9k | WB | 51% | 87% | 19 |\n| 10 | 7 🔴⬇ | [Hershey](https://www.rottentomatoes.com/m/hershey) | $1.2m | −70% | $10.1m | 2 | 1.7k | Angel | 22% | 93% | 35 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **Cliff Booth** (No. 8 → No. 11), **Paper Tiger** (No. 9) and **Club Kid** (No. 10 → No. 12). Still the Dec 4–6 weekend (the Dec 11–13 chart comes Sunday/Monday); RT scores re-checked 5:06 AM CT today (Violent Night 2 critics now 42%), MC as checked Thu Dec 10. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/04), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W49/), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "Update: **Angel's Zero A.D.: The Birth of Christ opens today**, with Box Office Theory forecasting $11M–$18M",
+          "summary_md": "Sunrise on the Reaping is going for a fourth straight No. 1 in the last quiet weekend before Dune: Part Three.",
+          "source": {
+            "name": "Box Office Theory",
+            "url": "https://boxofficetheory.com/weekend-box-office-forecast-zero-ad-birth-of-christ-angel-studios-hunger-games-sunrise-reaping-dunesday/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**James Cameron signed an exclusive film and TV deal at Skydance**, including directing two event-scale tentpoles",
+          "summary_md": "He gets access to Skydance's Warner Bros. and Paramount brands and IP; Deadline says Avatar isn't affected.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/james-cameron-skydance-deal-1237246896/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**The live-action How to Train Your Dragon 2 trailer is out**, teasing Cate Blanchett as Valka",
+          "summary_md": "Mason Thames returns as Hiccup.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/how-to-train-your-dragon-2-live-action-trailer-hiccup-mom-1237246945/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**Sony set the Sydney Sweeney film Hollow for February 2028**",
+          "summary_md": "From Lindsey Anderson Beer.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/sydney-sweeney-hollow-release-date-1237247246/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**DeepSeek is seeking about a $250 billion valuation in a Shanghai IPO**, filing by early February, Reuters reports",
+          "summary_md": "That's nearly triple the roughly $90 billion it was valued at in October.",
+          "source": {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Anthropic stopped calling the risk from AI automating AI research \"low\"** and now rates it uncertain",
+          "summary_md": "It cited doubts that any lab's security could stop top attackers stealing a model, and published a paper estimating AI may be doubling its models' pace of improvement.",
+          "source": {
+            "name": "The AI Rankings",
+            "url": "https://theairankings.com/daily/2026-12-11/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Anthropic's Claude Duet agent is out of preview with no waitlist** for Pro, Max, Ultra and Team subscribers",
+          "summary_md": "It watches email and calendar and takes on tasks; not yet in the UK, Switzerland or EEA.",
+          "source": {
+            "name": "The AI Rankings",
+            "url": "https://theairankings.com/daily/2026-12-11/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**A bipartisan House bill (TRACE Act) would require ID checks for people uploading or downloading certain AI models**",
+          "summary_md": "It targets powerful models tied to countries like China, Iran and North Korea, with platform fines up to $50,000.",
+          "source": {
+            "name": "Semafor",
+            "url": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "**AI agent Instinct launched its own Android app (iOS in early access)** as Meta removes it from WhatsApp on Dec. 14",
+          "summary_md": "It stays on WhatsApp in Europe, Brazil and Turkey, where regulators stepped in, and just launched on RCS in the US.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "App stores: **Meta's Muse hit No. 1 among free iPhone apps in all 27 EU countries**, three days after its EU rollout",
+          "summary_md": "A rare consumer AI hit for Meta.",
+          "source": {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "Ads: **A developer found 19 fake \"Meta Ads Manager\" apps on Apple's App Store** that stole Facebook accounts",
+          "summary_md": "It follows another malicious app posing as tech support.",
+          "source": {
+            "name": "TechCentral.ie",
+            "url": "https://www.techcentral.ie/fake-apps-in-apple-app-store-stole-facebook-accounts-by-posing-as-meta-ads-manager/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T4",
+          "headline_md": "App stores: **Apple's App Store will show when an app is a regulated medical device**",
+          "summary_md": "Reported by AppleInsider.",
+          "source": {
+            "name": "PulseTech.news",
+            "url": "https://pulsetech.news/article.php?id=4092"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Futures at 5:00 AM CT: **Dow −0.6%, S&P 500 −0.8%, Nasdaq 100 −1.0%**, deepening Thursday's sell-off on Fed and AI worries",
+          "summary_md": "MarketWatch at 4:51 AM CT said futures were recovering off their lows with Nvidia leading tech.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Mover at 3:16 AM CT: **RH −13.5% premarket** after a Q3 loss (−$0.16 vs +$0.69 expected) and a cut full-year outlook",
+          "summary_md": "CEO Gary Friedman blamed a fast-weakening housing market.",
+          "source": {
+            "name": "Investing.com",
+            "url": "https://ca.investing.com/news/stock-market-news/why-is-rh-stock-collapsing-today-93CH-5008845"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Oil at 4:55 AM CT: **Brent $83.22 (−5.6%), WTI $77.19 (−5.8%)**, the lowest since August on Iran de-escalation hopes",
+          "summary_md": "Driven by the House war-powers vote and Netanyahu's exit, per The Guardian.",
+          "source": {
+            "name": "Yahoo Finance / The Guardian",
+            "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "At 4:55–5:05 AM CT: **gold $3,752.70 (+0.2%)**, **Bitcoin about $46,805 (−0.2%)**, Ether $1,461 (+0.9%)",
+          "summary_md": "Quotes from Yahoo Finance.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/GC=F/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nHourly chance of precipitation, today, CT. Source: [NWS api.weather.gov hourly forecast](https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299&FcstType=graphical) (LSX gridpoints 80,81 and 90,80), fetched 5:04 AM CT. No tornado or ice threat in the next 7 days (SPC Day 1: no severe areas; NWS St. Louis); the only winter threat is the possible snow in X3. No active NWS alerts for either point.",
+      "items": [
+        {
+          "id": "X3",
+          "headline_md": "⚠️ Update: **Possible snow Sun night Dec 13–Mon Dec 14, St. Louis area**: NWS St. Louis still gives ~50% odds of accumulating snow, but the track has shifted southeast",
+          "summary_md": "St. Peters' forecast shows under 0.5\" Sunday night and 1–2\" possible Monday; NWS puts the chance it misses entirely at ~30% and flags Monday-morning travel as the main impact (discussion issued 2:41 AM CT).",
+          "source": {
+            "name": "NWS St. Louis",
+            "url": "https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: sunny, high near 57 (easing to ~53 this afternoon), low around 44 tonight; 0–1% precip today",
+          "summary_md": "Rain likely Saturday night (90%) after a cold front. No active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: sunny, high near 56, low around 45 tonight; 0–1% precip today",
+          "summary_md": "South wind 3–9 mph; rain chances return Saturday evening. No active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**TweakTown: \"What is NX2navi?\"** — how a fan project rebuilt the Switch 2 Ocarina of Time remake as a native Windows game",
+          "summary_md": "A clear explainer of how static recompilation differs from emulation, using one of this fall's biggest Switch 2 recomps.",
+          "source": {
+            "name": "TweakTown",
+            "url": "https://www.tweaktown.com/articles/11711/what-is-nx2navi-the-fan-made-project-bringing-ocarina-of-times-switch-2-remake-to-pc-without-emulation/index.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
