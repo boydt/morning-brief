@@ -174,7 +174,7 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "**Wii U lifter watch: still not public.** A GitHub repo search for new Wii U recomp/lifter projects since Dec. 8 found nothing, and GitHub couldn't find a visible account for u/Mindstormman; web search only turned up older tools (RebrewU, CafeRecomp, DolRecomp). **GTA watch:** no new credible GTA VI PC recomp or port news today. Reddit (r/decomps, r/emulation) blocked automated reads today.",
+      "body_md": "**Wii U lifter watch: still not public.** A GitHub repo search for new Wii U recomp/lifter projects since Dec. 8 found nothing, and GitHub couldn't find a visible account for u/Mindstormman; web search only turned up older tools (RebrewU, CafeRecomp, DolRecomp). **GTA watch:** no new credible GTA VI PC recomp or port news today.",
       "items": [
         {
           "id": "E1",
