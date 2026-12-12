@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-12",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type **\"more on G3\"** (or any code) here, or tap **More info** on the brief page and paste the request here, and I'll dig in. All times CT.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **Putin proposed two holiday ceasefires in Ukraine in a call with Trump**, and the 3,404-prisoner swap is finalized",
+          "summary_md": "The truces would cover Dec. 31–Jan. 2 and Jan. 6–8; Trump said Putin agreed and a Dec. 24–26 pause is also under discussion, and Zelenskyy said Kyiv supports them.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "Update: **The Senate passed the stopgap 82–14 Friday night, averting a shutdown**; it funds most agencies through March 19",
+          "summary_md": "It also gives full-year funding to the VA, military construction and the legislative branch. The bill went to Trump, who signaled he will sign it.",
+          "source": {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**A gunman killed a 21-year-old security guard at the Milwaukee Islamic Dawah Center** in what police called a targeted attack on Muslims",
+          "summary_md": "The 19-year-old suspect was also killed, shot by an armed bystander; one more person was wounded.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**China's Xi Jinping will attend the G20 summit in Miami, Dec. 13–16**, at Trump's invitation",
+          "summary_md": "China's Foreign Ministry confirmed the trip.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**The EU agreed a 22nd Russia sanctions package**, extending economic sanctions for 36 months",
+          "summary_md": "It also bars Russian athletes from competing under their national flag in the bloc, von der Leyen said.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-12-2026/4156447"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W6",
+          "headline_md": "**Confirmed Ebola cases in DR Congo passed 13,000, with nearly 6,500 deaths**",
+          "summary_md": "A UN report warned the outbreak shows \"no signs of slowing\" and could surpass the 2014–2016 West Africa epidemic.",
+          "source": {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261212/0d52721ff9604cb2bb49c1d6179e7827/c.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**Netflix beat Amazon and Fox–TelevisaUnivision for US rights to the 2030 and 2034 men's World Cups**",
+          "summary_md": "Axios calls it the streamer's most ambitious push into live sports yet.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/business/2026/12/11"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**The FDA approved Lilly's Foundayo pill (orforglipron) for type 2 diabetes**, beyond its obesity use",
+          "summary_md": "It's a once-daily GLP-1 pill; Lilly says it beat comparators on A1C reduction in two head-to-head Phase 3 trials.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**New federal limits on hemp-derived products took effect Friday**, effectively banning most hemp THC drinks and gummies",
+          "summary_md": "The ban threatens an estimated $28 billion industry; the stopgap funding bill didn't change it.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/business/2026/12/11"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**A weeklong Principal Financial outage is locking corporate workers out of their 401(k)s**",
+          "summary_md": "Principal has had problems since Dec. 2, when it flagged \"suspicious activity\"; American Express and McCormick warned of ongoing disruptions.",
+          "source": {
+            "name": "Morningstar (Dow Jones)",
+            "url": "https://www.morningstar.com/news/dow-jones/202612117619/dow-jones-top-company-headlines-at-5-pm-et-what-mamdanis-amazon-bill-means-for-americas-largest-company-and-its-customers-openai"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B5",
+          "headline_md": "**Stellantis scrapped the sale of its Brampton, Ontario plant** after Canada agreed to pay about $330 million over three years",
+          "summary_md": "The plant had been set to go to a local defense company.",
+          "source": {
+            "name": "Morningstar (Dow Jones)",
+            "url": "https://www.morningstar.com/news/dow-jones/202612117619/dow-jones-top-company-headlines-at-5-pm-et-what-mamdanis-amazon-bill-means-for-americas-largest-company-and-its-customers-openai"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Hyper-casual: **Homa's Harvest King: Farm TD Strategy passed 3 million downloads**, growing from a hyper-casual hook into a hybrid RPG",
+          "summary_md": "Built with Istanbul's Semruk Games, it puts merging heroes on rotating sprinklers and later added runes, an idle farm and PvP. Homa says hybrid RPG is now its main focus.",
+          "source": {
+            "name": "Homa",
+            "url": "https://www.homagames.com/blog/harvest-king-building-a-hybrid-rpg-on-a-rotating-battlefield"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Update: **Path of Exile 2 is out of Early Access and now free-to-play**; servers came back at 1 PM CT Friday",
+          "summary_md": "1.0 adds Acts 5–6, the Shadow and Duelist classes and the Conquerors of Wraeclast league.",
+          "source": {
+            "name": "PPRGaming",
+            "url": "https://pprgaming.com/news/daily-roundup-2026-12-11/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**Hollow Knight: Silksong's free Sea of Sorrow expansion is out now**",
+          "summary_md": "It adds a new crest, tools and quests and can be started midway through Act 2.",
+          "source": {
+            "name": "PPRGaming",
+            "url": "https://pprgaming.com/news/daily-roundup-2026-12-11/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**Dispatch, REPLACED and OKU headline a wave of indie games launching on Google Play and the new Googlebook**",
+          "summary_md": "Google says every title in the slate is ready for Googlebook.",
+          "source": {
+            "name": "Google",
+            "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**The Monster Hunter Wilds: Ascendance open beta runs through Monday, Dec. 14 at 11 PM CT** on PS5, Xbox and PC",
+          "summary_md": "It includes Teostra, Araketa and the Skybound Eyrie.",
+          "source": {
+            "name": "SavePoint",
+            "url": "https://savepointmag.com/2026/12/11/savepoint-daily-roundup-2026-12-11/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** GitHub searches for Wii U lifter/recomp repos found nothing new since Dec 3 that matches u/Mindstormman's general lifter. **GTA watch:** no new credible GTA VI PC recomp or port news in the last 24 hours.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Switch 2 emulator Eglantine** posted a Dec. 11 daily build, and its README says Mario Kart World runs at full speed on most specs",
+          "summary_md": "The build restores a 512 MiB JIT cache per core and tweaks Vulkan caching. It's derived from Eden, yuzu and Sudachi and runs on Windows, Linux and macOS.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/eglantine-switch2-emulator-daily-build-2026-12-11/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Mortal Kombat Trilogy (N64) on PC (MKT PC Native v1.0)** is built with N64Recomp and RT64",
+          "summary_md": "It includes all modes, the hidden minigames and LAN online versus; a Dec. 11 fix removed an audio hiss. You need your own ROM.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/mortal-kombat-trilogy-n64-pc-native-v1-0/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Banjo-Tooie (N64) on Nintendo 3DS (Tooie3D)** is a work-in-progress N64Recomp port with stereoscopic 3D",
+          "summary_md": "It targets New 3DS/2DS XL; older 3DS models run it at about 15–25 fps.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/banjo-tooie-n64-static-recomp-nintendo-3ds-tooie3d/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Splatoon (Wii U) on Meta Quest 3/3S (SplatQuest v0.1.2)** is a native ARM64 VR port with motion controls and online play",
+          "summary_md": "It builds on the RebrewU recompiler and the SplatPC port, with no emulator involved.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/splatquest-splatoon-wii-u-vr-port-meta-quest-3/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**Need for Speed: Most Wanted 2012 (Xbox 360) on modded Switch (mw12-nx v0.1.0)** is a static recompilation via ReXGlue and XenosRecomp",
+          "summary_md": "It's an early preview: it targets 30 fps, and a full playthrough isn't confirmed.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/need-for-speed-most-wanted-2012-switch-recomp-mw12-nx/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E6",
+          "headline_md": "**Neo Geo MVS games on PC, Mac and Linux (Neogecomp 0.1.0-beta.1)** statically recompile KOF '98, Garou and more",
+          "summary_md": "They add rollback netcode and training modes, and the board layer is checked frame by frame against the MiSTer core.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/neogecomp-beta-native-neo-geo-ports-pc/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 4–6, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $22.1m | −61% | $268.2m | 3 | 3.6k | Lionsgate | 66% | 94% | 55 |\n| 2 | 2 ➖ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $9.0m | −65% | $54.2m | 2 | 3.4k | Para. | 37% | 86% | 40 |\n| 3 | new | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $7.6m | new | $7.6m | 1 | 3.0k | Univ. | 42% | 81% | 44 |\n| 4 | 3 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $7.0m | −65% | $41.7m | 2 | 3.7k | Disney | 68% | 89% | 57 |\n| 5 | – | [Spider-Man: Brand New Day](https://www.rottentomatoes.com/m/spider_man_brand_new_day) | $5.0m | +152,681% | $964.1m | 19 | 2.2k | Sony | 90% | 97% | 66 |\n| 6 | 4 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $4.3m | −50% | $54.4m | 4 | 2.7k | Para. | 55% | 90% | 46 |\n| 7 | 5 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $3.2m | −54% | $28.2m | 5 | 2.6k | Amazon | 87% | 98% | 68 |\n| 8 | new | [Behemoth!](https://www.rottentomatoes.com/m/behemoth_2026) | $2.7m | new | $2.7m | 1 | 2.1k | Disney | 77% | 85% | 71 |\n| 9 | 6 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $1.6m | −63% | $58.1m | 5 | 1.9k | WB | 51% | 87% | 45 |\n| 10 | 7 🔴⬇ | [Hershey](https://www.rottentomatoes.com/m/hershey) | $1.2m | −70% | $10.1m | 2 | 1.7k | Angel | 21% | 93% | 35 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **Cliff Booth** (No. 8 → No. 11), **Paper Tiger** (No. 9 → off the chart) and **Club Kid** (No. 10 → No. 12). Still the Dec 4–6 weekend (the Dec 11–13 chart posts Sunday/Monday). RT and MC re-checked 5:20 AM CT today; corrections vs. yesterday: MC for Behemoth! is 71 and The Cat in the Hat is 45 (yesterday's 85 and 19 were older films with the same name), Violent Night 2 MC 44, Hershey RT critics now 21%. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/04), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W49/), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/movie/behemoth-2026/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "Update: **Angel's Zero A.D.: The Birth of Christ is tracking to open No. 1 with about $13.5M**, ahead of Sunrise on the Reaping's ~$12M",
+          "summary_md": "It's at 3,400 locations, with critics at 48% on RT per Deadline. By Sunday, Sunrise should reach $288.7M and pass Mockingjay Part 2 to become the No. 4 Hunger Games film domestically.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**The Odyssey re-release (1,607 theaters) and George Michael: The Faith Tour** round out the top of a quiet pre-Doomsday weekend",
+          "summary_md": "Deadline sees about $3.4M for The Odyssey (cume $629M) and $2.3M–$3M for the concert film.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Universal is in talks for Five Decembers**, reuniting Timothée Chalamet and Luca Guadagnino",
+          "summary_md": "Deadline calls it a hot package.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**A24's The Debut (Jesse Eisenberg, Julianne Moore) opened in five NY/LA theaters** at 90% on RT",
+          "summary_md": "It carries six Golden Globe and five Critics Choice nominations.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V5",
+          "headline_md": "**Beyond Fest said it would \"rather fold\" than spotlight AI-generated films**, calling them \"creative theft\"",
+          "summary_md": "The LA genre festival posted the statement on X Friday.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**OpenAI launched GPT-6.3 Astra**, its first Astra model that analyzes audio and video directly",
+          "summary_md": "OpenAI says it beats Claude Opus 5.5 and Gemini 4 Neon on 7 of 9 reported benchmarks. It adds a \"persistent mode\" in Codex and the API for hours-long tasks.",
+          "source": {
+            "name": "The New Stack",
+            "url": "https://thenewstack.io/tns-daily/december-11-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Maryland declared a state of emergency over AI-driven cyberattacks**, the first state to do so",
+          "summary_md": "The attacks knocked its unemployment portal offline; similar attacks have hit unemployment or payment systems in more than a dozen states.",
+          "source": {
+            "name": "AP",
+            "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Midjourney V9 is out with live image previews as you type**, 4K upscaling and a Thinking mode",
+          "summary_md": "It's now the default model, and V8.2 stays available.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**Google lets Gemini Ultra subscribers use Gemini inside third-party coding agents** like OpenCode and Amp through Jan. 9, 2027",
+          "summary_md": "This usage has its own allowance; Google also added topic-based Gemini plugins.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "App stores: **Google Play is making fingerprint/face the default purchase verification** over the coming weeks",
+          "summary_md": "Any biometric registered on the phone can approve purchases, and users can switch back to password.",
+          "source": {
+            "name": "Android Authority",
+            "url": "https://www.androidauthority.com/google-play-store-biometric-purchase-verification-3745519/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Ad monetization: **AdMob's Android mediation adapters will require the GMA Next-Gen SDK in early 2027**",
+          "summary_md": "The legacy Google Mobile Ads SDK is deprecated on June 30, 2027. Apps that stay on it must exclude the new SDK in Gradle (Unity plugin 11.7.0+ does it automatically).",
+          "source": {
+            "name": "Google for Developers",
+            "url": "https://developers.google.cn/ads/blog/posts/2026/12/prepare-for-android-mediation-adapters-built-with-next-gen"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "Ads: **Admiral Media launched Playable Studio**, building playable game ads from a game's real art and mechanics",
+          "summary_md": "It tests them against existing video ads on installs per impression and D7 ROAS. The launch follows UK ASA bans on misleading mobile game ads in November.",
+          "source": {
+            "name": "World Advertising Report",
+            "url": "https://www.worldadvertisingreport.com/agp-article/961804785-admiral-media-launches-playable-ad-studio-for-mobile-games"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T4",
+          "headline_md": "Design tools: **Adobe brought Photoshop tools into Copilot and Claude**, and Meta launched a $4.99/month Edits plan with 200GB of storage",
+          "summary_md": "Edits also gets a free 10GB cloud tier for creators.",
+          "source": {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": "Markets are closed for the weekend; CME futures reopen Sunday at 5 PM CT.",
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Friday close (3:00 PM CT): **Dow −0.31% to 48,993.88, S&P 500 +0.28% to 7,066.17, Nasdaq +1.09% to 23,587.96**",
+          "summary_md": "For the week, the S&P fell about 3.2%, the Nasdaq 2.5% and the Dow 3.5%. Chips rebounded 4.2%, and FedWatch puts the odds of a January hike at 80.4%.",
+          "source": {
+            "name": "Reuters via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Movers at Friday close (3:00 PM CT): **GameStop −17.6%** after filing to sell up to 600M shares with eBay in its sights; **Shopify +10.3%, Broadcom +8.7%, Micron +6.6%**",
+          "summary_md": "Energy names fell with oil: Halliburton −8.0%, Chevron −5.5%.",
+          "source": {
+            "name": "SquawkFlow",
+            "url": "https://squawkflow.com/stock-movers"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Oil at Friday's settle (report 3:11 PM CT): **Brent $84.77 (−6.0%), WTI $77.20 (−5.75%)**, the lowest since August",
+          "summary_md": "Both lost more than 7% for the week on Iran de-escalation hopes and rising US inventories.",
+          "source": {
+            "name": "EnergyNow",
+            "url": "https://energynow.ca/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "**Gold $3,743.70 (−0.06%)** at Friday's 3:59 PM CT close; **Bitcoin about $47,648 (+1.5%)** at 5:05 AM CT Saturday",
+          "summary_md": "Gold is the February COMEX futures contract.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/GC%3DF/history/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days (SPC Days 1–3 put severe risk only in TX/LA/FL; NWS St. Louis mentions no freezing rain). The winter threat is the Monday snow in X3. No active NWS alerts for either point as of 5:06 AM CT.\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 3% | 5% | 6% | 6% | 8% | 8% | 8% | 6% | 4% | 12% | 21% 🌧 | 39% 🌧 | 57% 🌧 | 50% 🌧 | 43% 🌧 | 30% 🌧 | 16% 🌧 | 13% |\n| Berkeley | 0% | 2% | 4% | 5% | 6% | 11% | 10% | 9% | 8% | 6% | 11% | 17% 🌧 | 39% 🌧 | 61% 🌧 | 57% 🌧 | 53% 🌧 | 39% 🌧 | 26% 🌧 | 20% 🌧 |\n\nHourly chance of precipitation today, CT (🌧 = rain showers named). Source: [NWS api.weather.gov hourly forecast](https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299&FcstType=graphical) (LSX gridpoints 80,81 and 90,80), fetched 5:06 AM CT. The SPC Day 4–8 page still showed a Dec 2 product when I checked, so I couldn't read a current Day 4–8 outlook.",
+      "items": [
+        {
+          "id": "X3",
+          "headline_md": "⚠️ Update: **Snow likely Sun night Dec 13–Mon Dec 14 in St. Charles/St. Louis County**",
+          "summary_md": "NWS St. Louis now favors snow (83% of ensemble members show it at St. Louis), with the main 2–4\" band (locally 6\"+) along/south of I-44 into central Illinois. Point forecasts: St. Peters under 1\" Sun night plus ~1\" Monday; Berkeley under 1\" plus 1–2\" Monday. It starts after midnight and falls mostly Monday daytime. No watches are issued yet.",
+          "source": {
+            "name": "NWS St. Louis",
+            "url": "https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: mostly sunny and breezy, high near 62 with S gusts to 35 mph; showers from about 4 PM, most likely 6–8 PM (peak 57%)",
+          "summary_md": "About 0.08\" of rain is expected 6 PM–midnight CT. Low around 33 after the cold front; Sunday high near 47, falling to about 42.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: mostly sunny, high near 61, S gusts to 35 mph; showers likely this evening into early Sunday (peak 61% at 6 PM)",
+          "summary_md": "About 0.04\" of rain is expected; low around 35.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**PocketGamer.biz: \"The mobile games market in 2026: Why puzzle is growing while the market declines\"**",
+          "summary_md": "Mobile game IAP spending fell 4.9% and downloads 10% from January to November, while puzzle revenue grew 15%. It's a useful read for a word/puzzle game plan.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/the-mobile-games-market-in-2026-why-puzzle-is-growing-while-the-market-declines/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
