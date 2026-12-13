@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-13",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) in chat, or tap More info on the brief page and paste the request into chat, and I'll dig into it. All times CT.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "**A massive blast at an explosives factory in Baric, Serbia killed at least 11 and injured 1,642** on Saturday",
+          "summary_md": "The blasts, about 18 miles from Belgrade, damaged almost every house in the area, Serbia's Interior Ministry said.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-13-december-2026-/4157159"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "**Belgian PM Bart De Wever resigned after budget talks failed**",
+          "summary_md": "King Philippe accepted the resignation and asked the government to stay on as caretaker.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-13-december-2026-/4157159"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Trump will host Xi for dinner Tuesday after the G20 summit near Miami**, their fourth meeting in under seven months",
+          "summary_md": "Officials are playing down expectations; the two are expected to discuss extending a US-China trade truce that expires Jan. 10.",
+          "source": {
+            "name": "AP",
+            "url": "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Hundreds of Netanyahu supporters blocked Tel Aviv's Ayalon Highway** to protest PM Gadi Eisenkot's new government",
+          "summary_md": "Police cleared the road and arrested three protesters.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-13-december-2026-/4157159"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "Update: **Trump signed the stopgap funding bill**, averting a partial shutdown",
+          "summary_md": "It gives lawmakers about three more months to agree on longer-term spending.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-13-december-2026-/4157159"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**China summoned GM and other US automakers over a US bill restricting Chinese connected vehicles**",
+          "summary_md": "Beijing warned it could take measures; GM CEO Mary Barra had told Congress GM \"strongly supports\" the bill.",
+          "source": {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-connectedvehicle-security-bill-5083484"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**A US-Mexico trade deal at the G20 looks unlikely** as Washington steps up tariff pressure",
+          "summary_md": "The US called Mexico's manufacturing practices unreasonable and actionable under trade law, Reuters reports.",
+          "source": {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**The AI boom's debt bonanza is drying up amid Fed rate hikes**, raising fears of a credit bust",
+          "summary_md": "Fortune also argues the stock selloff is \"a feature, not a bug\" of the Fed's hikes.",
+          "source": {
+            "name": "Fortune",
+            "url": "https://fortune.com/section/latest/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Hyper-casual: **Meowdoku hit nearly 70M downloads since its May launch**, with ad revenue climbing to an estimated $15.8M in November",
+          "summary_md": "Sensor Tower says downloads peaked at 15.9M in October and daily actives have held around 6M.",
+          "source": {
+            "name": "Sensor Tower",
+            "url": "https://sensortower.com/blog/hyper-casual-spotlight-meowdoku"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "**Hitman World of Assassination passed 88 million players and 28 million units sold**",
+          "summary_md": "Its co-op mode slips to 2028, and a Hitman Classic Trilogy Remastered is due in 2027.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-12"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**Big Walk's co-creator called for an Xbox and Game Pass boycott at The Game Awards**",
+          "summary_md": "Microsoft replied that it respects creators' right to express their views.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-12"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**The Star Wars: KOTOR remake resurfaced with a new trailer**, still with no date",
+          "summary_md": "Saber is rebuilding it from the ground up for PS5 and other platforms.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-12"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**Ken Levine's Judas now targets 2027**",
+          "summary_md": "Ghost Story Games lists it for PS5 among other platforms.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-12"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** Searches found only game-specific Wii U ports (NSMBU, Smash 4, Wind Waker HD, BotW-Native) and sunryze-git's experimental whole-system Wii U recompiler rpxrecomp (Linux), none tied to the r/decomps poster. r/decomps was readable today.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**GTA VI (Xbox Series) on PC (LarpCity / Vodka builds)**: a player says they finished the whole story on an RTX 5060 PC",
+          "summary_md": "VideoCardz reports 25–40 FPS with frame generation, using LarpCity and then the Vodka v0.6.0 build; it's unofficial, and Take-Two keeps removing repos.",
+          "source": {
+            "name": "VideoCardz",
+            "url": "https://videocardz.com/newz/first-pc-gamers-report-finishing-gta-vi-before-official-gta-vi-on-pc"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Snowboard Kids 1 & 2 (N64) on PC**: both are now fully decompiled and natively recompiled",
+          "summary_md": "Chris Lewis's ports add widescreen, high frame rates, mods and four-player split screen.",
+          "source": {
+            "name": "CDRomance",
+            "url": "https://cdromance.com/news/topic/recompilations"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**GTA Liberty City Stories (PS2) on PC (LCS Recomp)**: v0.3.1 next week is the last feature update",
+          "summary_md": "The dev is moving to a fully decompiled native Vulkan port, starting with 5,833 identified functions.",
+          "source": {
+            "name": "r/decomps",
+            "url": "https://www.reddit.com/r/decomps/new/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**GTA: Chinatown Wars (Android) on PC** port v0.7.0 adds the PDA menu and Mission 2",
+          "summary_md": "Listed in Emu Radar's Dec. 13 digest.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/brief/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 4–6, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $22.1m | −61% | $268.2m | 3 | 3.6k | Lionsgate | 66% | 94% | 55 |\n| 2 | 2 ➖ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $9.0m | −65% | $54.2m | 2 | 3.4k | Para. | 37% | 86% | 40 |\n| 3 | new | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $7.6m | new | $7.6m | 1 | 3.0k | Univ. | 42% | 81% | 44 |\n| 4 | 3 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $7.0m | −65% | $41.7m | 2 | 3.7k | Disney | 68% | 89% | 57 |\n| 5 | – | [Spider-Man: Brand New Day](https://www.rottentomatoes.com/m/spider_man_brand_new_day) | $5.0m | +152,681% | $964.1m | 19 | 2.2k | Sony | 90% | 97% | 66 |\n| 6 | 4 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $4.3m | −50% | $54.4m | 4 | 2.7k | Para. | 55% | 90% | 46 |\n| 7 | 5 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $3.2m | −54% | $28.2m | 5 | 2.6k | Amazon | 87% | 98% | 68 |\n| 8 | new | [Behemoth!](https://www.rottentomatoes.com/m/behemoth_2026) | $2.7m | new | $2.7m | 1 | 2.1k | Disney | 78% | 85% | 71 |\n| 9 | 6 🔴⬇ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $1.6m | −63% | $58.1m | 5 | 1.9k | WB | 50% | 87% | 45 |\n| 10 | 7 🔴⬇ | [Hershey](https://www.rottentomatoes.com/m/hershey) | $1.2m | −70% | $10.1m | 2 | 1.7k | Angel | 21% | 93% | 35 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **Cliff Booth** (No. 8 → No. 11), **Paper Tiger** (No. 9) and **Club Kid** (No. 10 → No. 12). Still the Dec 4–6 weekend; Dec 11–13 estimates post later today. RT and MC re-checked about 5:15 AM CT (Behemoth! RT critics now 78%, The Cat in the Hat 50%). Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/04), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "Update: **Zero A.D.: The Birth of Christ made $6.38M Friday and is headed for about $16.9M**, enough to end Sunrise on the Reaping's run at No. 1",
+          "summary_md": "That's 42% above The Numbers' forecast, but still short of Angel's David ($22.0M) and The King of Kings ($19.4M) openings.",
+          "source": {
+            "name": "The Numbers",
+            "url": "https://www.the-numbers.com/news/261920830-Saturday-update-Zero-A-D-on-course-to-end-Sunrise-on-the-Reapings-run-at-the-top"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**Sunrise on the Reaping is on track for about $13.2M in weekend four**, taking it to about $290M",
+          "summary_md": "It made an estimated $3.78M Friday, down 41%.",
+          "source": {
+            "name": "The Numbers",
+            "url": "https://www.the-numbers.com/news/261920830-Saturday-update-Zero-A-D-on-course-to-end-Sunrise-on-the-Reapings-run-at-the-top"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Ebenezer has the best hold in the top 10**, down 20% for about $3.43M, as the holiday season kicks in",
+          "summary_md": "That would bring it to $59.9M; Violent Night 2 is fading fast (Friday down 69%).",
+          "source": {
+            "name": "The Numbers",
+            "url": "https://www.the-numbers.com/news/261920830-Saturday-update-Zero-A-D-on-course-to-end-Sunrise-on-the-Reapings-run-at-the-top"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "Update: **A24's The Debut made $227,562 Friday in five theaters**, a $45,512 average and the weekend's best",
+          "summary_md": "George Michael: The Faith Tour made $1.10M Friday and could take 10th, pushing Spider-Man: Brand New Day out of the top 10.",
+          "source": {
+            "name": "The Numbers",
+            "url": "https://www.the-numbers.com/news/261920830-Saturday-update-Zero-A-D-on-course-to-end-Sunrise-on-the-Reapings-run-at-the-top"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**Anthropic now rates catastrophic risk from automated AI R&D as \"uncertain,\" not low**",
+          "summary_md": "It says misalignment risk has risen but is still rated low.",
+          "source": {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-12-12"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "Update: **OpenAI says GPT-6.3 Astra meets its critical threshold for cybersecurity capability**",
+          "summary_md": "Tests showed it is better than its predecessor at exploiting known software vulnerabilities.",
+          "source": {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-12-12"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**CrowdStrike says a China-linked group used the ARTEX AI framework to target about 290 organizations** in nearly 60 countries",
+          "summary_md": "Separately, researchers say the AI Hulud campaign planted credential-stealer triggers in about 385 repos.",
+          "source": {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-12-12"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**Black Forest Labs bought Zurich's mimic robotics in a nine-figure deal**, and Rogo raised $400M at a $3.75B valuation",
+          "summary_md": "Cloudflare also open-sourced Infire, its Rust-based AI inference engine.",
+          "source": {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-12-12"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "**India will require WhatsApp and other messaging apps to tie new accounts to a phone's SIM card from Jan. 1**",
+          "summary_md": "Rules for existing users will also be tightened, Reuters reports.",
+          "source": {
+            "name": "Techmeme / Reuters",
+            "url": "https://www.techmeme.com/261213/p1"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Ad monetization: **Tappx joined Google Ad Manager Open Bidding**, giving publishers another demand source",
+          "summary_md": "ExchangeWire reported the integration Dec. 11.",
+          "source": {
+            "name": "ExchangeWire",
+            "url": "https://www.exchangewire.com/blog/2026/12/11/tappx-integrates-with-google-ad-manager-open-bidding-to-facilitate-publisher-monetisation/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "**Google opened the Android Auto beta to everyone** as its redesign rolls out",
+          "summary_md": "A couple of restrictions still apply.",
+          "source": {
+            "name": "9to5Google",
+            "url": "https://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T4",
+          "headline_md": "**Apple looks set to ship iOS 27.3 next week**, its last big batch of updates for 2026",
+          "summary_md": "MacRumors' weekly recap also covers Apple's early-2027 release plans.",
+          "source": {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": "It's the weekend: US stock futures reopen Sunday evening, and Friday's closes were in yesterday's brief.",
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "**Bitcoin $47,644.68 (−0.10%)** at 4:58 AM CT",
+          "summary_md": "Quiet overnight after Friday's moves.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/quote/BTC-USD/history/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "**A Nasdaq cybersecurity index is up 50% this year as AI threat fears grow**; PANW, CRWD and FTNT are each up over 100%",
+          "summary_md": "All three are among the S&P 500's 10 best performers, the FT reports.",
+          "source": {
+            "name": "Techmeme / FT",
+            "url": "https://www.techmeme.com/river"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Week ahead: **Oracle reports Monday, Micron Thursday, plus November PPI** (expected flat)",
+          "summary_md": "Fed funds futures price two quarter-point hikes in 2027 (CNBC, Fri 1:57 PM CT).",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 2% | 4% | 3% | 3% | 5% | 8% | 15% ❄ |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 2% | 2% | 2% | 3% | 5% | 8% | 13% |\n\nSource: [api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/80,81/forecast/hourly) (LSX 80,81 and 90,80), fetched 5:10 AM CT. SPC's Day 1 outlook puts today's severe risk in Florida, southeast Texas and Louisiana, not Missouri; no tornado or ice threat showed up in the NWS data I read. I couldn't read the current SPC Day 4–8 page (it showed an old Dec 2 issue) or the LSX Hazardous Weather Outlook.",
+      "items": [
+        {
+          "id": "X3",
+          "headline_md": "⚠️ Update: **Winter Weather Advisory for St. Charles and St. Louis counties, midnight tonight to 6 PM CT Monday**",
+          "summary_md": "NWS St. Louis expects 1–3 inches of snow, locally up to 6, with slippery roads for both Monday commutes.",
+          "source": {
+            "name": "NWS St. Louis",
+            "url": "https://api.weather.gov/alerts/active?point=38.7875,-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: partly sunny, high near 48 then falling to about 43 this afternoon; low around 31",
+          "summary_md": "Snow likely after 11 PM (70%, under half an inch tonight); Monday snow (80%, about 1 inch), high near 36.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: partly sunny, high near 48 then falling to about 43; low around 32",
+          "summary_md": "Rain possible midnight–2 AM, then snow likely (70%, under half an inch); Monday snow (90%, 1–2 inches), gusts to 21 mph.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**The New Yorker: \"Who Owns Harry Potter?\"** by Katy Waldman",
+          "summary_md": "Ahead of HBO's Christmas-day series premiere, it asks whether the story's soul is still up for grabs.",
+          "source": {
+            "name": "The New Yorker",
+            "url": "https://www.newyorker.com/culture/the-weekend-essay/who-owns-harry-potter"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
