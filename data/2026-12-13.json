@@ -192,8 +192,8 @@
           "headline_md": "**Snowboard Kids 1 & 2 (N64) on PC**: both are now fully decompiled and natively recompiled",
           "summary_md": "Chris Lewis's ports add widescreen, high frame rates, mods and four-player split screen.",
           "source": {
-            "name": "CDRomance",
-            "url": "https://cdromance.com/news/topic/recompilations"
+            "name": "Chris Lewis on GitHub",
+            "url": "https://github.com/cdlewis/snowboardkids-recomp"
           },
           "details_md": null,
           "details_updated": null
