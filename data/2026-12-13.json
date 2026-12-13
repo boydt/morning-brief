@@ -174,7 +174,7 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "**Wii U lifter watch: still not public.** Searches found only game-specific Wii U ports (NSMBU, Smash 4, Wind Waker HD, BotW-Native) and sunryze-git's experimental whole-system Wii U recompiler rpxrecomp (Linux), none tied to the r/decomps poster. r/decomps was readable today.",
+      "body_md": "**Wii U lifter watch: still not public.** Searches found only game-specific Wii U ports (NSMBU, Smash 4, Wind Waker HD, BotW-Native) and sunryze-git's experimental whole-system Wii U recompiler rpxrecomp (Linux), none tied to the r/decomps poster.",
       "items": [
         {
           "id": "E1",
@@ -423,7 +423,7 @@
       "id": "weather",
       "title": "Weather",
       "icon": "🌤️",
-      "body_md": "**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 2% | 4% | 3% | 3% | 5% | 8% | 15% ❄ |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 2% | 2% | 2% | 3% | 5% | 8% | 13% |\n\nSource: [api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/80,81/forecast/hourly) (LSX 80,81 and 90,80), fetched 5:10 AM CT. SPC's Day 1 outlook puts today's severe risk in Florida, southeast Texas and Louisiana, not Missouri; no tornado or ice threat showed up in the NWS data I read. I couldn't read the current SPC Day 4–8 page (it showed an old Dec 2 issue) or the LSX Hazardous Weather Outlook.",
+      "body_md": "**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 2% | 4% | 3% | 3% | 5% | 8% | 15% ❄ |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 2% | 2% | 2% | 3% | 5% | 8% | 13% |\n\nSource: [api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/80,81/forecast/hourly) (LSX 80,81 and 90,80), fetched 5:10 AM CT. SPC's Day 1 outlook puts today's severe risk in Florida, southeast Texas and Louisiana, not Missouri; no tornado or ice threat showed up in the NWS data I read.",
       "items": [
         {
           "id": "X3",
