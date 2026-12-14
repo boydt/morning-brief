@@ -1,0 +1,538 @@
+{
+  "date": "2026-12-14",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) here, or tap **More info** on the brief page and paste the request here, and I'll dig into it.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **The G20 summit opens today at Trump National Doral near Miami** (Dec. 14–15)",
+          "summary_md": "Trump hosts leaders for talks on growth, energy and tech, with a Mar-a-Lago dinner tonight, a meeting with Turkey's Erdogan today and his fourth meeting this year with Xi.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "**Iran's IRGC says it destroyed a US drone control center at Kuwait's Ali Al Salem Air Base**",
+          "summary_md": "It also claims five tankers hit mines in the Strait of Hormuz since Sunday; US Central Command says no ships were hit.",
+          "source": {
+            "name": "The Straits Times",
+            "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "Update: **Serbia's explosives-factory blast toll rose to 14, with more than 1,700 injured**",
+          "summary_md": "Authorities tightened security at defense sites and haven't ruled out sabotage; organized-crime prosecutors are investigating.",
+          "source": {
+            "name": "The Straits Times",
+            "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Trump will host new Israeli PM Gadi Eisenkot at Mar-a-Lago**, reportedly the week of Dec. 20",
+          "summary_md": "Eisenkot took office last week after a 58–50 Knesset vote ended Netanyahu's tenure.",
+          "source": {
+            "name": "The Straits Times",
+            "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-14-2026"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**A 19-year-old was killed in a shooting at College Mall in Bloomington, Indiana** on Sunday",
+          "summary_md": "Indiana University sent an emergency shelter alert to students.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W6",
+          "headline_md": "**Lee Majors, star of The Six Million Dollar Man and The Fall Guy, died at 87**",
+          "summary_md": "His wife told PEOPLE he died peacefully on Saturday.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**AstraZeneca is nearing a deal for obesity drugmaker Rhythm Pharmaceuticals worth more than $10.5 billion**",
+          "summary_md": "The WSJ first reported the talks; it would deepen AstraZeneca's push into obesity treatments.",
+          "source": {
+            "name": "Bloomberg Law",
+            "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/astrazeneca-nears-10-5-billion-deal-for-rhythm-wsj-reports"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**BP agreed a $3.6 billion sale of its remaining North Sea assets**",
+          "summary_md": "Its London shares rose 1.3% Monday morning.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**It's a big central-bank week: the ECB, Bank of England and Bank of Japan are all expected to hike rates**",
+          "summary_md": "That follows the Fed's second hike of the year last Wednesday; US November PPI comes Tuesday.",
+          "source": {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**Vietnam will drop tariffs on US industrial goods and cut duties on nearly all US farm products to zero**",
+          "summary_md": "That's under a bilateral deal set to be signed, per US Trade Representative Jamieson Greer.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Mobile: **Coin Master maker Moon Active is laying off about 200 people (10%)**, its third round this year",
+          "summary_md": "It comes despite what the company calls a record revenue year in 2026.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/coin-master-developer-moon-active-to-lay-off-200-staff/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile: **AI games platform Astrocade raised $60 million**, claiming 15 million monthly users in October",
+          "summary_md": "Estimates say most users come from India, Bangladesh, Pakistan, Algeria and the Philippines.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/news/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**City of Silver launches free today on PC, PS5, iOS and Android**",
+          "summary_md": "Elementa's Victorian mystery action RPG has false endings for wrong deductions, with a rewind to retry.",
+          "source": {
+            "name": "GameLuma",
+            "url": "https://news.gameluma.com/en/daily/2026-12-13"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**Halo: Campaign Evolved adds Firefight free on Tuesday, Dec. 15**",
+          "summary_md": "Ten maps, nine modes and four-player matchmaking.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-13"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**007 First Light passed 5 million copies sold**",
+          "summary_md": "Its first 00 Mission, Crown of Aleph, is due in February 2027.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-13"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G6",
+          "headline_md": "**Hazelight and EA announced It Takes Another Two** for 2028",
+          "summary_md": "The It Takes Two sequel follows Cody and his daughter Rose on PS5, Xbox Series, Switch 2 and PC.",
+          "source": {
+            "name": "Quest Board",
+            "url": "https://quest-board.jp/en/quests/daily-2026-12-13/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** u/Mindstormman's GitHub still shows 0 public repos, and a GitHub search of Wii U repos created since Dec. 11 found no general lifter. r/decomps couldn't be read this run (Reddit returned 429).",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Hyrule Warriors: Age of Imprisonment (Switch 2) on PS5 (hwai-ps5-recomp v0.3.1)**",
+          "summary_md": "The native PS5 static recomp now pre-translates about 95,600 shaders, raising coverage from 17.7% to 89.4%, and adds frame generation.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/hwai-ps5-recomp-v031/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Donkey Kong Bananza (Switch 2) on PC (DKB Recomp v0.7.0)**",
+          "summary_md": "It adds FSR 4 frame gen, XeSS, Linux DLSS and direct .nup loading; Emu Radar calls it the only known public static recomp of a Switch 2 game.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/dkb-recomp-v070-switch-2-static-recomp/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Super Mario Bros. Wonder (Switch) on PC (SuperWonders v1.2.0)**",
+          "summary_md": "A shadow-scaling fix lifted one test scene from 148.7 to 225.7 FPS, and it adds NVIDIA Reflex and AMD Anti-Lag 2.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/superwonders-v1-2-0-shadow-scaling-reflex-high-fps/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Perfect Dark (Xbox 360 XBLA) on PC, Linux and Steam Deck (Perfect Dark XBLA PC Recomp v0.9.3)**",
+          "summary_md": "The ReXGlue-based recomp adds a native Linux/Steam Deck Vulkan build, cross-platform LAN and experimental high frame rates.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/perfect-dark-xbla-pc-recomp-v093-linux-steam-deck/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**Bayonetta 3 (Switch) on PC (Witch Time v0.25.0)**",
+          "summary_md": "The static recomp limits Vulkan barriers and adds HD Rumble.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/bayonetta-3-witch-time-v0-25-0/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 11–13, 2026 (Sunday estimates, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $14.0m | new | $14.0m | 1 | 3.4k | Angel | 44% | 67% | 28 |\n| 2 | 1 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $13.2m | −40% | $289.9m | 4 | 3.4k | Lionsgate | 66% | 94% | 55 |\n| 3 | 2 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $6.0m | −34% | $63.9m | 3 | 3.3k | Univ. | 37% | 86% | 40 |\n| 4 | 4 ➖ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $4.5m | −36% | $47.8m | 3 | 3.2k | Disney | 68% | 89% | 57 |\n| 5 | 6 🟢⬆ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $3.6m | −16% | $60.0m | 5 | 2.6k | Para. | 54% | 90% | 46 |\n| 6 | 3 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $3.5m | −54% | $13.7m | 2 | 3.0k | Univ. | 42% | 82% | 44 |\n| 7 | – | [The Odyssey](https://www.rottentomatoes.com/m/the_odyssey_2026) | $3.3m | – | $628.8m | 22 | 1.6k | Univ. | 94% | 96% | 88 |\n| 8 | – | [Project Hail Mary](https://www.rottentomatoes.com/m/project_hail_mary) | $2.5m | – | $346.5m | 39 | 1.6k | Amazon | 95% | 95% | 77 |\n| 9 | 7 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $2.3m | −28% | $32.2m | 6 | 2.3k | Amazon | 87% | 98% | 68 |\n| 10 | new | [George Michael: The Faith Tour](https://www.rottentomatoes.com/m/george_michael_the_faith_tour) | $2.1m | new | $2.1m | 1 | 1.3k | Bleecker | 100% | 100% | 87 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **Spider-Man: Brand New Day** (No. 5 → No. 11), **Behemoth!** (No. 8 → No. 12), **The Cat in the Hat** (No. 9 → No. 13) and **Hershey** (No. 10). The Odyssey and Project Hail Mary are back in wide release, so no weekly change is listed. Monday actuals post later today. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/11), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/) (scores checked about 5:15 AM CT).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "Update: **Zero A.D.: The Birth of Christ ended Sunrise on the Reaping's run at No. 1**",
+          "summary_md": "The Christian drama from Angel topped the last quiet weekend before \"Dunesday.\"",
+          "source": {
+            "name": "AP",
+            "url": "https://apnews.com/article/zero-ad-hunger-games-box-office-8fba3f81d81f5d8bc26acfedf1820378"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**Dune: Part Three and Avengers: Doomsday both open Friday, Dec. 18**",
+          "summary_md": "Box Office Theory tracks Dune at $91M–$109M and Doomsday at $401M–$427M+ domestic.",
+          "source": {
+            "name": "Box Office Theory",
+            "url": "https://boxofficetheory.com/box-office-tracking-forecasts-avengers-doomsday-dune-part-three-projections-dunesday-christmas/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "Update: **A24's The Debut made $538,867 in five theaters**, a $107,773 average and the best of the weekend",
+          "summary_md": "It sits just outside the top 15.",
+          "source": {
+            "name": "The Numbers",
+            "url": "https://www.the-numbers.com/box-office-chart/weekend/2026/12/11"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**George Michael: The Faith Tour opened at No. 10**, at 100% on Rotten Tomatoes",
+          "summary_md": "The restored 1988 Paris concert film (Bleecker Street's Crosswalk with Universal Pictures Content Group) is at $7.47M worldwide.",
+          "source": {
+            "name": "The Numbers",
+            "url": "https://www.the-numbers.com/movie/George-Michael-The-Faith-Tour-(2026-United-Kingdom)"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**California Gov. Newsom ordered agencies to prepare emergency shutdown guidance for dangerous AI models**",
+          "summary_md": "The Dec. 11 executive order also asks for metrics for self-improving AI.",
+          "source": {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-12-13"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**OpenAI is telling IPO contacts it hopes to be ready to go public in the first half of 2027**",
+          "summary_md": "No size or valuation has been decided, per Business Insider.",
+          "source": {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-12-13"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**South Korea plans free, state-backed AI services with SK Telecom, KT and Kakao**",
+          "summary_md": "They'll use Kakao and LG AI models, per Reuters.",
+          "source": {
+            "name": "Techmeme",
+            "url": "https://www.techmeme.com/river"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**Zyphra released ZAYA1.5-8B-Diffusion under Apache 2.0**",
+          "summary_md": "It says the coding model scored 61.1% on SWE-bench Verified.",
+          "source": {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-12-13"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": "No fresh ad-monetization or design-tool news found in the last 24 hours.",
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "**Meta's Facebook, Instagram, WhatsApp, Threads, Messenger and Muse went down starting about 10:35 PM CT Sunday**",
+          "summary_md": "Meta says it's fixed, including Ads Manager and the marketing API.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "**An Azure Storage outage disrupted VMs and databases from about 11:20 AM to 10:30 PM CT Sunday**",
+          "summary_md": "Microsoft's incident (YG6T-SK8) is broadly mitigated.",
+          "source": {
+            "name": "Daily Tech Briefing",
+            "url": "https://chandanbhagat.com.np/daily-tech-briefing-2026-12-14/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "App stores: **Fake Google Play apps posing as Roblox, PayPal and Netflix are targeting kids**",
+          "summary_md": "The Guardian walks through how the scam works and how to spot it.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T4",
+          "headline_md": "**China's rare-earth export limits have some elements costing 100x more abroad than in China**",
+          "summary_md": "That threatens supplies for the AI build-out, per the NYT.",
+          "source": {
+            "name": "Techmeme",
+            "url": "https://www.techmeme.com/river"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Futures at 4:44 AM CT: **Dow +316 pts (+0.64%), S&P 500 +0.59%, Nasdaq-100 +0.39%**",
+          "summary_md": "That's after last week's drops of 3.5% (Dow), 3.2% (S&P) and 2.5% (Nasdaq) on AI-funding and Fed worries.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Movers about 4:15 AM CT: **Puma −12% and BP +1.3% in Europe**; Anthropic fell after hours",
+          "summary_md": "About 303M Anthropic shares unlock from Dec. 15; Oracle reports after Monday's close.",
+          "source": {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "**Bitcoin $46,865 (−1.50%)** at 5:07 AM CT",
+          "summary_md": "Down from a $47,577 previous close.",
+          "source": {
+            "name": "Exa",
+            "url": "https://exa.ai/library/markets/crypto/BTC"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "**Spot gold $3,725.79** at 7:19 PM CT Sunday; **Brent $85.83 (+1.07%), WTI $78.39 (+1.50%)** Monday (no time stated)",
+          "summary_md": "Crude is clawing back part of Friday's ~6% slide.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/14/gold-price-today-metals-federal-reserve.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No tornado or severe-storm risk for the St. Louis area on SPC's Day 1–3 outlooks, and no freezing rain or ice in NWS forecasts for the next 7 days; next precip is a 40% chance of rain and snow Wednesday night into Thursday morning (NWS/SPC).\n\n**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 49% ❄ | 80% ❄ | 89% ❄ | 91% ❄ | 93% ❄ | 80% ❄ | 72% ❄ | 66% ❄ | 53% ❄ | 40% ❄ | 27% ❄ | 19% ❄ | 12% | 5% | 4% | 2% | 1% | 1% | 0% |\n| Berkeley | 39% ❄ | 67% ❄ | 81% ❄ | 92% ❄ | 94% ❄ | 87% ❄ | 82% ❄ | 83% ❄ | 68% ❄ | 52% ❄ | 46% ❄ | 34% ❄ | 22% ❄ | 10% | 7% | 5% | 2% | 1% | 1% |\n\nSource: [api.weather.gov hourly forecast](https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299) (NWS St. Louis), fetched about 5:12 AM CT. ❄ = snow (7 AM St. Peters hour is rain and snow).",
+      "items": [
+        {
+          "id": "X3",
+          "headline_md": "⚠️ Update: **Winter Weather Advisory for St. Charles and St. Louis counties until 6 PM CT today**",
+          "summary_md": "1–3 more inches of snow, locally up to 6; slippery roads for the morning and evening commutes.",
+          "source": {
+            "name": "NWS St. Louis",
+            "url": "https://api.weather.gov/alerts/active?point=38.7875,-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: snow before 7 AM, then rain and snow until 5 PM; high near 36, N wind 8–12 mph",
+          "summary_md": "90% chance, about 1 inch of new snow possible; tonight mostly cloudy, low around 23.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: snow, high near 36, N wind 9–14 mph with gusts to 24",
+          "summary_md": "90% chance, 1–3 inches of new snow possible; tonight partly cloudy, low around 24.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**Quanta Magazine: \"The AI Avalanche Continues to Sweep Over Math\"** by Konstantin Kakaes",
+          "summary_md": "It covers a December where AI resolved major open problems, including a counterexample to the invariant subspace problem.",
+          "source": {
+            "name": "Quanta Magazine",
+            "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
