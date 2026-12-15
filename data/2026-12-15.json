@@ -1,0 +1,571 @@
+{
+  "date": "2026-12-15",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) here, or tap **More info** on the brief page and paste the request here, and it'll be dug into.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **Trump is set to meet China's Xi on the G20 summit's second day** today near Miami",
+          "summary_md": "NPR's morning brief says the meeting comes on day two of the summit at Trump's Doral resort.",
+          "source": {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "**A Qatar-linked LNG tanker, Al Kharsaah, was hit by an unidentified object in the Strait of Hormuz** Monday",
+          "summary_md": "Nakilat says no crew were hurt. Separately, Iran's IRGC Navy says eight oil tankers caught fire and were immobilized after hitting naval mines in the strait.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Zelenskyy says Ukraine is ready for a full ceasefire with Russia over Christmas, New Year's and Orthodox Christmas**",
+          "summary_md": "He said Kyiv and Washington will finalize the military details in the coming days, but Russia has to want it too.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**A federal judge dismissed the Justice Department's third criminal case against ex-FBI Director James Comey**",
+          "summary_md": "Judge Trevor McFadden said the ruling does not stop a grand jury from investigating or bringing a timely indictment.",
+          "source": {
+            "name": "AP",
+            "url": "https://apnews.com/article/comey-trump-classified-leak-justice-82b662c2631bdd52ae4c3007cf546a98"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**The Supreme Court is letting Texas and Louisiana keep requiring the Ten Commandments in public classrooms**",
+          "summary_md": "The court turned down the challengers' request. Texas plaintiffs called the decision devastating.",
+          "source": {
+            "name": "PBS News",
+            "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-allows-states-to-require-ten-commandments-in-classrooms"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W6",
+          "headline_md": "**UK PM Andy Burnham says Russia's FSB was \"almost certainly\" behind a summer cyberattack on UK energy systems**",
+          "summary_md": "The UK and Poland called it the first known Russian state cyberattack on British energy infrastructure.",
+          "source": {
+            "name": "Techmeme (FT)",
+            "url": "https://www.techmeme.com/261215/h0425"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**Oracle beat estimates: Q2 revenue rose 38% to $22.1 billion and cloud revenue rose 80% to $14.3 billion**",
+          "summary_md": "Its guidance for the current quarter also beat estimates. The stock rose after hours, though debt is now near $135 billion.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Nvidia gave Amazon 364 days to pay for AI chips and Meta 90 days, the FT reports**",
+          "summary_md": "The longer terms let Nvidia book the sales as 2026 revenue. Its accounts receivable more than doubled.",
+          "source": {
+            "name": "Investing.com",
+            "url": "https://ph.investing.com/news/economy-news/oracle-cloud-sales-jump-ppi-ahead-bitcoin-drops--whats-moving-markets-2753398"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**The US and India signed a trade deal at the G20**, which Trump called worth \"at least $500 billion\"",
+          "summary_md": "The administration also signed a deal with Vietnam. Yahoo Finance reports the new tariffs are 17% for India and 20% for Vietnam, but details are unclear.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**Cloudflare signed a seven-year, $8.6 billion-plus computing deal with an unnamed US AI lab**",
+          "summary_md": "It is Cloudflare's first deal dedicating hardware to one customer, and the company raised its Q4 and full-year guidance.",
+          "source": {
+            "name": "Newsquawk",
+            "url": "https://www.newsquawk.com/daily/5907-us-market-open-us-futures-firmer-post-orcl-and-into-ppi-nvidia-reportedly-halts-china-shipments"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B5",
+          "headline_md": "**Saudi Arabia and the US agreed on terms for the kingdom to buy up to 48 F-35s**, Bloomberg reports",
+          "summary_md": "That clears the way for contract talks with Lockheed Martin and RTX. Trump also said Türkiye wants \"a large number\" of F-35s.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Mobile/eShop: **Nintendo's new eShop rules from Jan. 6, 2027 target reskins, copycats and low-effort games**",
+          "summary_md": "Nintendo can hide such games from New Releases and deals, block them from search, remove them, or ban repeat publishers. That matters for hyper-casual-style releases.",
+          "source": {
+            "name": "Dark Side Alliance (GamesIndustry.biz)",
+            "url": "https://www.darksidealliance.com/articles/holonet-news/gaming-news-updates/263013-gaming-news-updates-dec-14-2026-4-pm-et"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile ads: **Roblox is testing skippable pre-roll video ads for some mobile users, with a 70% revenue share for creators**",
+          "summary_md": "The test covers a small share of mobile players in some free-to-play games.",
+          "source": {
+            "name": "Techmeme (GamesBeat)",
+            "url": "https://www.techmeme.com/261215/h0425"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "Mobile: **Playrix has reportedly cut its staff from a peak of 4,500 to under 900**, leaning on AI tools",
+          "summary_md": "Mobilegamer.biz reported the cuts. PocketGamer.biz also notes mobile in-app spending fell 4.9% from January to November while puzzle grew 15%.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/hot-five-playrix-reportedly-cutting-staff-infinity-nikkis-second-anniversary-and-uk-social-media-ban-excludes-games/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**Path of Exile 2 hit 958,000 concurrent players** after its free-to-play 1.0 launch",
+          "summary_md": "Grinding Gear Games says it is fixing launch issues. 1.0 adds Acts Five and Six and two new classes.",
+          "source": {
+            "name": "HowToVideoGame",
+            "url": "https://howtovideogame.com/gaming-news-december-14-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**Larian will show Divinity gameplay for the first time at PAX East on April 22, 2027**",
+          "summary_md": "It's a 90-minute livestreamed stage demo with Swen Vincke, who says the game will \"dwarf Baldur's Gate 3.\"",
+          "source": {
+            "name": "HowToVideoGame",
+            "url": "https://howtovideogame.com/gaming-news-december-14-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G6",
+          "headline_md": "**WoW: Midnight's final patch, Eclipse (12.2), slips to mid-February**, likely Feb. 16",
+          "summary_md": "Blizzard is also dropping its fixed eight-week patch schedule after Eclipse.",
+          "source": {
+            "name": "HowToVideoGame",
+            "url": "https://howtovideogame.com/gaming-news-december-14-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: not confirmed public.** u/Mindstormman, the r/decomps user who announced the lifter, still has 0 public GitHub repos. A different general Wii U static recompiler, RPXRecomp, is public (E1). Reddit: r/emulation and r/decomps front pages could be read, and r/decomps now bans GTA VI repo links.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Wii U games on PC (RPXRecomp)**: a public, whole-system Wii U static recompiler runs Splatoon, Mario Kart 8 and NSMBU at about 60 FPS",
+          "summary_md": "By developer sunryze, not the r/decomps lifter author. It recompiles Cafe OS and IOSU from your own console dump. The GitHub repo is marked experimental, with Linux as the main host.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/rpxrecomp-wii-u-static-recompilation-runtime/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "Update: **GTA VI (Xbox Series) on PC (VODKA v0.7.0)** tops 40 FPS on high-end PCs without frame gen, according to DSOGaming",
+          "summary_md": "DSOGaming says that is the first time an unofficial port runs better than PS5 Pro and Series X. LarpCity is second at about 29–30 FPS. These are unofficial builds, so avoid download sites, which are often scams.",
+          "source": {
+            "name": "DSOGaming",
+            "url": "https://www.dsogaming.com/videotrailer-news/gta-6-now-runs-better-on-high-end-pcs-than-on-ps5-pro-and-xbox-series-x/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Xbox 360 emulator for jailbroken PS5 TrinityX360 v1.0.10** frees 1.8 GB of RAM",
+          "summary_md": "It raises frame rates in Halo 4, Halo: Reach, Modern Warfare 3 and GTA IV on jailbroken PS5s.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/day/2026-12-14/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Switch 2 emulator Dozer 0.2.10** turns on Render Target Fit by default",
+          "summary_md": "The change cuts thousands of redundant image copies in Donkey Kong Bananza.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/day/2026-12-14/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**The Legend of Zelda: Ocarina of Time (Switch 2 remake) on PC (Longshot 4.0/4.1)** adds experimental ray tracing and DLSS 5",
+          "summary_md": "Team MagicBean rewrote it in Rust, which cut build output from 26 GB to 1.6 GB. Version 4.1 fixed 100+ bugs, including an adult Lost Woods crash.",
+          "source": {
+            "name": "CDRomance",
+            "url": "https://cdromance.com/news/longshot-4-0-and-4-1-bring-experimental-ray-tracing-to-the-ocarina-of-time-pc"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E6",
+          "headline_md": "**Final Fantasy X (PS2) on PC (FFX Recomp v1.0.1)**: a native Windows static recompilation of the European PS2 version",
+          "summary_md": "It was released by developer Squall1904.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/day/2026-12-14/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 11–13, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $14.4m | new | $14.4m | 1 | 3.4k | Angel | 42% | 70% | 28 |\n| 2 | 1 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $13.4m | −40% | $290.0m | 4 | 3.4k | Lionsgate | 66% | 94% | 55 |\n| 3 | 2 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $6.0m | −34% | $63.9m | 3 | 3.3k | Univ. | 37% | 86% | 40 |\n| 4 | 4 ➖ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $4.5m | −36% | $47.8m | 3 | 3.2k | Disney | 69% | 89% | 57 |\n| 5 | 6 🟢⬆ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $3.6m | −15% | $60.0m | 5 | 2.6k | Para. | 54% | 90% | 46 |\n| 6 | 3 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $3.6m | −53% | $13.7m | 2 | 3.0k | Univ. | 42% | 82% | 44 |\n| 7 | – | [The Odyssey](https://www.rottentomatoes.com/m/the_odyssey_2026) | $3.4m | – | $629.0m | 22 | 1.6k | Univ. | 94% | 96% | 88 |\n| 8 | – | [Project Hail Mary](https://www.rottentomatoes.com/m/project_hail_mary) | $2.6m | – | $346.7m | 39 | 1.6k | Amazon | 95% | 95% | 77 |\n| 9 | 7 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $2.3m | −29% | $32.1m | 6 | 2.3k | Amazon | 87% | 98% | 68 |\n| 10 | new | [George Michael: The Faith Tour](https://www.rottentomatoes.com/m/george_michael_the_faith_tour) | $2.3m | new | $2.3m | 1 | 1.3k | Bleecker | 100% | 100% | 87 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **Spider-Man: Brand New Day** (No. 5 → No. 11), **Behemoth!** (No. 8 → No. 12), **The Cat in the Hat** (No. 9 → No. 13) and **Hershey** (No. 10 → outside the top 15). The Odyssey and Project Hail Mary came back from outside the chart, so no weekly change is listed. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/11), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/) (scores checked about 5:15 AM CT).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "Update: **Dunesday tracking: Avengers: Doomsday is expected to open around $400M domestic and Dune: Part Three around $100M** this Friday",
+          "summary_md": "Vulture, citing THR, says the pair could beat Barbenheimer and the $430M record weekend. AMC presales for the two films top $100M, a chain record.",
+          "source": {
+            "name": "Vulture",
+            "url": "https://www.vulture.com/article/avengers-doomsday-dune-part-three-box-office-expectations.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**The Lord of the Rings: The Hunt for Gollum trailer is out**, timed to play in theaters over Dunesday weekend",
+          "summary_md": "It shows the characters played by Kate Winslet and Anya Taylor-Joy.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/lord-of-the-rings-hunt-for-gollum-trailer-1237249576/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Gore Verbinski will direct a new take on The Saint for Paramount**",
+          "summary_md": "Deadline reported it as an exclusive.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**Cate Blanchett, Penélope Cruz and Fernanda Torres are in talks to star in Todd Haynes' The Maids**",
+          "summary_md": "It is an adaptation of Jean Genet's play.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/news/cate-blanchett-penelope-cruz-fernanda-torres-the-maids-1236949766/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**OpenAI launched Skydive**, a ChatGPT computer-use tool you drive by voice or text",
+          "summary_md": "Axios says OpenAI claims it is 17x faster than before. It's for Pro and Business Premium users on macOS and watches a live video feed of the screen instead of screenshots.",
+          "source": {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/meet-skydive"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Google announced the Gemini agent**, a free assistant that runs in one ongoing thread and can reach out to you first",
+          "summary_md": "It works in Gemini apps, RCS, iMessage and email. It can make US phone calls and buy things with Google Pay, rolling out in the US, Australia, Canada and South Korea.",
+          "source": {
+            "name": "Techmeme (Wired, 9to5Google)",
+            "url": "https://www.techmeme.com/261215/h0425"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "Update: **An AI-aided hacking wave using a Microsoft IIS/.NET flaw hit 80+ US government agencies**, including NASA, DOE and the Patent Office",
+          "summary_md": "Researchers link it to the Chinese-speaking ARTEX actor. SOCRadar counts 532 IIS servers hit in 56 countries.",
+          "source": {
+            "name": "Techmeme (Politico, Reuters)",
+            "url": "https://www.techmeme.com/261215/h0425"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**Perplexity closed a round at a $35 billion valuation with Nvidia backing**, up from $20 billion in August",
+          "summary_md": "CEO Aravind Srinivas announced it, per Bloomberg.",
+          "source": {
+            "name": "Techmeme (Bloomberg)",
+            "url": "https://www.techmeme.com/261215/h0425"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A5",
+          "headline_md": "**WSJ: OpenAI's business product was 42% behind its internal Q4 revenue goal in November**",
+          "summary_md": "The report comes as OpenAI prepares for a 2027 IPO.",
+          "source": {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-12-14"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": "No fresh brand or design-tool news found in the last 24 hours.",
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "Update: **Apple released iOS 27.3** with a redesigned Health app, expanded Siri AI and face unlock for iPhone Duo",
+          "summary_md": "macOS 27.3 also shipped. Apple delayed the Apple Watch Siri Recap and Live Rewind features after privacy concerns.",
+          "source": {
+            "name": "Techmeme (9to5Mac)",
+            "url": "https://www.techmeme.com/261215/h0425"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Ads: **OpenAI is using Chinese ad agencies BlueMedia, Meetsocial and Tec-Do to sell ads** ahead of its 2027 IPO",
+          "summary_md": "These agencies place ads abroad for Chinese companies, per Bloomberg.",
+          "source": {
+            "name": "Techmeme (Bloomberg)",
+            "url": "https://www.techmeme.com/261215/h0425"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "**The UK's CMA ordered Meta to keep rival AI agents on WhatsApp** while it investigates",
+          "summary_md": "The regulator is concerned Meta favors its own agent, Muse.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T4",
+          "headline_md": "**Nvidia is halting China shipments of four export-compliant chips**, including the L20 and RTX Pro 6000D, Reuters reports",
+          "summary_md": "Nvidia also canceled planned December shipments of the new RTX Pro 5500.",
+          "source": {
+            "name": "Newsquawk",
+            "url": "https://www.newsquawk.com/daily/5907-us-market-open-us-futures-firmer-post-orcl-and-into-ppi-nvidia-reportedly-halts-china-shipments"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T5",
+          "headline_md": "Update: **Microsoft 365 had a second outage in under 24 hours**, a network issue in West Europe",
+          "summary_md": "Teams, SharePoint Online, OneDrive for Business and the admin center were affected.",
+          "source": {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Futures at 3:40 AM CT: **Dow +0.79%, S&P 500 +0.88%, Nasdaq-100 +0.83%** ahead of November PPI at 7:30 AM CT",
+          "summary_md": "Monday the S&P 500 and Nasdaq each fell 1.2% and the Dow lost nearly 500 points. Asia closed lower: Kospi −2.36%, Nikkei −0.83%.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Mover: **Oracle $100.31 (+1.73%) premarket** at 5:08 AM CT after its earnings beat",
+          "summary_md": "It closed Monday at $98.60.",
+          "source": {
+            "name": "Exa",
+            "url": "https://exa.ai/library/markets/stocks/ORCL"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "**Bitcoin $45,384 (−0.68% on the day)** at 5:06 AM CT",
+          "summary_md": "Yahoo Finance says it fell more than 5% overnight to below $45,000 for the first time in over two years.",
+          "source": {
+            "name": "Exa",
+            "url": "https://exa.ai/library/markets/crypto/BTC"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "**Gold $3,702.73 (+0.98%), WTI $76.70 (−1.06%), Brent $82.37 (−1.12%)** (time not stated)",
+          "summary_md": "Oil is lower even with more ship attacks in the Strait of Hormuz.",
+          "source": {
+            "name": "GoldOilPrice",
+            "url": "https://goldoilprice.com/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No tornado, severe-storm, ice-storm or freezing-rain threat for the St. Louis area in the next 7 days: SPC's Day 1–3 outlooks have no risk here, and NWS forecasts show no freezing rain or sleet (NWS/SPC). Watch for black ice on bridges and overpasses this morning, and tonight is forecast to be the coldest night of the season so far (teens). Next precip: rain after midnight Wednesday night (80%), maybe mixed with wet snow north of I-70 into Thursday morning; NWS puts the chance of even 1 inch of snow under 20%, mostly on grass ([NWS St. Louis discussion](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD), 3:52 AM CT). Couldn't check: SPC's Day 4–8 page still showed a Dec. 2 outlook, and no current NWS St. Louis Hazardous Weather Outlook was available.\n\n**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nTable times are CT. Source: [api.weather.gov hourly forecast](https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299) (NWS St. Louis), fetched about 5:06 AM CT. No rain, snow or ice is forecast in any hour today.",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: partly sunny, high near 36, low tonight around 17, NW wind 3–7 mph",
+          "summary_md": "No rain or snow today (0% every hour) and no active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: partly sunny, high near 36, low tonight around 19, NW wind 5–8 mph",
+          "summary_md": "No rain or snow today (0% every hour) and no active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**Derek Thompson: \"The Regret Economy\"**",
+          "summary_md": "New polling on which kinds of free time people regret most (social apps and online gambling top the list). It's useful for anyone building engagement- and ad-driven mobile games.",
+          "source": {
+            "name": "Derek Thompson",
+            "url": "https://www.derekthompson.org/p/the-regret-economy"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
