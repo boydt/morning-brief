@@ -1,0 +1,527 @@
+{
+  "date": "2026-12-16",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) here, or tap **More info** on the brief page and paste the request here, and I'll dig into it.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "**Russia and Ukraine swapped 500 prisoners each on Tuesday**, the first stage of the war's largest exchange, and hours later Russian missiles killed at least 7 in Kyiv",
+          "summary_md": "More swaps are due today in Belarus toward a total of 3,404 prisoners. Kyiv's mayor said the strike also injured others and caused power cuts.",
+          "source": {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "Update: **The G20 closed with a \"Doral Declaration\" that never mentions Ukraine or climate change**; Brazil was the only country to reject it",
+          "summary_md": "Lula said it was the first G20 in 18 years to ignore climate. Trump and Xi also discussed AI \"guardrails\" at a private dinner.",
+          "source": {
+            "name": "El País",
+            "url": "https://english.elpais.com/international/2026-12-16/g20-adopts-doral-declaration-without-brazils-backing-or-any-mention-of-ukraine.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**North Korea fired several projectiles, including close-range ballistic missiles, toward the Yellow Sea** around 1:20 AM CT",
+          "summary_md": "South Korea's military said it was the North's third launch in a week, a day after Pyongyang said it would revise its nuclear build-up plans.",
+          "source": {
+            "name": "UPI",
+            "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-missile-launch-Yellow-Sea/3881797412310/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Venezuela's interim president Delcy Rodríguez pardoned about 1,000 people detained over political protests**",
+          "summary_md": "More than 300 were in prison; rights group Foro Penal said 141 were released in the hours after the decree. Secretary of State Rubio welcomed it.",
+          "source": {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**Two planes clipped tails at JFK Airport late Monday night (about 11:11 PM CT)**, injuring 3 people",
+          "summary_md": "An El Al 787 being pushed back from its gate hit a Delta-operated Endeavor CRJ900. The FAA is investigating.",
+          "source": {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "Update: **AstraZeneca agreed to buy Rhythm Pharmaceuticals for up to $11.2 billion**, its biggest deal since Alexion",
+          "summary_md": "It pays $128 a share in cash plus up to $14 a share in contingent value rights, and expects to close in the first half of 2027.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/15/astrazeneca-to-buy-obesity-drugmaker-rhythm.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Pfizer's 2027 forecast came in light**: adjusted EPS of $2.70–$2.90 vs. $2.95 expected, on $58–61 billion in revenue",
+          "summary_md": "It expects a $5 billion hit from patent expirations, with 2028 as the trough. Shares fell about 4% Tuesday morning.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**Wholesale prices fell 0.1% in November, but core PPI rose 0.4%**, double the forecast",
+          "summary_md": "The annual rate is 5.7%. A 15.6% drop in gasoline drove most of the decline.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**The FCC approved Rocket Lab's roughly $8 billion purchase of Iridium**",
+          "summary_md": "The deal includes Iridium's 66-satellite constellation and its L-band spectrum for direct-to-device service.",
+          "source": {
+            "name": "FCC",
+            "url": "https://www.fcc.gov/document/fcc-approves-rl-spaces-8-billion-acquisition-iridium"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B5",
+          "headline_md": "**JPMorgan cut its end-2027 S&P 500 target to 7,700 from 8,200**, now the lowest among major Wall Street firms",
+          "summary_md": "Its strategists cited tighter financial conditions and risks to the AI cycle.",
+          "source": {
+            "name": "Moneycontrol (Bloomberg)",
+            "url": "https://www.moneycontrol.com/news/business/markets/us-stocks-tumble-on-rate-hike-fears-oracle-up-on-earnings-14104819.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Mobile ads: **Vita Mahjong ran far more ad creatives than any other game in November**: 59,000 on iOS and 98,000 on Android",
+          "summary_md": "That's SocialPeta's count. Sister studio Oakever came second on both stores, with Meowdoku (24,000 on iOS) and Amaze Go (62,000 on Android).",
+          "source": {
+            "name": "Mobilegamer.biz",
+            "url": "https://mobilegamer.biz/data-digest-gta-vi-vs-mobile-novembers-top-games-vita-mahjong-tops-ad-charts-turkiye-funding-stats-more/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile charts: **Sensor Tower has Block Blast at No. 2 in November downloads, with Bus Fever Party in the top 5 and Meowdoku at No. 8**",
+          "summary_md": "Roblox topped revenue, ahead of Gossip Harbor and Monopoly Go. Separately, Moloco says GTA VI's launch weekend cut mobile playtime only 0.8%, within normal range.",
+          "source": {
+            "name": "Mobilegamer.biz",
+            "url": "https://mobilegamer.biz/data-digest-gta-vi-vs-mobile-novembers-top-games-vita-mahjong-tops-ad-charts-turkiye-funding-stats-more/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**Roblox drew 138 million daily users in 2026, up 102% over three years**, according to Gamefam",
+          "summary_md": "Users averaged more than 2.7 hours of play a day, and over a third were 13 to 17.",
+          "source": {
+            "name": "GamesIndustry.biz",
+            "url": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**Nintendo will air a 15-minute Metroid Ravenous Direct on Thursday, Jan. 7 at 8 AM CT**",
+          "summary_md": "The Switch 2 game launches Jan. 28.",
+          "source": {
+            "name": "Game Informer",
+            "url": "https://gameinformer.com/2026/12/15/metroid-ravenous-gets-its-own-nintendo-direct-next-month"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G5",
+          "headline_md": "**nWay, the studio behind Power Rangers: Battle for the Grid and ChronoBlade, is closing**",
+          "summary_md": "The San Francisco studio was founded in 2011 by Realtime Worlds veterans.",
+          "source": {
+            "name": "GamesIndustry.biz",
+            "url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** u/Mindstormman, the r/decomps user who announced it, still has 0 public GitHub repos. GitHub searches for \"Wii U lifter\" and \"WiiURecomp\" found nothing, and today's r/decomps feed shows no post about it. No new native-PC release of GTA VI was found; r/decomps now bans GTA VI repo links.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Demon's Souls (PS5) on PC (Regaliant v0.2.3)** came out at 3:14 AM CT today",
+          "summary_md": "It fixes a stutter that returned about once a second on PCs with less than about 4 GB of free memory. Monday's 0.2.2 stopped a white-screen crash on AMD RX 6000 cards. You need your own copy of the 1.07 game files.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.2.3"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Switch 2 games on the original Switch (Ounce2NX v0.1.5)** adds experimental Donkey Kong Bananza support, which requires overclocking",
+          "summary_md": "It builds an installable package from your own Switch 2 game dump for a modded Switch 1 running Atmosphère. Pokémon Pokopia, Mario Tennis Fever and FAST Fusion were already supported.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.5"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**The Legend of Zelda: Tears of the Kingdom (Switch) on PC (TotK Recomp 0.5.3)** runs 9–21% faster on a GTX 1050 Ti test laptop",
+          "summary_md": "It also adds in-game updates and stops the pipeline cache from writing gigabytes to disk every hour.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/valentderah/totk-pc-recomp/releases/tag/v0.5.3"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Jet Set Radio (Dreamcast) decompilation (jet-set-radio)** is complete and byte-matching for the US, Japanese and European releases",
+          "summary_md": "It's 99.2% C. Developer reshaped, who also decompiled Sonic Adventure 1 and 2, made a second build with a 16:9 mode for real Dreamcasts. You need your own disc image.",
+          "source": {
+            "name": "Recomp",
+            "url": "https://recompsoftware.com/news/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**NCAA Football 12 and Madden NFL 12 (Xbox 360) on PC (Football Launcher v0.7.6)**: native static recompilations for Windows, Linux and Steam Deck",
+          "summary_md": "Also on Monday: **Captain Toad: Treasure Tracker (Switch) on PC (QilinRecomp v0.2.8)** shipped runtime fixes.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/day/2026-12-15/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 11–13, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $14.4m | new | $14.4m | 1 | 3.4k | Angel | 43% | 70% | 30 |\n| 2 | 1 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $13.4m | −40% | $290.0m | 4 | 3.4k | Lionsgate | 66% | 94% | 55 |\n| 3 | 2 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $6.0m | −34% | $63.9m | 3 | 3.3k | Univ. | 37% | 86% | 40 |\n| 4 | 4 ➖ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $4.5m | −36% | $47.8m | 3 | 3.2k | Disney | 69% | 89% | 57 |\n| 5 | 6 🟢⬆ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $3.6m | −15% | $60.0m | 5 | 2.6k | Para. | 54% | 90% | 46 |\n| 6 | 3 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $3.6m | −53% | $13.7m | 2 | 3.0k | Univ. | 42% | 82% | 44 |\n| 7 | – | [The Odyssey](https://www.rottentomatoes.com/m/the_odyssey_2026) | $3.4m | – | $629.0m | 22 | 1.6k | Univ. | 94% | 96% | 88 |\n| 8 | – | [Project Hail Mary](https://www.rottentomatoes.com/m/project_hail_mary) | $2.6m | – | $346.7m | 39 | 1.6k | Amazon | 95% | 95% | 77 |\n| 9 | 7 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $2.3m | −29% | $32.1m | 6 | 2.3k | Amazon | 87% | 98% | 68 |\n| 10 | new | [George Michael: The Faith Tour](https://www.rottentomatoes.com/m/george_michael_the_faith_tour) | $2.3m | new | $2.3m | 1 | 1.3k | Bleecker | 100% | 100% | 87 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **Spider-Man: Brand New Day** (No. 5 → No. 11), **Behemoth!** (No. 8 → No. 12), **The Cat in the Hat** (No. 9 → No. 13) and **Hershey** (No. 10; The Numbers gives no current rank). The Odyssey and Project Hail Mary returned from outside the chart, so there's no weekly change. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/11), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/) (scores checked about 5:11 AM CT). This is the same weekend as yesterday's table; Dunesday opens Friday.",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "Update: **Doomsday and Dune: Part Three have $612.5M in global presales**, and Deadline projects a combined $1.1B worldwide opening",
+          "summary_md": "Doomsday's $240M in North American presales is an all-time record, with a global opening forecast of $850M–$976M. Dune: Part Three is tracking $90M in the US and $190M worldwide.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**Avengers: Doomsday's reviews are the lowest of any Avengers film**: 49% on Rotten Tomatoes (126 reviews) as of 5:12 AM CT",
+          "summary_md": "Polygon puts its Metascore at 42. Dune: Part Three stands at 78% on Rotten Tomatoes from 203 reviews.",
+          "source": {
+            "name": "Polygon",
+            "url": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**The Odyssey leads the Oscar shortlists with seven mentions, while Avengers: Doomsday missed** the visual-effects shortlist",
+          "summary_md": "Taylor Swift's Toy Story 5 song advanced.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/awards/oscars-shortlists-2027-full-list-1236975202/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**Thursday previews: Doomsday starts at 1 PM in 4,020 theaters, and Dune: Part Three's wide previews start at 2 PM in 3,200**",
+          "summary_md": "Deadline says Dune 3's preview sales were already $66.5M in North America as of Tuesday. Doomsday opens in the UK, France, Germany and other markets today.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**Anthropic, OpenAI and Meta disrupted a Russian network that used their AI tools to lure foreign men into Russia's army** with fake noncombat jobs",
+          "summary_md": "OpenAI and Anthropic tied it to Moscow firm SKALA Technologies, which targeted men in Zimbabwe, the DRC, Ecuador and elsewhere. Anthropic found 15 men traveled to Russia.",
+          "source": {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**OpenAI's machine-checked proof of Beal's Conjecture, from which it also derives Fermat's Last Theorem, passed every check MIT's Andrew Sutherland ran**",
+          "summary_md": "Sutherland notes the checks confirm the Lean code, not whether the paper's claims are right. That's a separate question.",
+          "source": {
+            "name": "MIT (Sutherland)",
+            "url": "https://math.mit.edu/~drew/beal/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Anthropic says it had about 43,000 AI agents running at once by October, against about 5,300 employees**",
+          "summary_md": "Its report says three-quarters of the agents work in teams of 10 or more, and bigger teams finish tasks much faster for only a little more computing power.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/institute/scaling-agents"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**Google launched Lyria 4**, a music model that makes songs up to five minutes long and can start from a hummed melody or your own riff",
+          "summary_md": "It's in Google Flow Music, the Gemini API and AI Studio. In the Gemini app it needs Google AI Ultra for now.",
+          "source": {
+            "name": "9to5Google",
+            "url": "https://9to5google.com/2026/12/15/lyria-4-music/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": "No fresh brand or design-tool news found in the last 24 hours.",
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "App stores: **Apple now lets developers sell group subscriptions**, up to 100 seats in one in-app purchase that can be reassigned",
+          "summary_md": "A new App Replacement option also moves users to a rebuilt app with their data intact. Apple says 500,000+ apps are now optimized for iPhone Duo.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Ads: **Michigan sued Meta, accusing it of knowingly profiting by billions from scam ads** on Facebook and Instagram",
+          "summary_md": "Rhode Island filed a similar suit in October.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1057343/michigan-is-the-latest-us-state-suing-meta-over-scam-ads"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "**Allstate says AI-driven cyberattacks caused its outage**, when it deliberately shut down operations for more than a week in November",
+          "summary_md": "It made the disclosure in an SEC filing and is now calling for tighter AI regulation.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1057337/ai-driven-cyberattacks-were-responsible-for-allstates-massive-outage"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T4",
+          "headline_md": "**The New York Times signed a multiyear AI licensing deal with Google**",
+          "summary_md": "Google can train on Times articles and use summaries and excerpts in its AI products. It's the Times' second deal, after Amazon.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Futures at 5:02 AM CT: **Nasdaq-100 +1.2%, S&P 500 +0.8%, Dow +201 pts (+0.4%)**",
+          "summary_md": "Tuesday the Dow fell 1.6% and the S&P 500 1.3%, and the Dow and Nasdaq wiped out their 2026 gains. November retail sales are due this morning.",
+          "source": {
+            "name": "Barron's",
+            "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121626"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Movers: **Oracle +9.9% Tuesday**, the S&P 500's best performer; **Nvidia −3.6% to $119.18**, about 50% below its record close",
+          "summary_md": "Overnight at 12:19 AM CT, Anthropic was up 3.5% and Nvidia 1.5% in extended trading.",
+          "source": {
+            "name": "Investing.com via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "**Bitcoin $43,702 (−3.7% in 24 hours)** at 5:09 AM CT",
+          "summary_md": "Ether is $1,365.77, down 1.5%.",
+          "source": {
+            "name": "CoinGecko",
+            "url": "https://www.coingecko.com/en/coins/bitcoin"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "**Spot gold $3,658.10** at 4:16 AM CT",
+          "summary_md": "That's the live spot price for the raw metal.",
+          "source": {
+            "name": "Alex Lexington",
+            "url": "https://invest.alexlexington.com/spot-prices/gold"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M5",
+          "headline_md": "**WTI $76.57 (+0.6%), Brent $83.85 (+0.8%)** at 3:27 AM CT",
+          "summary_md": "Both were up in early trading, according to Dow Jones.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/202612161928/us-futures-rebound-as-investor-sentiment-remains-mixed"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No ice storm, freezing rain, winter storm or tornado threat for the St. Louis area in the next 7 days. SPC's Day 1–3 outlooks show no severe storms, Day 4–8 risk is too low to forecast, and NWS gridpoint forecasts show no ice accumulation ([SPC](https://www.spc.noaa.gov/products/outlook/), [NWS St. Louis discussion](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD), 3:54 AM CT). Rain moves in tonight and may end as a brief rain/snow mix early Thursday along and north of I-70; NWS expects at most a dusting on grass, with no impacts. Next, the weekend into early next week is dry and unusually warm.\n\n**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 1% | 5% | 4% | 4% | 8% | 17% 🌧 | 27% 🌧 |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 4% | 4% | 4% | 6% | 14% | 24% 🌧 |\n\nTable times are CT. Source: [api.weather.gov hourly forecast](https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299) (NWS St. Louis), fetched about 5:09 AM CT. Chances climb after midnight (67–81% from midnight to 1 AM).",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters**: sunny, high near 43; rain after 10 PM tonight (80%), low around 33",
+          "summary_md": "NWS expects about 0.04 inch of rain overnight, then a slight chance before 7 AM Thursday with NW gusts to 22 mph. No active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley**: sunny, high near 42; rain 11 PM–2 AM, then rain and snow likely (80%), low around 34",
+          "summary_md": "NWS expects about 0.04 inch of precipitation overnight, with no snow accumulation in the grid forecast. No active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**GamesIndustry.biz: \"Loot Box State of Play 2026\"** by Leon Y. Xiao",
+          "summary_md": "It's a country-by-country rundown of how regulators are moving from simple disclosure toward real restrictions on paid loot boxes, especially for minors. That matters for anyone building monetized mobile games.",
+          "source": {
+            "name": "GamesIndustry.biz",
+            "url": "https://www.gamesindustry.biz/loot-box-state-of-play-2026-from-mere-disclosures-to-far-stricter-restrictions-year-in-review"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
