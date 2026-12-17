@@ -148,17 +148,6 @@
       "items": [
         {
           "id": "G1",
-          "headline_md": "Hyper-casual alert: **Nintendo is reportedly banning clone, asset-flip and repetitive \"slop\" games from the Switch and Switch 2 eShop from Jan. 6, 2027**",
-          "summary_md": "Barred content reportedly includes games with \"limited features\" or \"largely repetitive controls\" and games that substantially reuse assets or gameplay from other titles, which matters for low-effort casual ports.",
-          "source": {
-            "name": "VGC",
-            "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/"
-          },
-          "details_md": null,
-          "details_updated": null
-        },
-        {
-          "id": "G2",
           "headline_md": "Mobile: **Clash Royale's \"Snitch to Get Rich\" campaign rewards players for reporting AI bot cheaters**",
           "summary_md": "Every tip earns an exclusive emote and Gold, and tips that lead to bans climb three Snitch Rank tiers.",
           "source": {
@@ -169,7 +158,7 @@
           "details_updated": null
         },
         {
-          "id": "G3",
+          "id": "G2",
           "headline_md": "**EA is joining Saudi PIF's renamed Savvy Entertainment** alongside Scopely and ESL FaceIt Group",
           "summary_md": "Andrew Wilson stays EA CEO and also becomes CEO of Savvy Entertainment.",
           "source": {
@@ -180,7 +169,7 @@
           "details_updated": null
         },
         {
-          "id": "G4",
+          "id": "G3",
           "headline_md": "**EU state-aid rules now explicitly cover games**, so member states can fund studios without Commission sign-off from Jan. 1, 2027",
           "summary_md": "The EGDF welcomed it but says the funding cap for games still falls far short of film's.",
           "source": {
@@ -191,7 +180,7 @@
           "details_updated": null
         },
         {
-          "id": "G5",
+          "id": "G4",
           "headline_md": "**Halo Studios head Pierre Hintze is stepping down**; Damon Conn and Angela Hession become co-heads",
           "summary_md": "Halo veteran CJ Cowan joins Microsoft's newly acquired Methodical Games as narrative design director on a new Halo title.",
           "source": {
@@ -202,7 +191,7 @@
           "details_updated": null
         },
         {
-          "id": "G6",
+          "id": "G5",
           "headline_md": "**Namco's 1994 arcade Ridge Racer 2 gets its first home release today** via Hamster's Arcade Archives",
           "summary_md": "Out on PS4 and Switch, plus PS5, Switch 2 and Xbox Series X/S through Arcade Archives 2.",
           "source": {
@@ -218,21 +207,10 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "**Wii U lifter watch: still not public.** A GitHub search for Wii U recomp repos created since Dec. 15 found only an unrelated Switch-to-Wii U project, and nothing new from the r/decomps poster. **GTA VI:** no new credible native-PC release found; r/decomps now bans GTA VI repo links. No PS5 or Switch 2 breakthroughs beyond yesterday's.",
+      "body_md": "**Wii U lifter watch: still not public.** No new native-PC release of GTA VI was found.",
       "items": [
         {
           "id": "E1",
-          "headline_md": "**Super Mario RPG (Switch) on PC (smrpg-recompiled 0.69.0-beta)**, released 2:21 PM CT Wednesday",
-          "summary_md": "The beta static recomp adds all of the game's languages and support for translation mods; it's reported playable start to finish on Windows and Linux and needs your own game files.",
-          "source": {
-            "name": "GitHub",
-            "url": "https://github.com/ElKiro1311/smrpg-recompiled/releases/tag/0.69.0-beta"
-          },
-          "details_md": null,
-          "details_updated": null
-        },
-        {
-          "id": "E2",
           "headline_md": "**God of War and God of War II (PS3) on PC (gowc-pc v0.1.10)**, released 11:52 AM CT Wednesday",
           "summary_md": "A function-by-function decompilation to C++ with a new Direct3D 12 renderer; both games boot, play and save but aren't finished, and you supply your own PS3 dump.",
           "source": {
@@ -243,7 +221,7 @@
           "details_updated": null
         },
         {
-          "id": "E3",
+          "id": "E2",
           "headline_md": "**Original Xbox emulator xbased v1.3.9**, released 12:59 PM CT Wednesday",
           "summary_md": "The hakuX-based Windows/Linux emulator needs no BIOS, MCPX ROM or hard-disk image and adds up to 8x resolution, save states and per-game patches.",
           "source": {
@@ -254,7 +232,7 @@
           "details_updated": null
         },
         {
-          "id": "E4",
+          "id": "E3",
           "headline_md": "**MAME tightened its AI policy**: pull-request descriptions must now be written by people, not an AI/LLM service",
           "summary_md": "MAME says allowing AI help six months ago brought a flood of fixes and new contributors, but also problems it now has to rein in.",
           "source": {
@@ -265,12 +243,12 @@
           "details_updated": null
         },
         {
-          "id": "E5",
+          "id": "E4",
           "headline_md": "**iOS on Android (AIOS)**: an experimental alpha that runs an iOS user space locally on ARM64 Android, built on iDroid",
           "summary_md": "Many apps won't run yet, Apple ID sign-in is blocked, and no Apple software is included.",
           "source": {
-            "name": "r/emulation",
-            "url": "https://www.reddit.com/r/emulation/new/"
+            "name": "GitHub",
+            "url": "https://github.com/prabhu1980/AIOS"
           },
           "details_md": null,
           "details_updated": null
