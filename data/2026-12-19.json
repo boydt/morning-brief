@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-19",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type `more on G3` (or any code) in chat, or tap **More info** on the brief page and paste the request in chat, and I'll dig into it.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "**Luigi Mangione was sentenced to more than 35 years in federal prison**",
+          "summary_md": "A Manhattan federal judge sentenced Mangione on Friday on federal stalking charges in the 2024 killing of UnitedHealthcare CEO Brian Thompson, exceeding sentencing guidelines though stopping short of life.",
+          "source": {
+            "name": "AP News",
+            "url": "https://apnews.com/article/mangione-sentencing-thompson-unitedhealthcare-ceo-killing-38dd3a23640081b8ff541e12dccf8107"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "**Ousted Philippine Vice President Sara Duterte said she accepts her impeachment conviction**",
+          "summary_md": "Duterte spoke Friday for the first time since senator-judges voted 15–5 to remove her from office and bar her from government over unexplained wealth, though she still called the ruling politically charged.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://theprint.in/world/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes/3130050/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**North Korea convened a key Workers' Party plenary meeting under Kim Jong Un**",
+          "summary_md": "State media KCNA reported Saturday that Pyongyang opened the Third Enlarged Plenary Meeting of the Ninth Central Committee on Dec. 18.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.devdiscourse.com/article/international/4023264-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Hundreds attended the New York funeral of Jie Cai \"Jacky\" Liang**",
+          "summary_md": "NYC Mayor Zohran Mamdani and Gov. Kathy Hochul joined mourners Friday for the Chinese immigrant fatally beaten on a Brooklyn subway platform, a killing that has sparked citywide protests.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.devdiscourse.com/article/international/4023264-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**Anthropic soared 12% Friday to close above a $2 trillion market cap for the first time**",
+          "summary_md": "The newly public AI lab wrapped up a six-day rally ahead of joining the Nasdaq-100 on Monday.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Microsoft moved its post-quantum cryptography deadline up to the end of 2027**",
+          "summary_md": "The company accelerated its encryption overhaul by two years after an NSA warning about AI-driven threats to current cryptographic systems.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**Nvidia's board said it consulted U.S. national security officials before reinstating CEO Jensen Huang**",
+          "summary_md": "In a letter to Sen. Cory Booker, the board said top Trump administration officials assured Nvidia that Huang was not a national security risk.",
+          "source": {
+            "name": "AP News",
+            "url": "https://apnews.com/article/nvidia-letter-cory-booker-0f88bce779e2b8445cf70298d52ed21a"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**Cybersecurity stocks rallied amid a wave of hacks while Darden rose on Olive Garden and Uber Eats**",
+          "summary_md": "CrowdStrike and Zscaler climbed nearly 6% and Palo Alto Networks rose over 4% Friday, while Darden Restaurants gained on strong Olive Garden sales and a new Uber Eats partnership.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Mobile: **PocketGamer highlighted *Angry Birds: Egg Wars*, *Minecraft Dungeons* mobile, and *Silver Palace***",
+          "summary_md": "This week's mobile release roundup spotlights casual and mid-core launches breaking cover heading into the holiday stretch.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/new-release-roundup-silver-palace-minecraft-dungeons-angry-birds-egg-wars-and-more/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "**Epic Games abruptly canceled *Fortnite*'s planned *Palworld* collaboration**",
+          "summary_md": "Just a week after revealing the crossover at The Game Awards, Epic pulled *Palworld* from its storefront and scrapped the *Fortnite* tie-up, saying \"we messed something up.\"",
+          "source": {
+            "name": "Kotaku",
+            "url": "https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**IO Interactive and Amazon MGM confirmed a sequel to *007 First Light***",
+          "summary_md": "The studio said *007 First Light 2* is officially in development following the first James Bond game's success.",
+          "source": {
+            "name": "VGC",
+            "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**Nintendo set a *Legend of Zelda* movie Nintendo Direct for Tuesday, Dec. 22 at 8:00 AM CT**",
+          "summary_md": "The showcase is expected to debut the first footage from the live-action adaptation ahead of its April 30 theatrical release.",
+          "source": {
+            "name": "Engadget",
+            "url": "https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "Wii U lifter watch: no public release yet for the Oct 2026 Reddit general Wii U lifter (Reddit returned HTTP 429 on direct subreddit RSS feeds today; checked via web search and GitHub).",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Armored Core: Verdict Day (PS3) on PC (ACVD-Port)**",
+          "summary_md": "A native Windows x64 static recompilation runtime for the PS3 mech title went live with a custom PS3 HLE layer, SPU execution runtime, and Direct3D 11 backend.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/Mskfreddy67/ACVD-Port"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Resident Evil Revelations 2 (Xbox 360) on Android (revelations2android)**",
+          "summary_md": "An ARM64 Android static recompilation covering all episodes and DLC was published using ReXGlue and Vulkan.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/netherfiles/revelations2android"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**The Legend of Zelda: A Link Between Worlds (3DS) on PC (A Link Between Screens v0.0.9) and Super Mario 3D World + Bowser's Fury (Switch) on PC (3DNewWorld v1.4)**",
+          "summary_md": "Both source-port projects shipped new updates today alongside a v0.2.3 mouse-input fix for *Trauma Center: Second Opinion* (Wii) on PC.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/brief/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Sunplus VM emulator Native32Emu v1.5.0**",
+          "summary_md": "The Rust-based Native32 emulator added Nintendo Switch 2 and PlayStation Vita ports alongside its PC, Linux, and macOS builds.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/AloysHF/Native32Emu/releases"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 11–13, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $14.4m | new | $14.4m | 1 | 3.4k | Angel | 43% | 71% | 30 |\n| 2 | 1 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $13.4m | −40% | $290.0m | 4 | 3.4k | Lionsgate | 66% | 94% | 55 |\n| 3 | 2 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $6.0m | −34% | $63.9m | 3 | 3.3k | Univ. | 37% | 86% | 40 |\n| 4 | 4 ➖ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $4.5m | −36% | $47.8m | 3 | 3.2k | Disney | 69% | 89% | 57 |\n| 5 | 6 🟢⬆ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $3.6m | −15% | $60.0m | 5 | 2.6k | Para. | 54% | 90% | 46 |\n| 6 | 3 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $3.6m | −53% | $13.7m | 2 | 3.0k | Univ. | 42% | 81% | 44 |\n| 7 | – | [The Odyssey](https://www.rottentomatoes.com/m/the_odyssey_2026) | $3.4m | – | $629.0m | 22 | 1.6k | Univ. | 94% | 96% | 88 |\n| 8 | – | [Project Hail Mary](https://www.rottentomatoes.com/m/project_hail_mary) | $2.6m | – | $346.7m | 39 | 1.6k | Amazon | 95% | 95% | 77 |\n| 9 | 7 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $2.3m | −29% | $32.1m | 6 | 2.3k | Amazon | 87% | 98% | 68 |\n| 10 | new | [George Michael: The Faith Tour](https://www.rottentomatoes.com/m/george_michael_the_faith_tour) | $2.3m | new | $2.3m | 1 | 1.3k | Bleecker | 100% | 100% | 87 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **Spider-Man: Brand New Day** (No. 5 → No. 11), **Behemoth!** (No. 8 → No. 12), **The Cat in the Hat** (No. 9 → No. 13) and **Hershey** (No. 10 last weekend; The Numbers leaves its current rank blank). Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/11) (reverified today), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/). Most recent completed weekend; *Avengers: Doomsday* and *Dune: Part Three* Sunday estimates arrive tomorrow.",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "Update: ***Avengers: Doomsday* hit a record $75M in previews and is pacing for an all-time $360M–$380M US opening, while *Dune: Part Three* eyes $85M**",
+          "summary_md": "With $100M in pure Friday grosses ($175M–$190M opening day), *Doomsday* is set to top *Spider-Man: Brand New Day*'s $360M record, while *Dune 3* logged $40M Friday-plus-previews.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "***Dune: Part Three*'s China screenings were pulled, leaving its Dec. 31 release in limbo**",
+          "summary_md": "Chinese screenings were canceled after past Dalai Lama comments by the film's costume designer resurfaced, giving *Avengers: Doomsday* a clearer path toward a $195M China debut.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/dune-3-china-ban-1237254423/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Skydance and Xbox struck a deal for a *Halo* feature film and a *Warcraft* TV series**",
+          "summary_md": "Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham will executive produce the *Warcraft* series under the expanded partnership.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "***Sunrise on the Reaping* is set to cross $300M domestic as the weekend eyes an all-time box office record**",
+          "summary_md": "Lionsgate's *Hunger Games* prequel is pacing for $7M in its fifth weekend ($302.9M projected total), with the top five films projected to top $485M combined.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**Anthropic will block LLM pretraining research starting with its next Opus model**",
+          "summary_md": "Co-founder Sam McCandlish said Anthropic is also adjusting how it trains public models to keep them from advancing substantially beyond Claude Opus 5.5 at AI R&D.",
+          "source": {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Google DeepMind interpretability lead Neel Nanda resigned publicly over AI safety concerns**",
+          "summary_md": "Nanda became the second Google engineer to quit publicly over safety, posting on X that \"AI is going too fast\" and the field is not on track to solve interpretability in time.",
+          "source": {
+            "name": "AP News",
+            "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Meta released Muse Glimmer 1.5, a 30B-parameter open-weights model**",
+          "summary_md": "Meta said the updated model delivers a major jump in agentic and coding performance matching models many times its size.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1059549/meta-announced-a-new-version-of-its-open-weight-model"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "Ads: **Meta's Muse will share users' \"interests\" with Facebook and Instagram for ad targeting next year**",
+          "summary_md": "The feature will be on by default for new Muse users with linked Meta accounts, though Meta says it has no current plans to put ads directly inside Muse.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1059835/muse-will-soon-help-metas-advertising-business"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "App Store: **Epic Games accused Apple of withholding hundreds of App Store documents**",
+          "summary_md": "In a court filing over link-out commissions, Epic alleged Apple held back internal App Store financial statements and draft fee proposals; Apple has until Dec. 22 to respond.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/epic-games-accuses-apple-of-withholding-hundreds-of-app-store-documents/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "Mobile ads: **Pixalate estimated 197 \"sleep-for-cash\" Android apps cost advertisers $75M a year**",
+          "summary_md": "Researchers found the apps hid ads from 31 major brands behind overlays and auto-clicked 29% of them in tests, even after Google removed some from Play.",
+          "source": {
+            "name": "PPC Land",
+            "url": "https://ppc.land/pixalate-estimates-sleep-for-cash-android-apps-cost-advertisers-75m-a-year/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Friday close (3:00 PM CT, US markets closed for the weekend): **Dow +600.84 (+1.23%) to 49,574.63, S&P 500 +104.73 (+1.46%) to 7,301.33, Nasdaq +1.92% to 24,888.18**",
+          "summary_md": "Tech and cybersecurity stocks led a third straight day of gains, capping the S&P 500's strongest three-day rebound since April 2025.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Crypto (Coinbase spot, 5:04 AM CT): **Bitcoin $47,153.96, Ether $1,568.90**",
+          "summary_md": "Bitcoin rebounded more than $2,600 from Friday morning's ~$44.5k level as crypto rallied into the weekend.",
+          "source": {
+            "name": "Coinbase",
+            "url": "https://www.coinbase.com/price/bitcoin"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Oil (Friday settlement, 4:04 PM CT): **WTI $81.25 (−0.32% Fri, +5.25% wk), Brent $90.01 (+0.39% Fri, +6.18% wk)**",
+          "summary_md": "Crude benchmarks finished the week sharply higher after Middle East tanker attacks renewed supply concerns.",
+          "source": {
+            "name": "EnergyNow",
+            "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "Gold (Friday settlement, 4:23 PM CT): **February gold fell 1.52%**",
+          "summary_md": "Gold posted the steepest loss among major metals and energy contracts as firmer Treasury yields and a stronger dollar weighed on prices.",
+          "source": {
+            "name": "The Edge",
+            "url": "https://edgeconsultancykw.com/commodities-wrap-18-december-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days (NWS/SPC); a strong cold front brings likely rain Tuesday night into Wednesday.\n\n**Hourly precipitation chance today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% |\n\nSource: [NWS api.weather.gov](https://api.weather.gov/) hourly forecast, fetched 5:02 AM CT.",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters, MO**: sunny and breezy, high near 51°F (1% precip); tonight mostly clear, low near 36°F; no active alerts",
+          "summary_md": "Southwest winds 5–13 mph with gusts up to 25 mph; temperatures dip toward 45°F late afternoon before a clear night.",
+          "source": {
+            "name": "NWS St. Louis",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley, MO**: mostly sunny and breezy, high near 50°F (1% precip); tonight partly cloudy, low near 37°F; no active alerts",
+          "summary_md": "Southwest winds 5–14 mph with gusts up to 25 mph; dry all day with no active weather advisories.",
+          "source": {
+            "name": "NWS St. Louis",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**The New Yorker: \"A Mathematician on 'the End of Math'\"**",
+          "summary_md": "Joshua Rothman explores how AI breakthroughs on long-standing mathematical problems are forcing mathematicians to rethink what human understanding in the field really means.",
+          "source": {
+            "name": "The New Yorker",
+            "url": "https://www.newyorker.com/news/q-and-a/a-mathematician-on-the-end-of-math"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
