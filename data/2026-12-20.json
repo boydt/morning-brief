@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "title": "Morning Brief - Prem",
-  "intro_md": "Type `more on G3` (or any code) in chat—or tap **More info** on any item and paste it in chat—and I'll dig into it. All times Central Time (CT).",
+  "intro_md": "Type `more on G3` (or any code) in chat, or tap **More info** on the brief page and paste the request in chat, and I'll dig into it.",
   "sections": [
     {
       "id": "world",
@@ -152,12 +152,12 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "Wii U lifter watch: checked GitHub and the web today — no public release yet of the Oct. 2026 r/decomps general Wii U PowerPC-to-x86 lifter (only early 0-star experimental repos `nWiiURecomp` and `rpxrecomp` appear).",
+      "body_md": "**Wii U lifter watch: still not public.** No official PC version of GTA VI has been announced.",
       "items": [
         {
           "id": "E1",
-          "headline_md": "**Grand Theft Auto VI (Xbox Series) on PC (bootleg AI-assisted port builds)**",
-          "summary_md": "CNBC reported Saturday that fans used AI coding tools to get a leaked Xbox development build running near 30 fps on PC (RTX 4070 Super / Ryzen 7 7800X3D), drawing Take-Two copyright takedowns while analysts expect minimal impact on official PC sales.",
+          "headline_md": "**Grand Theft Auto VI (Xbox Series) on PC (unofficial AI-assisted builds)**: CNBC reported fans used AI coding tools to get a leaked Xbox development build running at just under 30 fps on a high-end PC",
+          "summary_md": "CNBC said the unofficial builds ran near console performance on an RTX 4070 Super and Ryzen 7 7800X3D. Take-Two filed copyright takedowns, and analysts expect little impact on official PC sales. Rockstar still has not announced a PC version.",
           "source": {
             "name": "CNBC",
             "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
@@ -167,33 +167,33 @@
         },
         {
           "id": "E2",
-          "headline_md": "**Gravity Rush 2 (PS4) on PC/Linux/macOS/Android (GR2port v1.24)**",
+          "headline_md": "**Gravity Rush 2 (PS4) on PC (GR2port v1.24)**, released 1:57 AM CT today, adds ARM64 optimizations, bundled GPU drivers, and high-FPS and crash fixes",
           "summary_md": "Released today with ARM64 optimizations, GPU driver bundles, and high-FPS/crash fixes, running native x86-64 code on PC and statically recompiled ARM64 libraries on ARM64 targets.",
           "source": {
-            "name": "Emu Radar",
-            "url": "https://emu-radar.customfw.xyz/news/gravity-rush-2-gr2port-v1-24-release/"
+            "name": "GitHub",
+            "url": "https://github.com/junminlee2004/GR2port/releases/tag/v1.24"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E3",
-          "headline_md": "**Sonic Riders (GameCube) on PC/Linux/macOS/iOS (Sonic Riders Native Port v0.15.5)**",
+          "headline_md": "**Sonic Riders (GameCube) on PC (Sonic Riders Native Port v0.15.5)**, released 2:26 AM CT today, keeps far-away players from being dropped every 15 seconds and adds online play on iPhone and iPad",
           "summary_md": "Today's static recompilation update fixes 15-second online drops for distant players in its eight-player beta and adds iOS online support.",
           "source": {
-            "name": "Emu Radar",
-            "url": "https://emu-radar.customfw.xyz/news/sonic-riders-recomp-v0155/"
+            "name": "GitHub",
+            "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.15.5"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E4",
-          "headline_md": "**Need for Speed: Most Wanted (Xbox 360) on Switch (nfsmw-nx v2.0.1)**",
+          "headline_md": "**Need for Speed: Most Wanted (Xbox 360) on Switch (nfsmw-nx v2.0.1)**, released 2:31 AM CT today, fixes a startup crash, adds split screen with one controller per player, and adds frame generation",
           "summary_md": "Built with ReXGlue static recompilation and a native deko3d renderer, today's update fixes a startup crash, adds per-controller split screen, and integrates frame generation on stock clocks.",
           "source": {
-            "name": "Emu Radar",
-            "url": "https://emu-radar.customfw.xyz/news/nfsmw-nx-v2-0-1-switch-recomp-update/"
+            "name": "GitHub",
+            "url": "https://github.com/StevensND/nfsmw-nx/releases/tag/v2.0.1"
           },
           "details_md": null,
           "details_updated": null
@@ -204,12 +204,12 @@
       "id": "movies",
       "title": "Movies",
       "icon": "🎬",
-      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 11–13, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $14.4m | new | $14.4m | 1 | 3.4k | Angel | 43% | 71% | 30 |\n| 2 | 1 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $13.4m | −40% | $290.0m | 4 | 3.4k | Lionsgate | 66% | 94% | 55 |\n| 3 | 2 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $6.0m | −34% | $63.9m | 3 | 3.3k | Univ. | 37% | 86% | 40 |\n| 4 | 4 ➖ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $4.5m | −36% | $47.8m | 3 | 3.2k | Disney | 69% | 89% | 57 |\n| 5 | 6 🟢⬆ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $3.6m | −15% | $60.0m | 5 | 2.6k | Para. | 54% | 90% | 46 |\n| 6 | 3 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $3.6m | −53% | $13.7m | 2 | 3.0k | Univ. | 42% | 81% | 44 |\n| 7 | – | [The Odyssey](https://www.rottentomatoes.com/m/the_odyssey_2026) | $3.4m | – | $629.0m | 22 | 1.6k | Univ. | 94% | 96% | 88 |\n| 8 | – | [Project Hail Mary](https://www.rottentomatoes.com/m/project_hail_mary) | $2.6m | – | $346.7m | 39 | 1.6k | Amazon | 95% | 95% | 77 |\n| 9 | 7 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $2.3m | −29% | $32.1m | 6 | 2.3k | Amazon | 87% | 98% | 68 |\n| 10 | new | [George Michael: The Faith Tour](https://www.rottentomatoes.com/m/george_michael_the_faith_tour) | $2.3m | new | $2.3m | 1 | 1.3k | Bleecker | 100% | 100% | 87 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **Spider-Man: Brand New Day** (No. 5 → No. 11), **Behemoth!** (No. 8 → No. 12), **The Cat in the Hat** (No. 9 → No. 13), and **Hershey** (No. 10 last weekend). Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/11), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/). Dec 18–20 Sunday estimates for *Avengers: Doomsday* and *Dune: Part Three* arrive later today.",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 11–13, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $14.4m | new | $14.4m | 1 | 3.4k | Angel | 43% | 71% | 30 |\n| 2 | 1 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $13.4m | −40% | $290.0m | 4 | 3.4k | Lionsgate | 66% | 94% | 55 |\n| 3 | 2 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $6.0m | −34% | $63.9m | 3 | 3.3k | Univ. | 37% | 86% | 40 |\n| 4 | 4 ➖ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $4.5m | −36% | $47.8m | 3 | 3.2k | Disney | 69% | 89% | 57 |\n| 5 | 6 🟢⬆ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $3.6m | −15% | $60.0m | 5 | 2.6k | Para. | 54% | 90% | 46 |\n| 6 | 3 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $3.6m | −53% | $13.7m | 2 | 3.0k | Univ. | 42% | 81% | 44 |\n| 7 | – | [The Odyssey](https://www.rottentomatoes.com/m/the_odyssey_2026) | $3.4m | – | $629.0m | 22 | 1.6k | Univ. | 94% | 96% | 88 |\n| 8 | – | [Project Hail Mary](https://www.rottentomatoes.com/m/project_hail_mary) | $2.6m | – | $346.7m | 39 | 1.6k | Amazon | 95% | 95% | 77 |\n| 9 | 7 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $2.3m | −29% | $32.1m | 6 | 2.3k | Amazon | 87% | 98% | 68 |\n| 10 | new | [George Michael: The Faith Tour](https://www.rottentomatoes.com/m/george_michael_the_faith_tour) | $2.3m | new | $2.3m | 1 | 1.3k | Bleecker | 100% | 100% | 87 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **Spider-Man: Brand New Day** (No. 5 → No. 11), **Behemoth!** (No. 8 → No. 12), **The Cat in the Hat** (No. 9 → No. 13), and **Hershey** (No. 10 last weekend; The Numbers leaves its current rank blank). Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/11), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/). Dec 18–20 Sunday estimates for *Avengers: Doomsday* and *Dune: Part Three* arrive later today.",
       "items": [
         {
           "id": "V1",
           "headline_md": "Update: ***Avengers: Doomsday* shattered the single-day domestic record with $180M Friday and hit $533M worldwide**",
-          "summary_md": "Including $75M in Thursday previews, Disney/Marvel's opener beat *Spider-Man: Brand New Day*'s $169.8M mark and is pacing for an all-time record $370M–$388M domestic weekend.",
+          "summary_md": "Including $75M in Thursday previews, it beat Spider-Man: Brand New Day's $169.8M opening-day mark. The Numbers said it is on course for more than $380 million for the weekend, with its Saturday-morning model at $388 million.",
           "source": {
             "name": "The Numbers",
             "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
@@ -367,8 +367,8 @@
           "headline_md": "Crypto (Coinbase spot, 5:03 AM CT): **Bitcoin $46,377.17, Ether $1,546.00**",
           "summary_md": "Both major tokens edged lower from Saturday morning ($47,153.96 / $1,568.90) as the Crypto Fear & Greed Index sits at 13 (Extreme Fear).",
           "source": {
-            "name": "Coinbell",
-            "url": "https://coinbell.org/brief"
+            "name": "Coinbase",
+            "url": "https://www.coinbase.com/price/bitcoin"
           },
           "details_md": null,
           "details_updated": null
