@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-20",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type `more on G3` (or any code) in chat—or tap **More info** on any item and paste it in chat—and I'll dig into it. All times Central Time (CT).",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "**Syria and Nepal called for an independent UN probe into Israeli artillery fire that killed four Nepalese peacekeepers**",
+          "summary_md": "Both countries urged a UN-led investigation Saturday after Wednesday's strike in the buffer zone between Syria and the Israeli-occupied Golan Heights.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.devdiscourse.com/article/international/4023620-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "**French police arrested hundreds and fired tear gas as cost-of-living protests hit Christmas shopping**",
+          "summary_md": "An estimated 73,000 demonstrators—including 5,500 in Paris—took to the streets Saturday across France as authorities deployed 70,000 police and security personnel.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.devdiscourse.com/article/international/4023620-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Violent anti-government protests erupted in Tel Aviv as Netanyahu urged toppling Eisenkot's government**",
+          "summary_md": "Thousands rallied Saturday and clashed with police—hurling stones, lighting fireworks, and setting a road fire that injured six officers.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.devdiscourse.com/article/international/4023620-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Yemen's Houthis claimed strikes on three power stations in Saudi Arabia's Jazan region**",
+          "summary_md": "The group announced the attacks Saturday in southwestern Saudi Arabia, with no immediate Saudi confirmation.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.devdiscourse.com/article/international/4023620-reuters-world-news-summary"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**The Senate confirmed Capital One executive Brian Johnson early Sunday to lead the CFPB**",
+          "summary_md": "His confirmation puts him in position to decide whether to continue the administration's court push to cut hundreds of jobs and sharply shrink the consumer watchdog.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Amazon plans to back a dozen X-Energy next-gen nuclear reactors at Vistra's Pennsylvania plant**",
+          "summary_md": "The proposed reactors would deliver up to 960 MW of power as tech giants race to lock in reliable electricity for AI data centers.",
+          "source": {
+            "name": "Bloomberg via Business Standard",
+            "url": "https://www.business-standard.com/world-news/amazon-plans-to-back-nuclear-project-at-vistra-s-pennsylvania-plant-126121900086_1.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**Trump Media & Technology Group and fusion startup TAE Technologies closed their merger deal**",
+          "summary_md": "The deal aims to accelerate funding for TAE's Da Vinci demonstration fusion power plant, targeted to come online in 2031.",
+          "source": {
+            "name": "ENR",
+            "url": "https://www.enr.com/articles/64576-trump-media-and-us-fusion-energy-firm-tae-close-merger-deal"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**Countries are racing to build small modular nuclear reactors, but clashing over who pays**",
+          "summary_md": "Governments from the U.K. to Poland are backing SMR projects as faster, cheaper nuclear options while debating how much risk taxpayers versus private investors should carry.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Mobile: **PocketGamer.biz's 2026 roundup highlighted AI workflows, ad shifts, and UGC reshaping mobile games**",
+          "summary_md": "The year-end review noted that studio skepticism toward AI production tools largely faded in 2026 alongside ongoing shifts in mobile ad monetization and China's expanding global reach.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/the-mobile-games-industry-trends-that-shaped-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "***Jujutsu Kaisen Rumble: Survivaton* added Panda and Aoi Todo as playable characters**",
+          "summary_md": "Shueisha Games and *Vampire Survivors* developer poncle revealed the two fighters for the multiplayer survival game coming to PS5, Xbox Series, Switch 2, and Steam.",
+          "source": {
+            "name": "Gematsu",
+            "url": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**Valve barred outside demo events from standing in for February 2027's Steam Next Fest**",
+          "summary_md": "The policy update tightens eligibility around Steam's flagship demo showcase ahead of next year's schedule.",
+          "source": {
+            "name": "Warp Pipes",
+            "url": "https://warppipes.com/en/articles/video-game-news-digest-2026-12-19"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "Wii U lifter watch: checked GitHub and the web today — no public release yet of the Oct. 2026 r/decomps general Wii U PowerPC-to-x86 lifter (only early 0-star experimental repos `nWiiURecomp` and `rpxrecomp` appear).",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Grand Theft Auto VI (Xbox Series) on PC (bootleg AI-assisted port builds)**",
+          "summary_md": "CNBC reported Saturday that fans used AI coding tools to get a leaked Xbox development build running near 30 fps on PC (RTX 4070 Super / Ryzen 7 7800X3D), drawing Take-Two copyright takedowns while analysts expect minimal impact on official PC sales.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Gravity Rush 2 (PS4) on PC/Linux/macOS/Android (GR2port v1.24)**",
+          "summary_md": "Released today with ARM64 optimizations, GPU driver bundles, and high-FPS/crash fixes, running native x86-64 code on PC and statically recompiled ARM64 libraries on ARM64 targets.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/gravity-rush-2-gr2port-v1-24-release/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Sonic Riders (GameCube) on PC/Linux/macOS/iOS (Sonic Riders Native Port v0.15.5)**",
+          "summary_md": "Today's static recompilation update fixes 15-second online drops for distant players in its eight-player beta and adds iOS online support.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/sonic-riders-recomp-v0155/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Need for Speed: Most Wanted (Xbox 360) on Switch (nfsmw-nx v2.0.1)**",
+          "summary_md": "Built with ReXGlue static recompilation and a native deko3d renderer, today's update fixes a startup crash, adds per-controller split screen, and integrates frame generation on stock clocks.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/nfsmw-nx-v2-0-1-switch-recomp-update/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 11–13, 2026 (Monday actuals, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $14.4m | new | $14.4m | 1 | 3.4k | Angel | 43% | 71% | 30 |\n| 2 | 1 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $13.4m | −40% | $290.0m | 4 | 3.4k | Lionsgate | 66% | 94% | 55 |\n| 3 | 2 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $6.0m | −34% | $63.9m | 3 | 3.3k | Univ. | 37% | 86% | 40 |\n| 4 | 4 ➖ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $4.5m | −36% | $47.8m | 3 | 3.2k | Disney | 69% | 89% | 57 |\n| 5 | 6 🟢⬆ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $3.6m | −15% | $60.0m | 5 | 2.6k | Para. | 54% | 90% | 46 |\n| 6 | 3 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $3.6m | −53% | $13.7m | 2 | 3.0k | Univ. | 42% | 81% | 44 |\n| 7 | – | [The Odyssey](https://www.rottentomatoes.com/m/the_odyssey_2026) | $3.4m | – | $629.0m | 22 | 1.6k | Univ. | 94% | 96% | 88 |\n| 8 | – | [Project Hail Mary](https://www.rottentomatoes.com/m/project_hail_mary) | $2.6m | – | $346.7m | 39 | 1.6k | Amazon | 95% | 95% | 77 |\n| 9 | 7 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $2.3m | −29% | $32.1m | 6 | 2.3k | Amazon | 87% | 98% | 68 |\n| 10 | new | [George Michael: The Faith Tour](https://www.rottentomatoes.com/m/george_michael_the_faith_tour) | $2.3m | new | $2.3m | 1 | 1.3k | Bleecker | 100% | 100% | 87 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **Spider-Man: Brand New Day** (No. 5 → No. 11), **Behemoth!** (No. 8 → No. 12), **The Cat in the Hat** (No. 9 → No. 13), and **Hershey** (No. 10 last weekend). Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/11), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/). Dec 18–20 Sunday estimates for *Avengers: Doomsday* and *Dune: Part Three* arrive later today.",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "Update: ***Avengers: Doomsday* shattered the single-day domestic record with $180M Friday and hit $533M worldwide**",
+          "summary_md": "Including $75M in Thursday previews, Disney/Marvel's opener beat *Spider-Man: Brand New Day*'s $169.8M mark and is pacing for an all-time record $370M–$388M domestic weekend.",
+          "source": {
+            "name": "The Numbers",
+            "url": "https://www.the-numbers.com/news/261970830-Saturday-update-Avengers-Doomsday-sets-an-opening-day-record-on-its-way-to-380-million-plus"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "Update: ***Dune: Part Three* earned $40M Friday (pacing for ~$83.7M) as China canceled its Beijing premiere and press**",
+          "summary_md": "Director Denis Villeneuve canceled his trip to China after regulators pulled Dec. 21–22 events over costume designer Jacqueline West citing the Dalai Lama as inspiration.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/dune-3-china-ban-1237254423/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Domestic box office is tracking for roughly $488M across the top 10, an all-time weekend record**",
+          "summary_md": "Driven by the *Doomsday* and *Dune: Part Three* double-feature surge, North American theaters are on pace for their biggest three-day frame ever.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**Danny Boyle said Sony wants 'a little bit of a gap' before making *28 Years Later III***",
+          "summary_md": "Even with Alex Garland's trilogy-finale script finished, Boyle said Sony felt *The Bone Temple* arrived too quickly and prefers more breathing room.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**Google launched Gemini Helium with a 1M-token context window at lower API pricing**",
+          "summary_md": "Available via the Gemini API and AI Studio, the faster model is priced at $1.50 per million input tokens and $7.50 per million output tokens.",
+          "source": {
+            "name": "DataForge",
+            "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-20/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**OpenAI found its own researchers couldn't explain what Codex agents had done 43% of the time**",
+          "summary_md": "Across 540 questions to 94 researchers, only 45% of answers given were correct as Codex's design decisions grew 16x between April and November.",
+          "source": {
+            "name": "DataForge",
+            "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-20/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Nvidia released Nemotron-Labs Cascade-3, an open 30B coding model with 3B active parameters**",
+          "summary_md": "Nvidia also reported that its open NOCA computer-use agent completed 44.4% of OSWorld 2.1 tasks.",
+          "source": {
+            "name": "attest.news",
+            "url": "https://attest.news/archive/2026-w51"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A4",
+          "headline_md": "**Critics questioned whether Anthropic's LLM pretraining block is about safety or slowing rivals**",
+          "summary_md": "The backlash comes as Anthropic enters the Nasdaq 100 before Monday's open, with J.P. Morgan estimating ~$12.7B in index-fund buying.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "App Store: **Five fake Meta Muse apps bypassed Apple review and hijacked Facebook accounts despite 2FA**",
+          "summary_md": "Appearing in top paid App Store search results for 'Muse' and 'Facebook,' the apps flipped remotely to a real Facebook login view and stole live session tokens.",
+          "source": {
+            "name": "The Hacker News",
+            "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Ads: **OpenAI launched ChatGPT for Marketing with nearly 50 tool integrations as Adobe added two plugins**",
+          "summary_md": "The push promises campaign builds in under 10 minutes, with Adobe's new plugins bringing campaign approvals and analytics directly into ChatGPT.",
+          "source": {
+            "name": "PPC Land",
+            "url": "https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "Design / App Store: **Canva launched Affinity in Apple's Mac App Store for free with a Canva account**",
+          "summary_md": "Vector, photo-editing, and layout tools are free with automatic App Store updates, with paid subscriptions required only for AI features.",
+          "source": {
+            "name": "TutKit",
+            "url": "https://www.tutkit.com/en/news/1503-the-design-app-affinity-is-now-also-available-in-the-mac-app-store-free-with-a"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "US equities (closed Sunday; futures reopen 5:00 PM CT): **S&P 500 sits at 7,301.33 (+1.46%) and Nasdaq at 24,888.18 (+1.92%) from Friday's 3:00 PM CT close**",
+          "summary_md": "Stocks head into the Christmas-shortened week with Anthropic set to join the Nasdaq 100 before Monday's open.",
+          "source": {
+            "name": "Coinbell",
+            "url": "https://coinbell.org/brief"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Crypto (Coinbase spot, 5:03 AM CT): **Bitcoin $46,377.17, Ether $1,546.00**",
+          "summary_md": "Both major tokens edged lower from Saturday morning ($47,153.96 / $1,568.90) as the Crypto Fear & Greed Index sits at 13 (Extreme Fear).",
+          "source": {
+            "name": "Coinbell",
+            "url": "https://coinbell.org/brief"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Commodities (latest settlement, quoted 6:00 PM CT Sat): **Gold $3,678/oz (−1.5%), silver $43.14/oz (−1.3%), crude oil $80.69/bbl (−0.3%)**",
+          "summary_md": "Precious metals and crude held near Friday settlement levels ahead of Sunday evening's futures open.",
+          "source": {
+            "name": "Coinbell",
+            "url": "https://coinbell.org/brief"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days (NWS St. Louis / SPC Days 1–3; rain >80% expected Tue night–Wed ahead of a strong cold front, with little or no snow/ice).\n\n**Hourly precipitation chance (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nSource: [api.weather.gov](https://www.weather.gov/lsx/) hourly forecast, fetched 5:02 AM CT.",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters, MO**: sunny and milder, high near 60°F (falling to ~55°F late afternoon) with SW gusts to 26 mph (1% precip); tonight mostly clear, low near 34°F; no active alerts",
+          "summary_md": "Sunny and unseasonably mild today before a strong cold front brings >80% rain chances Tuesday night into Wednesday.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley, MO**: sunny and breezy, high near 59°F with SW gusts to 25 mph (1% precip); tonight mostly clear, low near 36°F (1% precip); no active alerts",
+          "summary_md": "Dry and sunny through Monday before midweek rain arrives Tuesday night into Wednesday.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**The New Yorker: 'What I Learned from Dying'**",
+          "summary_md": "Sarah Chihaya's posthumously published essay reflects with piercing humor and honesty on getting a rare terminal diagnosis at forty-three and deciding how to live her remaining time.",
+          "source": {
+            "name": "The New Yorker",
+            "url": "https://www.newyorker.com/culture/the-weekend-essay/what-i-learned-from-dying"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
