@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "title": "Morning Brief - Prem",
-  "intro_md": "Type `\"more on G3\"` (or any code) in chat, or tap **More info** on any item and paste the request in chat, and I'll dig into it. All times Central Time (CT).",
+  "intro_md": "Type `more on G3` (or any code) in chat, or tap **More info** on the brief page and paste the request in chat, and I'll dig into it.",
   "sections": [
     {
       "id": "world",
@@ -141,7 +141,7 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "Wii U general lifter watch: still no public GitHub repo for the Oct 2026 r/decomps general Wii U PowerPC-to-x86 lifter (direct server fetches to r/decomps and r/emulation returned 403/429 today).",
+      "body_md": "**Wii U lifter watch: still not public.** No official PC version of GTA VI has been announced.",
       "items": [
         {
           "id": "E1",
@@ -190,7 +190,7 @@
         {
           "id": "E5",
           "headline_md": "**Grand Theft Auto VI (Xbox Series) archive research (rpf9-research)**",
-          "summary_md": "A new GitHub repo documents reverse engineering of *GTA VI*'s Xbox Series RPF9 container header, table of contents, and name table.",
+          "summary_md": "A GitHub repo documents reverse engineering of *GTA VI*'s Xbox Series RPF9 container header, table of contents, and name table. The repo was created Nov 21 and last pushed Sunday night.",
           "source": {
             "name": "GitHub",
             "url": "https://github.com/JoshRob297/rpf9-research"
@@ -204,7 +204,7 @@
       "id": "movies",
       "title": "Movies",
       "icon": "🎬",
-      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 18–20, 2026 (Sunday estimates, Box Office Mojo / The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Avengers: Doomsday](https://www.rottentomatoes.com/m/avengers_doomsday) | $365.0m | new | $365.0m | 1 | 4.0k | Disney | 40% | 83% | 38 |\n| 2 | new | [Dune: Part Three](https://www.rottentomatoes.com/m/dune_part_three) | $78.0m | new | $78.0m | 1 | 3.6k | WB | 77% | 89% | 67 |\n| 3 | 2 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $6.0m | −55% | $301.9m | 5 | 2.9k | Lionsgate | 66% | 94% | 55 |\n| 4 | 1 🔴⬇ | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $3.2m | −78% | $22.2m | 2 | 2.8k | Angel | 43% | 71% | 30 |\n| 5 | 3 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $2.7m | −55% | $69.1m | 4 | 2.6k | Para. | 37% | 86% | 40 |\n| 6 | 4 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $1.7m | −62% | $50.8m | 4 | 2.3k | Disney | 69% | 89% | 57 |\n| 7 | 5 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $1.4m | −61% | $63.1m | 6 | 1.6k | Para. | 54% | 90% | 46 |\n| 8 | new | [It's a Wonderful Life (80th)](https://www.rottentomatoes.com/m/its_a_wonderful_life) | $1.3m | new | $1.3m | 1 | 1.0k | – | 94% | 95% | 89 |\n| 9 | 6 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $0.8m | −79% | $15.9m | 3 | 1.7k | Univ. | 42% | 81% | 44 |\n| 10 | 13 🟢⬆ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $0.6m | −41% | $60.6m | 7 | 0.5k | WB | 49% | 87% | 45 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Dropped out: **The Odyssey** (No. 7), **Project Hail Mary** (No. 8), **I Play Rocky** (No. 9 → No. 11), and **George Michael: The Faith Tour** (No. 10). Sources: [The Numbers](https://www.the-numbers.com/weekend-box-office-chart), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W51/), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 18–20, 2026 (Sunday estimates, Box Office Mojo / The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Avengers: Doomsday](https://www.rottentomatoes.com/m/avengers_doomsday) | $365.0m | new | $365.0m | 1 | 4.0k | Disney | 40% | 83% | 38 |\n| 2 | new | [Dune: Part Three](https://www.rottentomatoes.com/m/dune_part_three) | $78.0m | new | $78.0m | 1 | 3.6k | WB | 77% | 89% | 67 |\n| 3 | 2 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $6.0m | −55% | $301.9m | 5 | 2.9k | Lionsgate | 66% | 94% | 55 |\n| 4 | 1 🔴⬇ | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $3.2m | −78% | $22.2m | 2 | 2.8k | Angel | 43% | 71% | 30 |\n| 5 | 3 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $2.7m | −55% | $69.1m | 4 | 2.6k | Para. | 37% | 86% | 40 |\n| 6 | 4 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $1.7m | −62% | $50.8m | 4 | 2.3k | Disney | 69% | 89% | 57 |\n| 7 | 5 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $1.4m | −61% | $63.1m | 6 | 1.6k | Para. | 54% | 90% | 46 |\n| 8 | new | [It's a Wonderful Life (80th)](https://www.rottentomatoes.com/m/its_a_wonderful_life) | $1.3m | new | $1.3m | 1 | 1.0k | – | 94% | 95% | 89 |\n| 9 | 6 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $0.8m | −79% | $15.9m | 3 | 1.7k | Univ. | 42% | 81% | 44 |\n| 10 | 13 🟢⬆ | [The Cat in the Hat](https://www.rottentomatoes.com/m/the_cat_in_the_hat) | $0.6m | −41% | $60.6m | 7 | 0.5k | WB | 49% | 87% | 45 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Box Office Mojo ranks No. 8–10; The Numbers leaves those current ranks blank. Out of the top 10 from last weekend: **The Odyssey** (No. 7), **Project Hail Mary** (No. 8), **I Play Rocky** (No. 9 last weekend; Box Office Mojo has it at No. 11), and **George Michael: The Faith Tour** (No. 10 last weekend; Box Office Mojo has it at No. 19). Sources: [The Numbers](https://www.the-numbers.com/weekend-box-office-chart), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W51/), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
       "items": [
         {
           "id": "V1",
@@ -241,8 +241,8 @@
         },
         {
           "id": "V4",
-          "headline_md": "**Christmas Day newcomers *Werwulf* ($12M–$17M) and *Mr. Irrelevant* ($8M–$12M) counterprogram *Doomsday***",
-          "summary_md": "Robert Eggers' period horror film and the John Tuggle NFL biopic open wide Dec 25 as *Doomsday* and *Dune: Part Three* enter week two.",
+          "headline_md": "**Christmas Day newcomers *Werwulf* and *Mr. Irrelevant* counterprogram *Doomsday***",
+          "summary_md": "Boxoffice Pro's Dec. 11 long-range forecast put *Werwulf*'s domestic opening weekend at $12M–$17M. Both open wide Dec 25 as *Doomsday* and *Dune: Part Three* enter week two.",
           "source": {
             "name": "Boxoffice Pro",
             "url": "https://www.boxofficepro.com/long-range-forecast-werwulf-mr-irrelevant-vie-for-moviegoer-attention-as-avengers-doomsday-dominates-christmas-weekend/"
@@ -342,8 +342,8 @@
       "items": [
         {
           "id": "M1",
-          "headline_md": "US futures (quoted 4:10 AM CT): **S&P 500 futures +0.25%, Nasdaq-100 +0.53%, Dow flat after Asian tech rallied**",
-          "summary_md": "South Korea's Kospi (+2.72%), Taiwan (+2.82%), and Japan's Nikkei (+1.58%) climbed Monday as chip and AI stocks extended last week's rebound into a holiday-shortened week.",
+          "headline_md": "US futures: **S&P 500 futures +0.46%, Nasdaq-100 +0.66%, Dow futures +0.21% after Asian tech rallied**",
+          "summary_md": "CNBC's live updates showed those gains as the holiday-shortened week opened. South Korea's Kospi (+2.72%), Taiwan (+2.82%), and Japan's Nikkei (+1.58%) climbed Monday.",
           "source": {
             "name": "CNBC",
             "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
@@ -379,7 +379,7 @@
       "id": "weather",
       "title": "Weather",
       "icon": "🌤️",
-      "body_md": "No ice storm or tornado threat is in effect for St. Peters or Berkeley in the next 7 days (NWS/SPC); both sit in General Thunderstorms Risk Tue night–Wed while Marginal/Slight severe risks stay south/west Tue night and east into Illinois/Indiana Wed.\n\n**Hourly precipitation chance today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nSource: [NWS api.weather.gov](https://www.weather.gov/lsx/), fetched 5:04 AM CT Mon Dec 21, 2026.",
+      "body_md": "No ice storm or tornado warning is in effect for St. Peters or Berkeley. Widespread rain is expected Tuesday night into Wednesday, and NWS says probabilities remain low for any significant accumulating snowfall.\n\n**Hourly precipitation chance today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nSource: [NWS api.weather.gov](https://www.weather.gov/lsx/), fetched 5:04 AM CT Mon Dec 21, 2026.",
       "items": [
         {
           "id": "X1",
