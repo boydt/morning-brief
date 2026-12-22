@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-22",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type `more on G3` (or any code) in chat, or tap **More info** on any item and paste the request into chat, and I'll dig into it. All times Central Time (CT).",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "**New Israeli PM Gadi Eisenkot meets Donald Trump at Mar-a-Lago today**",
+          "summary_md": "Israel's new prime minister will hold his first summit with President Trump in a closed-door bid to repair U.S.-Israel ties strained by the wars in Iran and Gaza.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "**Iran's IRGC says it targeted a Patriot missile site at Kuwait's Ali Al Salem Air Base**",
+          "summary_md": "Iran said its Aerospace Force fired surface-to-surface missiles at the Kuwaiti base in retaliation for what it called an unsuccessful U.S. strike in southern Iran.",
+          "source": {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-22-2026/4166714"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Ukraine says it reclaimed 100 sq km of frontline territory across eastern Donbas**",
+          "summary_md": "Kyiv's Third Army Corps said troops retook nearly 40 sq miles in Donetsk and Luhansk during the fifth and final stage of 'Operation Vivaldi.'",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**U.S.-backed deal to unify Libya falters over destabilization-plot report**",
+          "summary_md": "An effort to end 15 years of east-west division is in jeopardy after an internal military report linked the U.S.-proposed presidential candidate to an August plot against western Libya.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**U.S. House passes sweeping China semiconductor export-control bill**",
+          "summary_md": "If signed by President Trump, the bill would give Congress power over advanced chip exports, mandate chip tracking to curb smuggling, and press allies to tighten equipment curbs.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Elon Musk's donated SpaceX shares land in 9.2 million children's Trump Accounts**",
+          "summary_md": "The stock arrived months earlier than expected, though the White House is still pushing families to claim the accounts after low early uptake.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/business/2026/12/22"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**Commerzbank CEO Bettina Orlopp and three board members to step down**",
+          "summary_md": "The exits are aimed at getting UniCredit to drop its demand for a shareholder no-confidence vote.",
+          "source": {
+            "name": "Dow Jones",
+            "url": "https://www.morningstar.com/news/dow-jones/202612217386/dow-jones-top-company-headlines-at-9-pm-et-a-ban-on-chinese-cars-challenges-us-automakers-to-build-affordable-alternatives-googles"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**Proposed ban on Chinese cars through 2042 challenges U.S. automakers on affordability**",
+          "summary_md": "Cost concerns are clouding bipartisan legislation aimed at keeping Chinese vehicles off American roads until 2042.",
+          "source": {
+            "name": "Dow Jones",
+            "url": "https://www.morningstar.com/news/dow-jones/202612217386/dow-jones-top-company-headlines-at-9-pm-et-a-ban-on-chinese-cars-challenges-us-automakers-to-build-affordable-alternatives-googles"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Mobile: **NC to acquire 70% of rewards platform Scrambly for $126 million**",
+          "summary_md": "Expected to close in January 2027, the deal will tie Scrambly and JustPlay into NC's mobile casual studios and publishing push.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/nc-to-acquire-scrambly-for-126m-to-expand-mobile-casual-business/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile / hyper-casual: **Sort puzzle games hit $868M in 2026 IAP revenue as competition intensifies**",
+          "summary_md": "IAP revenue per download surged from $0.11 in 2024 to $0.51 in the first 11 months of 2026, with *Magic Sort!* the only 2024 top-20 hit still holding its spot.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/sort-games-in-20242026-rapid-market-growth-and-the-changing-rules-of-competition/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "Mobile: **Zynga's 2026 stats highlight *Toon Blast* (12.8B levels won) and *Color Block Jam* (2.55B cleared)**",
+          "summary_md": "Zynga also reported 675 billion cubes blasted in *Toy Blast* and 13 billion words spelled in *Words With Friends* this year.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/zynga-reveals-2026-player-stats-across-its-games/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "Watch check: the October 2026 r/decomps general Wii U lifter repo is still not public on GitHub or r/decomps, and no new credible GTA VI native-PC recomp release appeared in the last 48 hours (r/decomps also banned GTA VI repo links). Note: Reddit's r/emulation RSS returned 429 rate-limited today; coverage pulled from Emu Radar, r/decomps, GitHub, and Notebookcheck.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Super Smash Bros. (N64) on PC & mobile (SSB64Online v1.0)**",
+          "summary_md": "Version 1.0 adds built-in online matchmaking, co-op, and training toggles to the native port for Windows, Apple Silicon macOS, Linux, and mobile.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/ssb64online-v1-0-native-smash-64-port-online-matchmaking/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Need for Speed: High Stakes (PC) on Windows, PS3 & PS Vita (NFS4 v1.0)**",
+          "summary_md": "A custom static recompiler translates the 1999 racer into C for native play on Windows, PS3, and PS Vita with widescreen and LAN support.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/nfs4-v1-0-need-for-speed-high-stakes-static-recomp/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Thief: Deadly Shadows (PC/Xbox) on PC, macOS & mobile (ThiefReshadowed v0.1.0)**",
+          "summary_md": "Initial 64-bit static recompilation release brings Vulkan graphics and controller support across Windows, Linux, macOS, Android, and iOS.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/thiefreshadowed-0-1-0-thief-deadly-shadows-recomp/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Dead Block (Xbox 360) on PC (DeadBlockRecomp)**",
+          "summary_md": "Developer DevBummer posted an initial Windows x64 package (`files-2026-12-20`) indexed on Decomp Buddy, though full playability remains unconfirmed.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/news/dead-block-xbox-360-windows-port/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**PS3 emulator for Android (Armsx3 v1.9.6)**",
+          "summary_md": "The open-source RPCS3-based Android emulator fixed crashes in *Ridge Racer 7* and split-screen freezes in *Call of Duty: Black Ops II*, right after adding Lossless Scaling 4 frame generation.",
+          "source": {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/PS3-emulator-fixes-Ridge-Racer-7-and-Black-Ops-II-on-Android.1485003.0.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 18–20, 2026 (Monday actuals, The Numbers / Box Office Mojo)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Avengers: Doomsday](https://www.rottentomatoes.com/m/avengers_doomsday) | $365.3m | new | $365.3m | 1 | 4.0k | Disney | 39% | 82% | 38 |\n| 2 | new | [Dune: Part Three](https://www.rottentomatoes.com/m/dune_part_three) | $78.0m | new | $78.0m | 1 | 3.6k | WB | 78% | 89% | 67 |\n| 3 | 2 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $6.3m | −53% | $302.2m | 5 | 2.9k | Lionsgate | 66% | 94% | 55 |\n| 4 | 1 🔴⬇ | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $3.3m | −77% | $22.3m | 2 | 2.8k | Angel | 43% | 71% | 30 |\n| 5 | 3 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $2.7m | −55% | $69.1m | 4 | 2.6k | Para. | 37% | 86% | 40 |\n| 6 | 4 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $1.8m | −60% | $50.9m | 4 | 2.3k | Disney | 69% | 89% | 57 |\n| 7 | 5 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $1.5m | −59% | $63.2m | 6 | 1.6k | Para. | 54% | 90% | 46 |\n| 8 | new | [It's a Wonderful Life (80th)](https://www.rottentomatoes.com/m/its_a_wonderful_life) | $1.3m | new | $1.3m | 1 | 1.0k | – | 94% | 95% | 89 |\n| 9 | 6 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $0.8m | −79% | $15.9m | 3 | 1.7k | Univ. | 42% | 81% | 44 |\n| 10 | 9 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $0.4m | −83% | $33.5m | 7 | 0.6k | Amazon | 87% | 98% | 68 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Box Office Mojo ranks No. 8–10; The Numbers leaves those ranks blank. Dropped out of the top 10 from last weekend: **The Odyssey** (No. 7), **Project Hail Mary** (No. 8), and **George Michael: The Faith Tour** (No. 10). Sources: [The Numbers](https://www.the-numbers.com/weekend-box-office-chart), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W51/), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "Update: **Marvel adds *Avengers: Doomsday* post-credit scene to all showings as Monday actuals confirm $365.3M record**",
+          "summary_md": "Disney ended its Infinity Vision PLF exclusivity for the post-credit scene after fan backlash, while actuals confirmed *Doomsday* topped $365.3M domestically and *I Play Rocky* edged into No. 10.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**AMC, Regal, and Marcus Theatres celebrate record-shattering 'Dunesday' frame**",
+          "summary_md": "AMC said *Avengers: Doomsday* and *Dune: Part Three* delivered its highest-grossing four-day weekend ever in the U.S. and at its Odeon Cinemas in Europe.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/theater-chains-celebrate-dunesday-weekend-records-1237255645/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**NBCUniversal sets Taika Waititi to direct theatrical *Dungeon Crawler Carl* movie**",
+          "summary_md": "The studio is expanding Matt Dinniman's hit LitRPG series into a film-and-TV franchise alongside its Seth MacFarlane-produced Peacock series.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/dungeon-crawler-carl-franchise-movie-taika-waititi-tv-shows-1237255842/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**Final trailer drops for animated caper *Not Alone* starring Timothée Chalamet and Selena Gomez**",
+          "summary_md": "Chalamet takes his first feature-length animated lead role as a rocket engineer whose life is upended by three tiny aliens.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/not-alone-trailer-timothee-chalamet-selena-gomez-1237255794/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**Anthropic launches Claude Opus 5.6 and Sonnet 5.6; OpenAI unveils GPT-6.2 Cyber and GPT-Ada**",
+          "summary_md": "Anthropic targeted coding, healthcare, and legal work with Opus 5.6 and made Sonnet 5.6 its free default, while OpenAI debuted GPT-6.2 Cyber for security testing and invite-only GPT-Ada via Voyager.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**OpenAI and Anthropic float nine-figure deals for unreleased frontier AI models**",
+          "summary_md": "Both labs have pitched exclusive access to unreleased models to select business partners, proposals some companies view as coercive.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/business/2026/12/22"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Insiders call Anthropic's pledge to pause frontier model training largely hollow**",
+          "summary_md": "A dozen people close to Anthropic told Axios the company's 'pace the frontier' promise isn't slowing it down because advanced research continues for its next-generation models.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/business/2026/12/22"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "Ads: **Deleted Google Cloud post admits AI answer engines are breaking the web's traffic contract**",
+          "summary_md": "Before Google 404'd the post, two Google Cloud staffers wrote that LLM summaries ingest content directly so far fewer users click through to publisher sites.",
+          "source": {
+            "name": "AdExchanger",
+            "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-22122026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Ads: **Google's AI-powered search answers are squeezing its core ad cash cow**",
+          "summary_md": "The company is testing new ad products to monetize the AI overhaul of its core search business.",
+          "source": {
+            "name": "Dow Jones",
+            "url": "https://www.morningstar.com/news/dow-jones/202612217386/dow-jones-top-company-headlines-at-9-pm-et-a-ban-on-chinese-cars-challenges-us-automakers-to-build-affordable-alternatives-googles"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "App Store: **Google Play's 2026 developer recap highlights 3B+ users, Play Shorts, and stricter Integrity checks**",
+          "summary_md": "Google summed up its year of discovery and monetization upgrades, including Ask Play, cross-device game tools, and a 60-day recovery window.",
+          "source": {
+            "name": "App Developer Magazine",
+            "url": "https://appdevelopermagazine.com/google-play-2026-developer-recap/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "US futures (5:00 AM CT): **Dow +0.2%, S&P 500 −0.2%, Nasdaq-100 −1.0% as chip stocks slide**",
+          "summary_md": "Semiconductors dropped premarket — Nvidia −4.3%, AMD −4.7%, Broadcom −3.5%, Intel −3.2% — after the House passed China chip export-control legislation.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Crypto (Coinbase spot, 5:03 AM CT): **Bitcoin $45,577.78, Ether $1,476.97**",
+          "summary_md": "Bitcoin edged up from yesterday morning's $45,022.69 while Ether eased slightly from $1,488.28.",
+          "source": {
+            "name": "Coinbase",
+            "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Commodities (3:59–5:03 AM CT): **Brent >$91.50/bbl, WTI $82.61/bbl peak, gold $3,590.06/oz (−0.95%)**",
+          "summary_md": "Crude jumped past Monday's highs amid thin holiday liquidity and an LNG tanker strike off the UAE, while spot gold slipped below $3,600/oz.",
+          "source": {
+            "name": "Newsquawk",
+            "url": "https://www.newsquawk.com/headlines/market-analysis-crude-tops-mondays-highs-without-a-clear-fresh-catalyst-ahead-of-the-trump-eisenkot-meeting-ttf-rebounds-gold-slips-below-usd-3600oz"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "**Hourly precipitation chance today (Tue Dec 22, CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 16% 🌧 | 12% | 25% 🌧 | 26% 🌧 | 30% 🌧 | 38% 🌧 |\n| Berkeley | 0% | 0% | 0% | 0% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 3% | 17% 🌧 | 16% 🌧 | 26% 🌧 | 32% 🌧 | 35% 🌧 | 41% 🌧 |\n\nSource: [api.weather.gov](https://www.weather.gov/lsx/) (NWS St. Louis hourly gridpoint forecast), fetched 5:02 AM CT. No ice storm threat for the St. Louis area in the next 7 days (NWS/WPC).",
+      "items": [
+        {
+          "id": "X3",
+          "headline_md": "⚠️ **Severe thunderstorm & brief tornado risk (St. Louis area / Illinois, late Tue Dec 22–Wed Dec 23 CT)**",
+          "summary_md": "NWS St. Louis and SPC flag a Marginal Risk for damaging-wind storms late tonight into early Wednesday over central/southeast Missouri, with a better severe-storm and brief-tornado chance Wednesday afternoon just east across Illinois; temperatures then drop 30°F with light snow under 0.5\" possible late Wednesday night.",
+          "source": {
+            "name": "NWS / SPC",
+            "url": "https://www.spc.noaa.gov/products/outlook/day1otlk.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters, MO**: cloudy, near-record high 65°F (1% precip), S wind 13–17 mph (gusts to 26 mph); tonight light rain (80%), low 52°F; no active alerts",
+          "summary_md": "Afternoon temperatures dip toward 61°F before rain moves in this evening and becomes widespread after midnight.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley, MO**: cloudy, high 64°F (0–3% precip), S wind 16 mph (gusts to 26 mph); tonight light rain (80%), low 53°F; no active alerts",
+          "summary_md": "Breezy and mild through the afternoon before evening showers ramp up to steady rain overnight.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**The Economist: 'Treasure island'**",
+          "summary_md": "A fascinating Christmas-special deep dive into how Ubuntu founder and space tourist Mark Shuttleworth poured two decades into trying to turn the tiny African rainforest island of Príncipe into a sustainable sanctuary.",
+          "source": {
+            "name": "The Economist",
+            "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/a-tech-multimillionaire-audacious-plan-to-save-a-tropical-african-island"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
