@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "title": "Morning Brief - Prem",
-  "intro_md": "Type `more on G3` (or any code) in chat, or tap **More info** on any item and paste the request into chat, and I'll dig into it. All times Central Time (CT).",
+  "intro_md": "Type `more on G3` (or any code) here, or tap More info on the [brief page](https://boydt.github.io/morning-brief/) and paste the request here, and I'll dig into it.",
   "sections": [
     {
       "id": "world",
@@ -152,15 +152,15 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "Watch check: the October 2026 r/decomps general Wii U lifter repo is still not public on GitHub or r/decomps, and no new credible GTA VI native-PC recomp release appeared in the last 48 hours (r/decomps also banned GTA VI repo links). Note: Reddit's r/emulation RSS returned 429 rate-limited today; coverage pulled from Emu Radar, r/decomps, GitHub, and Notebookcheck.",
+      "body_md": "**Wii U lifter watch: still not public.** No official PC version of GTA VI has been announced.",
       "items": [
         {
           "id": "E1",
           "headline_md": "**Super Smash Bros. (N64) on PC & mobile (SSB64Online v1.0)**",
           "summary_md": "Version 1.0 adds built-in online matchmaking, co-op, and training toggles to the native port for Windows, Apple Silicon macOS, Linux, and mobile.",
           "source": {
-            "name": "Emu Radar",
-            "url": "https://emu-radar.customfw.xyz/news/ssb64online-v1-0-native-smash-64-port-online-matchmaking/"
+            "name": "GitHub",
+            "url": "https://github.com/kikweeisW2012/SSB64Online/releases/tag/Release1.0"
           },
           "details_md": null,
           "details_updated": null
@@ -170,8 +170,8 @@
           "headline_md": "**Need for Speed: High Stakes (PC) on Windows, PS3 & PS Vita (NFS4 v1.0)**",
           "summary_md": "A custom static recompiler translates the 1999 racer into C for native play on Windows, PS3, and PS Vita with widescreen and LAN support.",
           "source": {
-            "name": "Emu Radar",
-            "url": "https://emu-radar.customfw.xyz/news/nfs4-v1-0-need-for-speed-high-stakes-static-recomp/"
+            "name": "GitHub",
+            "url": "https://github.com/Buyukcaglar/nfs4/releases/tag/v1.0"
           },
           "details_md": null,
           "details_updated": null
@@ -181,8 +181,8 @@
           "headline_md": "**Thief: Deadly Shadows (PC/Xbox) on PC, macOS & mobile (ThiefReshadowed v0.1.0)**",
           "summary_md": "Initial 64-bit static recompilation release brings Vulkan graphics and controller support across Windows, Linux, macOS, Android, and iOS.",
           "source": {
-            "name": "Emu Radar",
-            "url": "https://emu-radar.customfw.xyz/news/thiefreshadowed-0-1-0-thief-deadly-shadows-recomp/"
+            "name": "GitHub",
+            "url": "https://github.com/twisted89/ThiefReshadowed/releases/tag/0.1.0"
           },
           "details_md": null,
           "details_updated": null
@@ -190,10 +190,10 @@
         {
           "id": "E4",
           "headline_md": "**Dead Block (Xbox 360) on PC (DeadBlockRecomp)**",
-          "summary_md": "Developer DevBummer posted an initial Windows x64 package (`files-2026-12-20`) indexed on Decomp Buddy, though full playability remains unconfirmed.",
+          "summary_md": "The repo describes a Dead Block PC port from Xbox 360. No GitHub release is published, and playability is unconfirmed.",
           "source": {
-            "name": "Emu Radar",
-            "url": "https://emu-radar.customfw.xyz/news/dead-block-xbox-360-windows-port/"
+            "name": "GitHub",
+            "url": "https://github.com/DevBummer/deadblock-pc-port-made-by-bummer"
           },
           "details_md": null,
           "details_updated": null
@@ -354,7 +354,7 @@
         {
           "id": "M1",
           "headline_md": "US futures (5:00 AM CT): **Dow +0.2%, S&P 500 −0.2%, Nasdaq-100 −1.0% as chip stocks slide**",
-          "summary_md": "Semiconductors dropped premarket — Nvidia −4.3%, AMD −4.7%, Broadcom −3.5%, Intel −3.2% — after the House passed China chip export-control legislation.",
+          "summary_md": "Nvidia fell 4% in premarket trading as chip stocks pulled back after the House passed China chip export-control legislation.",
           "source": {
             "name": "Yahoo Finance",
             "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
