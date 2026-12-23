@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-23",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type `more on G3` (or any code) in chat, or tap **More info** on any item and paste the request in chat, and I'll dig into it. All times are Central Time (CT).",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **Trump says he and Israeli PM Gadi Eisenkot have 'no immediate plan' for new military action against Iran**",
+          "summary_md": "Following more than an hour of talks in Florida with new Israeli Prime Minister Gadi Eisenkot, President Trump said Iran is on its heels militarily and economically and that new strikes are not needed right now.",
+          "source": {
+            "name": "AP News",
+            "url": "https://apnews.com/article/trump-eisenkot-israel-iran-gaza-syria-661aee895953eaab69243c6b619f54e3"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "**Russian attacks on Ukraine kill at least 10 people ahead of Christmas truce**",
+          "summary_md": "Russian missile and drone strikes killed at least 10 people hours before Moscow and Kyiv were scheduled to begin the first of three holiday ceasefires.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/23/all"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Serbia's student movement nominates ex-central bank governor Dejan Šoškić as new PM**",
+          "summary_md": "Serbia's student-led political movement selected former central bank governor Dejan Šoškić as its prime minister nominee following elections capped by nearly two years of protests after a deadly factory blast.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/23/all"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Jailed Hong Kong media tycoon Jimmy Lai reportedly taken to hospital**",
+          "summary_md": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence under Beijing's national security law, after reports he was hospitalized.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/23/all"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**China reportedly weighing rare earth export ban in retaliation for U.S. AI chip curbs**",
+          "summary_md": "Beijing is considering new rare earth restrictions — including a possible outright ban and controls on foreign-made chipmaking gear containing Chinese rare earths — in response to Washington's AI chip curbs.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**German minister presses TikTok for Q1 2027 talks on European ownership**",
+          "summary_md": "Germany's media minister Wolfram Weimer gave ByteDance's TikTok until Q1 2027 to signal willingness to discuss handing majority control of its European operations to European investors, warning of political consequences if it refuses.",
+          "source": {
+            "name": "CNA / Reuters",
+            "url": "https://www.channelnewsasia.com/business/german-minister-urges-tiktok-open-european-ownership-talks-6733771"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**Holiday 'Santa rally' lifts London's FTSE 100 as falling oil eases inflation fears**",
+          "summary_md": "London's FTSE 100 climbed 0.5% to 10,855 on its fifth straight day of gains, led by banks like HSBC (+2%) as retreating oil prices calmed inflation jitters.",
+          "source": {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**Packed pre-Christmas U.S. data slate puts January Fed rate-hike odds in focus**",
+          "summary_md": "With markets closing early tomorrow for Christmas Eve, traders are bracing today for core PCE inflation, Q3 GDP, and new home sales while CME futures price an 82.7% chance of a January Fed rate hike.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Mobile: **Roblox quietly publishes its first five standalone mobile games**",
+          "summary_md": "Roblox rolled out the first five titles from its Roblox Everywhere program on Google Play (with one also live on Apple's App Store), including merge/restaurant game *Cook King* and extraction shooter *Drifters*, with cross-play back to native Roblox.",
+          "source": {
+            "name": "Mobilegamer.biz",
+            "url": "https://mobilegamer.biz/roblox-has-quietly-published-five-standalone-mobile-games/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile: ***Warp Knights: Tower Offense* launches on Android and iOS**",
+          "summary_md": "GENMUGAME's sci-fi tactical RPG went live today on Android and iOS, flipping traditional tower defense into offensive squad pushes using cover and flanking.",
+          "source": {
+            "name": "GamingonPhone",
+            "url": "https://gamingonphone.com/news/warp-knights-is-flipping-the-tower-defence-formula-with-an-all-out-offense-now-on-android-and-ios/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "Mobile: **Bandai Namco opens worldwide preregistration for *Gundam Blitz Order***",
+          "summary_md": "Bandai Namco opened App Store and Google Play preregistration for its mobile idle simulation game *Gundam Blitz Order*, offering up to 100 Unit Assembly Tickets and an Aile Strike Gundam if sign-ups hit 100,000.",
+          "source": {
+            "name": "Inven Global",
+            "url": "https://www.invenglobal.com/articles/30387/gundam-blitz-order-opens-preregistration-on-app-store-and-google-play"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "Wii U lifter watch: checked GitHub and r/decomps today — the October 2026 general Wii U PowerPC-to-x86 lifter (Mario 3D World, Mario Kart 8, NSMBU, Splatoon, BOTW) has not gone public yet.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Donkey Kong Bananza (Switch 2) on PS5 (dkb-ps5-recomp v0.6.0)**",
+          "summary_md": "Native PS5 static recompilation port released v0.6.0 today with locked 1440p60 (59.9 fps avg, zero crashes across full playthroughs) and ~55 fps native 4K on PS5 Fat/Slim hardware without frame generation.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/Cloudiny/dkb-ps5-recomp/releases"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Grand Theft Auto VI (Console) on PC (PC Port Tracker)**",
+          "summary_md": "Inxanity Labs' tracker updated today now logs 106 GTA VI PC port projects (31 reaching gameplay, 7 downloadable builds reaching gameplay), with Project ReVIve (formerly VictoryX) leading at ~38.4 fps.",
+          "source": {
+            "name": "Inxanity Labs",
+            "url": "https://www.inxanitylabs.com/games/gta-6/ports"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Virtua Fighter 4 (SEGA NAOMI 2) on PC, macOS, Linux & Steam Deck (vf4-recomp v1.0.0)**",
+          "summary_md": "First full native SH-4 static recompilation release launched today covering all five arcade versions (including arcade-only *Final Tuned*) with rollback online play and up to 6x resolution.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/mr-finster/vf4-recomp/releases"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Xenoblade Chronicles X: Definitive Edition (Switch) on PC (xcx-recomp v0.2.1)**",
+          "summary_md": "Static recompilation patch released today with fixes for crashes above 1080p, AMD black grass, Linux setup, and simulated online quest bugs.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/jmars125/xcx-recomp/releases"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**Spider-Man (2000, PC) on Windows & Linux (OpenSpidey)**",
+          "summary_md": "The Neversoft *Spider-Man* (2000) decompilation project posted an update on r/decomps adding native Linux and Windows builds.",
+          "source": {
+            "name": "Reddit r/decomps",
+            "url": "https://www.reddit.com/r/decomps/new/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 18–20, 2026 (Monday actuals, The Numbers / Box Office Mojo)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Avengers: Doomsday](https://www.rottentomatoes.com/m/avengers_doomsday) | $365.3m | new | $365.3m | 1 | 4.0k | Disney | 39% | 82% | 38 |\n| 2 | new | [Dune: Part Three](https://www.rottentomatoes.com/m/dune_part_three) | $78.0m | new | $78.0m | 1 | 3.6k | WB | 78% | 89% | 67 |\n| 3 | 2 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $6.3m | −53% | $302.2m | 5 | 2.9k | Lionsgate | 66% | 94% | 55 |\n| 4 | 1 🔴⬇ | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $3.3m | −77% | $22.3m | 2 | 2.8k | Angel | 43% | 71% | 30 |\n| 5 | 3 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $2.7m | −55% | $69.1m | 4 | 2.6k | Para. | 37% | 86% | 40 |\n| 6 | 4 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $1.8m | −60% | $50.9m | 4 | 2.3k | Disney | 69% | 89% | 57 |\n| 7 | 5 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $1.5m | −59% | $63.2m | 6 | 1.6k | Para. | 54% | 90% | 46 |\n| 8 | new | [It's a Wonderful Life (80th)](https://www.rottentomatoes.com/m/its_a_wonderful_life) | $1.3m | new | $1.3m | 1 | 1.0k | – | 94% | 95% | 89 |\n| 9 | 6 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $0.8m | −79% | $15.9m | 3 | 1.7k | Univ. | 42% | 81% | 44 |\n| 10 | 9 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $0.4m | −83% | $33.5m | 7 | 0.6k | Amazon | 87% | 98% | 68 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Box Office Mojo ranks No. 8–10; The Numbers leaves those ranks blank. Dropped out of the top 10 from last weekend: **The Odyssey** (No. 7), **Project Hail Mary** (No. 8), and **George Michael: The Faith Tour** (No. 10). Sources: [The Numbers](https://www.the-numbers.com/weekend-box-office-chart), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W51/), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "***Avengers: Doomsday* crosses $1 billion worldwide in six days after record $47.1M U.S. Monday**",
+          "summary_md": "Marvel's *Avengers: Doomsday* tied *Spider-Man: Brand New Day* as the second-fastest film to reach $1B globally (behind *Endgame*'s five days) after setting a new North American Monday record of $47.1M, pushing its domestic total to $412.5M.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-billion-monday-record-1237256529/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**U.S. domestic box office tops $10 billion for the first time since COVID**",
+          "summary_md": "Domestic ticket sales crossed $10 billion on Dec. 22 — fueled by *Avengers: Doomsday* and *Dune: Part Three*'s record $465M combined weekend — with projections pointing to $10.5B by New Year's Eve.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Sony's *Jumanji: Open World* targets $45M–$50M Christmas debut against *Doomsday* and *Dune 3***",
+          "summary_md": "Opening in 3,292 North American theaters for Christmas, *Jumanji: Open World* is tracking for a $45M–$50M weekend — below 2019's *The Next Level* ($60M) but ahead of 2017's *Welcome to the Jungle* ($36M).",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**Google DeepMind details real-time security oversight agent for AI agents**",
+          "summary_md": "DeepMind's active pre-execution security agent cut successful prompt injections nearly 3x in Gray Swan AI testing on Gemini 3.8 Flash while letting nearly 99% of live internal workflow actions pass uninterrupted.",
+          "source": {
+            "name": "Google DeepMind",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Portugal puts Cyber Crisis Office on alert over surging AI-driven attacks**",
+          "summary_md": "Following a Dec. 20 cyberattack that briefly disrupted state-owned Caixa Geral de Depósitos, Portugal activated Alert Mode for its national Cyber Crisis Office citing a sharp rise in AI-driven attacks.",
+          "source": {
+            "name": "Reuters / Euronext",
+            "url": "https://live.euronext.com/en/financial-news/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**OpenAI and Anthropic close 2026 with rapid-fire launches, setting up a chaotic 2027**",
+          "summary_md": "Analysts say the accelerating year-end pace of frontier model releases from OpenAI and Anthropic signals an even more turbulent rollout cycle heading into 2027.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "App Store: **Apple forced to publicly disclose South Korea App Store violations on its website**",
+          "summary_md": "Following a $15.5 million fine from South Korea's telecom regulator over its 26% third-party billing fee and unexplained app-review delays, Apple posted a mandatory disclosure of the violations on its site.",
+          "source": {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Ads: **Google reportedly testing embedded product carousels and offers inside AI search answers**",
+          "summary_md": "Google is experimenting with new ad formats inside AI Overviews and AI Mode ahead of a confidential pilot of a more advanced AI marketing format, according to WSJ sources.",
+          "source": {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "US futures (5:01 AM CT): **Dow +0.2%, S&P 500 flat, Nasdaq-100 slips ahead of PCE inflation data**",
+          "summary_md": "Chip stocks drifted lower again after President Trump signaled resistance to signing Congress's sweeping chip-export bill, while investors awaited today's core PCE inflation report.",
+          "source": {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Crypto (Coinbase spot, 5:11 AM CT): **Bitcoin $47,200.67, Ether $1,518.03**",
+          "summary_md": "Bitcoin rebounded back above $47,200 and Ether climbed above $1,518 in early Wednesday trading.",
+          "source": {
+            "name": "Coinbase",
+            "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Commodities (4:59–5:11 AM CT): **WTI crude $81.58/bbl (−3.27%), Brent $88.52/bbl (−3.09%), gold $3,608.50/oz (+0.40%)**",
+          "summary_md": "Crude oil tumbled more than 3% after Trump downplayed near-term military action against Iran, while gold ticked up above $3,608/oz ahead of U.S. inflation data.",
+          "source": {
+            "name": "GoldOilPrice",
+            "url": "https://goldoilprice.com/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "**Hourly precipitation chance (Wed Dec 23, CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 83% 🌧 | 71% 🌧 | 40% 🌧 | 42% 🌧 | 45% 🌧 | 50% 🌧 | 51% 🌧 | 52% 🌧 | 42% 🌧 | 31% 🌧 | 24% 🌧 | 18% 🌧 | 19% ❄ | 20% ❄ | 23% ❄ | 27% ❄ | 33% ❄ | 40% ❄ | 48% ❄ |\n| Berkeley | 81% 🌧 | 78% 🌧 | 45% 🌧 | 37% 🌧 | 42% 🌧 | 47% 🌧 | 49% 🌧 | 51% 🌧 | 45% 🌧 | 38% 🌧 | 29% 🌧 | 20% 🌧 | 20% 🌧❄ | 21% ❄ | 22% ❄ | 24% ❄ | 31% ❄ | 38% ❄ | 47% ❄ |\n\nSource: [NWS / api.weather.gov](https://www.weather.gov/lsx/) hourly forecast (fetched 5:10 AM CT). No ice storm or freezing rain threat for the St. Louis area in the next 7 days (NWS/WPC).",
+      "items": [
+        {
+          "id": "X3",
+          "headline_md": "⚠️ **Severe thunderstorm & tornado risk (St. Louis area / along & east of the Mississippi River, 10 AM–4 PM CT today)**",
+          "summary_md": "NWS St. Louis warns severe thunderstorms with all hazards (damaging winds, hail, and tornadoes under an SPC Slight Risk) are possible 10 AM–4 PM CT along and east of the Mississippi River, followed by snow showers tonight into Thursday (up to 1\") and single-digit to teens wind chills.",
+          "source": {
+            "name": "NWS St. Louis / SPC",
+            "url": "https://www.weather.gov/lsx/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters, MO**: cloudy, high 63°F falling to ~35°F this afternoon; 70% chance of showers/t-storms before 5 PM CT then isolated snow showers, S wind 12–21 mph (gusts 37 mph); tonight snow showers (60%, <0.5\"), low 24°F; no active alerts",
+          "summary_md": "Showers and thunderstorms through the afternoon ahead of a sharp cold front, transitioning to snow showers tonight with gusts up to 36 mph.",
+          "source": {
+            "name": "weather.gov",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley, MO**: cloudy, high 61°F falling to ~36°F this afternoon; 80% chance of showers/t-storms before 5 PM CT then isolated rain/snow showers, SW wind 13–20 mph (gusts 38 mph); tonight snow showers (60%, <1\"), low 24°F; no active alerts",
+          "summary_md": "Showers and thunderstorms before 5 PM CT, then sharply colder with snow showers tonight and gusts up to 36 mph.",
+          "source": {
+            "name": "weather.gov",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**The New Yorker: 'How the Grinch Really Stole Christmas'**",
+          "summary_md": "Kathryn Schulz traces how Dr. Seuss's 1957 holiday heist villain evolved into one of Christmas's most beloved — and most lucrative — cultural icons.",
+          "source": {
+            "name": "The New Yorker",
+            "url": "https://www.newyorker.com/magazine/2026/12/28/how-the-grinch-really-stole-christmas"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
