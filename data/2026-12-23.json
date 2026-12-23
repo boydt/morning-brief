@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "title": "Morning Brief - Prem",
-  "intro_md": "Type `more on G3` (or any code) in chat, or tap **More info** on any item and paste the request in chat, and I'll dig into it. All times are Central Time (CT).",
+  "intro_md": "Type `more on G3` (or any code) here, or tap More info on the [brief page](https://boydt.github.io/morning-brief/) and paste the request here, and I'll dig into it.",
   "sections": [
     {
       "id": "world",
@@ -152,23 +152,23 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "Wii U lifter watch: checked GitHub and r/decomps today — the October 2026 general Wii U PowerPC-to-x86 lifter (Mario 3D World, Mario Kart 8, NSMBU, Splatoon, BOTW) has not gone public yet.",
+      "body_md": "**Wii U lifter watch: still not public.** No official PC version of GTA VI has been announced.",
       "items": [
         {
           "id": "E1",
           "headline_md": "**Donkey Kong Bananza (Switch 2) on PS5 (dkb-ps5-recomp v0.6.0)**",
-          "summary_md": "Native PS5 static recompilation port released v0.6.0 today with locked 1440p60 (59.9 fps avg, zero crashes across full playthroughs) and ~55 fps native 4K on PS5 Fat/Slim hardware without frame generation.",
+          "summary_md": "Native PS5 static recompilation port released v0.6.0 Tuesday at 6:09 PM CT with locked 1440p60 (59.9 fps avg, zero crashes across full playthroughs) and ~55 fps native 4K on PS5 Fat/Slim hardware without frame generation.",
           "source": {
             "name": "GitHub",
-            "url": "https://github.com/Cloudiny/dkb-ps5-recomp/releases"
+            "url": "https://github.com/Cloudiny/dkb-ps5-recomp/releases/tag/v0.6.0"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E2",
-          "headline_md": "**Grand Theft Auto VI (Console) on PC (PC Port Tracker)**",
-          "summary_md": "Inxanity Labs' tracker updated today now logs 106 GTA VI PC port projects (31 reaching gameplay, 7 downloadable builds reaching gameplay), with Project ReVIve (formerly VictoryX) leading at ~38.4 fps.",
+          "headline_md": "**Grand Theft Auto VI (console) on PC (Inxanity Labs port tracker)**",
+          "summary_md": "Inxanity Labs' community tracker, updated Dec 23, logs 106 GTA VI PC port projects (31 reaching gameplay, 7 downloadable builds reaching gameplay), with Project ReVIve (formerly VictoryX) listed as fastest at about 38.4 fps. These are unofficial builds.",
           "source": {
             "name": "Inxanity Labs",
             "url": "https://www.inxanitylabs.com/games/gta-6/ports"
@@ -179,10 +179,10 @@
         {
           "id": "E3",
           "headline_md": "**Virtua Fighter 4 (SEGA NAOMI 2) on PC, macOS, Linux & Steam Deck (vf4-recomp v1.0.0)**",
-          "summary_md": "First full native SH-4 static recompilation release launched today covering all five arcade versions (including arcade-only *Final Tuned*) with rollback online play and up to 6x resolution.",
+          "summary_md": "The notes call v1.0.0, published at 12:20 AM CT, the first full release, covering all five arcade versions (including arcade-only *Final Tuned*) with rollback online play and up to 6x resolution. GitHub marks the release as a pre-release.",
           "source": {
             "name": "GitHub",
-            "url": "https://github.com/mr-finster/vf4-recomp/releases"
+            "url": "https://github.com/mr-finster/vf4-recomp/releases/tag/v1.0.0"
           },
           "details_md": null,
           "details_updated": null
@@ -190,21 +190,21 @@
         {
           "id": "E4",
           "headline_md": "**Xenoblade Chronicles X: Definitive Edition (Switch) on PC (xcx-recomp v0.2.1)**",
-          "summary_md": "Static recompilation patch released today with fixes for crashes above 1080p, AMD black grass, Linux setup, and simulated online quest bugs.",
+          "summary_md": "Stable patch v0.2.1, published at 12:06 AM CT, fixes crashes above 1080p, turns the black-grass fix on for every AMD card, fixes Linux Setup, and fixes simulated online quest bugs. The earlier test-0.2.1-rc1 carried the crash and grass fixes.",
           "source": {
             "name": "GitHub",
-            "url": "https://github.com/jmars125/xcx-recomp/releases"
+            "url": "https://github.com/jmars125/xcx-recomp/releases/tag/v0.2.1"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E5",
-          "headline_md": "**Spider-Man (2000, PC) on Windows & Linux (OpenSpidey)**",
-          "summary_md": "The Neversoft *Spider-Man* (2000) decompilation project posted an update on r/decomps adding native Linux and Windows builds.",
+          "headline_md": "**Spider-Man (2000, PC) on Windows & Linux (OpenSpidey v0.0.4)**",
+          "summary_md": "The Neversoft *Spider-Man* (2000) PC decompilation published v0.0.3 at 2:31 AM CT, adding a setup app and native Windows builds, then v0.0.4 at 3:17 AM CT with widescreen up to 21:9. The notes say it is still a development preview, the whole story has not been played through, and the Windows app has been tested under Wine and in CI, not on real Windows computers.",
           "source": {
-            "name": "Reddit r/decomps",
-            "url": "https://www.reddit.com/r/decomps/new/"
+            "name": "GitHub",
+            "url": "https://github.com/PatrikScully/OpenSpidey/releases/tag/v0.0.4"
           },
           "details_md": null,
           "details_updated": null
@@ -346,7 +346,7 @@
           "summary_md": "Bitcoin rebounded back above $47,200 and Ether climbed above $1,518 in early Wednesday trading.",
           "source": {
             "name": "Coinbase",
-            "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+            "url": "https://www.coinbase.com/price/bitcoin"
           },
           "details_md": null,
           "details_updated": null
@@ -372,8 +372,8 @@
       "items": [
         {
           "id": "X3",
-          "headline_md": "⚠️ **Severe thunderstorm & tornado risk (St. Louis area / along & east of the Mississippi River, 10 AM–4 PM CT today)**",
-          "summary_md": "NWS St. Louis warns severe thunderstorms with all hazards (damaging winds, hail, and tornadoes under an SPC Slight Risk) are possible 10 AM–4 PM CT along and east of the Mississippi River, followed by snow showers tonight into Thursday (up to 1\") and single-digit to teens wind chills.",
+          "headline_md": "⚠️ **Severe thunderstorm & tornado risk (along & east of the Mississippi River, 10 AM–4 PM CT today)**",
+          "summary_md": "NWS St. Louis says severe thunderstorms with all hazards possible remain possible between 10 AM and 4 PM CT along and east of the Mississippi River, under an SPC Slight Risk. St. Peters and Berkeley are west of the river. No watches or warnings are in effect for Missouri or Illinois. Snow showers tonight into Thursday may bring localized accumulations up to one inch, with single-digit to teens wind chills late tonight and Thursday morning.",
           "source": {
             "name": "NWS St. Louis / SPC",
             "url": "https://www.weather.gov/lsx/"
