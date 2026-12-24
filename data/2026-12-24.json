@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "title": "Morning Brief - Prem",
-  "intro_md": "Type `more on G3` (or any code) in chat, or tap **More info** on any item and paste the request in chat, and I'll dig into it. All times in Central Time (CT).",
+  "intro_md": "_Type \"more on G3\" (or any code) here, or tap More info on the [brief page](https://boydt.github.io/morning-brief/) and paste the request here, and I'll dig into it._",
   "sections": [
     {
       "id": "world",
@@ -163,23 +163,23 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "Wii U lifter watch: no public GitHub repo or release found yet for the Oct 2026 r/decomps general Wii U PowerPC-to-x86 lifter (r/decomps was blocked to direct fetches today).",
+      "body_md": "**Wii U lifter watch: still not public.** No official PC version of GTA VI has been announced.",
       "items": [
         {
           "id": "E1",
-          "headline_md": "**Donkey Kong Bananza (Switch 2) on PC (dkb-pc-recomp v0.7.3)**",
-          "summary_md": "The experimental Windows/Vulkan static recompilation adds incremental recompiling, NVIDIA Reflex 2 Frame Warp, Linux AArch64 support, achievements via RecompLauncher, and all 14 game languages.",
+          "headline_md": "**Grand Theft Auto VI (Xbox Series) on PC (sixmoon)**",
+          "summary_md": "Unofficial sixmoon released v6.7.0 at 7:50 PM CT Wednesday, adding online co-op with a 6-letter code, then v6.8.0 at 10:37 PM CT, v6.9.0 at 12:11 AM CT, v6.10.0 at 2:53 AM CT and v6.11.0 at 4:13 AM CT. The later builds mostly change the on-screen performance panel and temperatures. v6.11.0 adds an optional Live tab that lets LivePix donations trigger in-game actions. These are unofficial builds.",
           "source": {
             "name": "GitHub",
-            "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases"
+            "url": "https://github.com/srmooon/sixmoon6/releases/tag/v6.11.0"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E2",
-          "headline_md": "**Grand Theft Auto VI (Xbox Series) on PC (Vodka 0.9.2)**",
-          "summary_md": "Developer SKUZA released Vodka 0.9.2 with mod profiles, broader DualSense support, and steadier frame pacing just one day after Take-Two's Dec 22 GitHub takedown.",
+          "headline_md": "**Grand Theft Auto VI (Xbox Series) on PC (VODKA 0.9.2)**",
+          "summary_md": "Notebookcheck reports that developer SKUZA released unofficial VODKA 0.9.2 on Dec 23, with mod profiles, broader DualSense support and a reworked frame-rate limiter. The report says it came less than 17 hours after v0.9.1, and that VODKA now updates from its own self-hosted platform. GitHub's copy of the project is still blocked. This is an unofficial build, and there is still no official PC version.",
           "source": {
             "name": "Notebookcheck",
             "url": "https://www.notebookcheck.net/Unofficial-GTA-VI-PC-layer-Vodka-gets-a-0-9-2-launcher-with-mod-profiles-one-day-after-Take-Two-s-takedown.1487744.0.html"
@@ -190,10 +190,10 @@
         {
           "id": "E3",
           "headline_md": "**Mario Kart 64 (N64) on PC (MarioKart64Recomp v1.0.0)**",
-          "summary_md": "The N64 static recompilation hits v1.0.0 with fully working local multiplayer, restored 3P/4P music, high-polygon models at any distance, and ROM-hack mod support.",
+          "summary_md": "v1.0.0 was released Wednesday at 6:44 PM CT and is marked Latest. The notes list fully working local multiplayer, restored music for 3- and 4-player modes, high-polygon models at any distance, and mod and HD texture pack support. ROM-hack support is listed as coming soon as mods.",
           "source": {
             "name": "GitHub",
-            "url": "https://github.com/sonicdcer/MarioKart64Recomp/releases"
+            "url": "https://github.com/sonicdcer/MarioKart64Recomp/releases/tag/1.0.0"
           },
           "details_md": null,
           "details_updated": null
@@ -201,10 +201,10 @@
         {
           "id": "E4",
           "headline_md": "**Skies of Arcadia Legends (GameCube) on PC (SkiesOfArcadiaLegends-Recomp v0.95.0-beta)**",
-          "summary_md": "The new beta delivers smoother performance—especially on Steam Deck—while fixing crashes, a battle freeze, and garbled menu text.",
+          "summary_md": "Pre-release v0.95.0-beta was released Wednesday at 11:38 PM CT. The notes say the game is smoother, most of all on the Steam Deck, and that it fixes a crash, a battle freeze and mixed-up menu text.",
           "source": {
             "name": "GitHub",
-            "url": "https://github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp/releases"
+            "url": "https://github.com/ogdanimal/SkiesOfArcadiaLegends-Recomp/releases/tag/v0.95.0-beta"
           },
           "details_md": null,
           "details_updated": null
@@ -212,10 +212,10 @@
         {
           "id": "E5",
           "headline_md": "**The Legend of Zelda: Breath of the Wild (Wii U) on Android (BOTWRecompAndroid v0.9.2-beta)**",
-          "summary_md": "A targeted hotfix resolves shader-memory crashes triggered when opening the inventory or switching arrows on Android, without requiring a full recompile.",
+          "summary_md": "Pre-release v0.9.2-beta was released Wednesday at 7:46 PM CT. The notes say it fixes a crash, seen since 0.9.0 on some phones, when opening the inventory or switching arrows, and that updating from 0.8.x or 0.9.x does not require recompiling the game. The fix still needs confirmation on an affected phone.",
           "source": {
             "name": "GitHub",
-            "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases"
+            "url": "https://github.com/mamcjr/BOTWRecompAndroid/releases/tag/v0.9.2-beta"
           },
           "details_md": null,
           "details_updated": null
