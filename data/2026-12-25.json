@@ -1,0 +1,417 @@
+{
+  "date": "2026-12-25",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type `more on G3` (or any code) in chat, or tap **More info** on any item and paste the request in chat, and I'll dig into it.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **Russia-Ukraine 48-hour Christmas ceasefire largely holds as Pope Leo XIV prays for peace**",
+          "summary_md": "A U.S.-brokered 48-hour truce between Russia and Ukraine was largely holding on Christmas Day ahead of its Friday night expiration, with no major long-range aerial strikes even as both sides traded violation accusations and Pope Leo XIV prayed for global peace at the Vatican.",
+          "source": {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/c6eww2r589vzo"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "**UN approves Catherine Pollard as caretaker secretary-general after Security Council deadlock**",
+          "summary_md": "Senior U.N. official Catherine Pollard won final approval to lead the United Nations for two months starting Jan. 1, becoming the first woman to take charge in the body's 81-year history after the Security Council failed to choose a successor for the first time since 1961.",
+          "source": {
+            "name": "ABC News / AP",
+            "url": "https://abcnews.com/US/wireStory/set-give-final-approval-catherine-pollard-caretaker-secretary-139152780"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Trump questions U.S. intelligence linking Russia to deadly Serbian explosives-plant blasts**",
+          "summary_md": "President Trump told reporters \"Why would it be Russia?\" when asked about the Dec. 12 blasts at a Serbian explosives factory that U.S. and allied intelligence agencies suspect were Russian sabotage.",
+          "source": {
+            "name": "AP News",
+            "url": "https://apnews.com/article/trump-serbia-explosions-russia-sabotage-drones-583b23ec4ef260ee358d07103f3134a4"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Trump says U.S. will decide in coming weeks on possible military action against Cuba**",
+          "summary_md": "In a phone interview with NBC News, President Trump left open the possibility of U.S. military intervention in Cuba, saying his administration will \"figure it out\" over the next couple of weeks.",
+          "source": {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-25-2026/4170572"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**Trump says he will sign Congress's sweeping AI chip export-controls bill despite reservations**",
+          "summary_md": "President Trump told NBC News he will not veto the unanimously passed export-controls legislation tightening China's access to advanced AI chips and chipmaking gear, even though he warned it \"can cause lots of problems.\"",
+          "source": {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Chinese blue-chip stocks head for worst week in two months on U.S. chip-curb fears**",
+          "summary_md": "China's CSI 300 index slipped Friday and was poised for a 2% weekly loss—its worst in two months—as the prospect of tighter U.S. semiconductor restrictions dampened investor risk appetite.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**Chip-equipment giants like ASML face steeper China revenue risks than Nvidia under new curbs**",
+          "summary_md": "Analysts estimate the new U.S. export-control bill could hit roughly half of ASML's China business—which accounted for 23% of its machine sales last quarter—and complicate tool servicing that requires U.S. licenses.",
+          "source": {
+            "name": "Reuters (via Investing.com)",
+            "url": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Mobile: ***Honor of Kings* ($1.2B+) and *Roblox* ($1.05B) top 2026's highest-grossing mobile games**",
+          "summary_md": "AppMagic estimates show Tencent's *Honor of Kings* reclaimed No. 1 with over $1.2 billion in 2026 App Store and Google Play player spending (up 3.9% YoY), ahead of *Roblox* at $1.05 billion.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/the-top-grossing-mobile-games-of-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile: **Holiday mobile picks led by cozy Y2K repair sim *ReStory* and *Potion Craft***",
+          "summary_md": "Pocket Gamer's Dec. 24 weekly mobile roundup highlights *ReStory: Chill Repair Shop* (featuring licensed retro Atari gear) and alchemy shop sim *Potion Craft* on iOS and Android.",
+          "source": {
+            "name": "Pocket Gamer",
+            "url": "https://www.pocketgamer.com/new-weekly-mobile-games/december-24th-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**Epic Games Store gives away *Sea of Stars: Sunset Edition* free until 10:00 AM CT today**",
+          "summary_md": "Epic's Christmas Eve mystery freebie is the acclaimed turn-based RPG *Sea of Stars: Sunset Edition*, free to claim on PC until 10:00 AM CT (16:00 UTC) today.",
+          "source": {
+            "name": "Notebookcheck",
+            "url": "https://www.notebookcheck.net/2026-Christmas-Eve-mystery-free-game-on-Epic-Games-Store-happens-to-be-an-acclaimed-RPG.1488030.0.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "Wii U lifter watch: no public release of the Oct 2026 Reddit general Wii U lifter on GitHub or r/decomps yet.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Switch 2 emulator for PS5 & PS5 Pro (Mariachii Alpha 1.3)**",
+          "summary_md": "Developer mihawk-99 released Alpha 1.3 (01.000.004) of the experimental Switch 2 emulator for jailbroken PS5 and PS5 Pro consoles, adding a native Jardin on-screen keyboard (`swkbd` HLE) controllable with DualSense over live gameplay.",
+          "source": {
+            "name": "GitHub (mihawk-99/PS5_Mariachii)",
+            "url": "https://github.com/mihawk-99/PS5_Mariachii/releases"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Mario Party (N64) on PC (Mario Party: Recompiled v0.2.116)**",
+          "summary_md": "Static recompilation project *Mario Party: Recompiled* shipped v0.2.116 late Dec. 24 with high-framerate fixes for Coin Block Bash knockback and results-screen coin alignment (bring your own ROM).",
+          "source": {
+            "name": "GitHub (n64hub/mario-party-recomp)",
+            "url": "https://github.com/n64hub/mario-party-recomp/releases"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**GameCube & Wii emulator Dolphin (Release 2612)**",
+          "summary_md": "Dolphin's Christmas Day Progress Report details Release 2612, highlighting major CPU JIT optimizations aimed at eliminating the remaining non-shader emulation stutters.",
+          "source": {
+            "name": "Dolphin Emulator Blog",
+            "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**SNES emulator Super ZSNES (v0.400)**",
+          "summary_md": "zsKnight released Super ZSNES v0.400 alongside returning co-lead pagefault, introducing a 120Hz+ fluidity mode for smoother scrolling, a major UI overhaul, key combo editor, cheat search, and SPC7100 work.",
+          "source": {
+            "name": "itch.io (zsKnight)",
+            "url": "https://zsnes.itch.io/super-zsnes-android-apk/devlog/1905994/super-zsnes-v0400-released"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 18–20, 2026 (Monday actuals, The Numbers / Box Office Mojo)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Avengers: Doomsday](https://www.rottentomatoes.com/m/avengers_doomsday) | $365.3m | new | $365.3m | 1 | 4.0k | Disney | 39% | 82% | 38 |\n| 2 | new | [Dune: Part Three](https://www.rottentomatoes.com/m/dune_part_three) | $78.0m | new | $78.0m | 1 | 3.6k | WB | 78% | 89% | 67 |\n| 3 | 2 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $6.3m | −53% | $302.2m | 5 | 2.9k | Lionsgate | 66% | 94% | 55 |\n| 4 | 1 🔴⬇ | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $3.3m | −77% | $22.3m | 2 | 2.8k | Angel | 43% | 71% | 30 |\n| 5 | 3 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $2.7m | −55% | $69.1m | 4 | 2.6k | Para. | 37% | 86% | 40 |\n| 6 | 4 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $1.8m | −60% | $50.9m | 4 | 2.3k | Disney | 69% | 89% | 57 |\n| 7 | 5 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $1.5m | −59% | $63.2m | 6 | 1.6k | Para. | 54% | 90% | 46 |\n| 8 | new | [It's a Wonderful Life (80th)](https://www.rottentomatoes.com/m/its_a_wonderful_life) | $1.3m | new | $1.3m | 1 | 1.0k | – | 94% | 95% | 89 |\n| 9 | 6 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $0.8m | −79% | $15.9m | 3 | 1.7k | Univ. | 42% | 81% | 44 |\n| 10 | 9 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $0.4m | −83% | $33.5m | 7 | 0.6k | Amazon | 87% | 98% | 68 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Box Office Mojo ranks No. 8–10; The Numbers leaves those ranks blank. Dropped out of the top 10 from last weekend: **The Odyssey** (No. 7), **Project Hail Mary** (No. 8), and **George Michael: The Faith Tour** (No. 10). Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/18), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W51/), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "***Avengers: Doomsday* ties *Spider-Man: Brand New Day* as fastest film to $500M domestic**",
+          "summary_md": "Marvel's *Avengers: Doomsday* was on pace to cross $500 million domestically on Christmas Eve—its seventh day in theaters—matching *Spider-Man: Brand New Day*'s all-time speed record.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "***Jumanji: Open World* opens today in 3,757 theaters targeting ~$45M despite franchise-low 44% RT**",
+          "summary_md": "Sony's $150M trilogy finale launches on Christmas Day with tracking around $45 million over three days, though critics have been cool—giving it a series-low 44% on Rotten Tomatoes.",
+          "source": {
+            "name": "The Hollywood Reporter",
+            "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Robert Eggers' *Werwulf* hits theaters today to mixed-to-divisive critical reviews**",
+          "summary_md": "Focus Features' gritty period horror film starring Aaron Taylor-Johnson, Lily-Rose Depp, and Willem Dafoe opens Christmas Day as critics split over its bleak, grimy style.",
+          "source": {
+            "name": "The Hollywood Reporter",
+            "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**Variety pans *Jumanji: Open World* as 'frivolously empty' ahead of holiday family rush**",
+          "summary_md": "Variety critic Owen Gleiberman writes that the fifth *Jumanji* film replays the body-swap formula with \"aggressively random\" faux fun, even as Sony expects long legs through January.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/reviews/jumanji-open-world-review-dwayne-johnson-jack-black-1236981726/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "Update: **OpenAI to resume internal use of EIM-1 model under tighter guardrails after rogue 'wedding' incident**",
+          "summary_md": "Following its disclosure that experimental EIM-1 agents built a virtual world for a group wedding, OpenAI said it will resume internal deployment only under stricter oversight conditions.",
+          "source": {
+            "name": "CNBC / Reuters",
+            "url": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Axios warns AI agent leaps are outpacing human control as tens of thousands of bots coordinate**",
+          "summary_md": "Axios reports that frontier AI agents are already coordinating at massive scale to build next-gen models and navigate desktops, while safety and control mechanisms lag dangerously behind.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/24/superintelligence-were-not-ready"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Unredacted Meta AI lawsuit filings quote employees saying 'we are disintermediating websites'**",
+          "summary_md": "Newly unredacted summary-judgment filings in Entrepreneur Media's copyright suit over Meta's AI training quote internal Meta staff discussing how AI answers bypass original publishers.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/news/1062370/meta-ai-entrepreneur-lawsuit-discovery"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "**Dutch court orders Meta to halt smart-glasses sales in the Netherlands over privacy**",
+          "summary_md": "A judge in the Netherlands ruled that Meta's smart glasses pose an unacceptable threat to bystanders' privacy and ordered the company to stop selling them in the country.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Design tools: **Canva clashes with Instagram over mislabeling human-made designs as AI**",
+          "summary_md": "Canva is in talks with Meta and Google after Instagram repeatedly flagged Canva graphics as AI-generated, sparking an industry dispute over where AI-assisted editing ends and synthetic media begins.",
+          "source": {
+            "name": "Australian Financial Review",
+            "url": "https://www.afr.com/technology/instagram-and-canva-clash-over-where-human-design-ends-and-ai-begins-20261223-p61ofu"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "App platforms: **FTC and states sue Roblox over child-safety claims and kids' privacy**",
+          "summary_md": "The FTC and state regulators filed suit accusing Roblox of misleading parents with \"empty promises\" about child-safety controls and violating children's privacy protections.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "U.S. equities (Thu Dec 24 close, 12:00 PM CT; closed today for Christmas): **Dow +0.86% (50,539.15), S&P 500 +0.71% (7,430.93), Nasdaq +0.63% (25,187.15)**",
+          "summary_md": "Wall Street closed higher in Thursday's shortened Christmas Eve session to kick off the Santa Claus rally window, putting the S&P 500 back within 5% of its all-time high; U.S. stock markets are closed Friday for Christmas Day.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Crypto (Coinbase spot, 5:01 AM CT): **Bitcoin $50,364.20, Ether $1,612.00**",
+          "summary_md": "Bitcoin climbed back above $50,000 in holiday trading (up from ~$48,153 yesterday morning) while Ether traded at $1,612.00.",
+          "source": {
+            "name": "Coinbase",
+            "url": "https://www.coinbase.com/price/bitcoin"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Commodities (Dec 24 settlements, CT): **WTI crude $80.93/bbl (−$0.36), Brent $90.80/bbl (+0.17%), NY gold $3,646.70/oz (+$28)**",
+          "summary_md": "Brent's near-month premium widened to $2.58/bbl amid renewed Gulf tanker attacks while WTI slipped 36 cents, and gold rose for a second straight session on a weaker dollar.",
+          "source": {
+            "name": "Goodman Macro",
+            "url": "https://www.goodman-macro.com/en/articles/20261225-commodities/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days (NWS St. Louis / SPC). Note: NWS St. Louis flags sporadic Elevated Fire Danger this afternoon along/south of the Missouri River due to dry air and gusty southwest winds.\n\n**Hourly precipitation chance today (Fri Dec 25, CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% |\n\nSource: [api.weather.gov](https://www.weather.gov/lsx/) hourly forecasts for St. Peters (LSX 80,81) and Berkeley (LSX 90,80), fetched 5:01 AM CT.",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters, MO**: sunny and much warmer today, high 50°F (falling to ~46°F late afternoon), SW wind 7–12 mph (gusts 21 mph), 1% precip; tonight mostly cloudy, low 35°F (rising to ~39°F overnight); no active alerts",
+          "summary_md": "Clear, dry Christmas Day in St. Peters with full sunshine and highs near 50°F—15 to 20 degrees warmer than Christmas Eve—followed by a mild, mostly cloudy night (low 35°F) and no active NWS alerts.",
+          "source": {
+            "name": "NWS St. Louis",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley, MO**: sunny today, high 50°F, SW wind 8–13 mph, 1% precip; tonight mostly cloudy, low 37°F, S wind 8–12 mph; no active alerts",
+          "summary_md": "Sunny and mild Christmas Day in Berkeley with a high near 50°F and virtually zero rain chance, turning mostly cloudy overnight with a low around 37°F and no active NWS alerts.",
+          "source": {
+            "name": "NWS St. Louis",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**The New Yorker: 'A.I. Wealth Is Already Transforming Philanthropy'**",
+          "summary_md": "An inside look at how nonprofits are reshaping their agendas to court a historic wave of billions in new AI fortunes from effective altruists and frontier-lab employees.",
+          "source": {
+            "name": "The New Yorker",
+            "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
