@@ -141,34 +141,78 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "Wii U lifter watch: no public release of the Oct 2026 Reddit general Wii U lifter on GitHub or r/decomps yet.",
+      "body_md": "**Wii U lifter watch: still not public.** No official PC version of GTA VI has been announced.",
       "items": [
         {
           "id": "E1",
-          "headline_md": "**Switch 2 emulator for PS5 & PS5 Pro (Mariachii Alpha 1.3)**",
-          "summary_md": "Developer mihawk-99 released Alpha 1.3 (01.000.004) of the experimental Switch 2 emulator for jailbroken PS5 and PS5 Pro consoles, adding a native Jardin on-screen keyboard (`swkbd` HLE) controllable with DualSense over live gameplay.",
+          "headline_md": "**Mario Party (N64) on PC (Mario Party: Recompiled v0.2.116)**",
+          "summary_md": "v0.2.116 was released Thursday at 3:48 PM CT and is marked Latest. At high frame rates, a player hit in Coin Block Bash stays where they are, and the coins on the results screen stay beside their numbers. It needs your own USA ROM.",
           "source": {
-            "name": "GitHub (mihawk-99/PS5_Mariachii)",
-            "url": "https://github.com/mihawk-99/PS5_Mariachii/releases"
+            "name": "GitHub",
+            "url": "https://github.com/n64hub/mario-party-recomp/releases/tag/v0.2.116"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E2",
-          "headline_md": "**Mario Party (N64) on PC (Mario Party: Recompiled v0.2.116)**",
-          "summary_md": "Static recompilation project *Mario Party: Recompiled* shipped v0.2.116 late Dec. 24 with high-framerate fixes for Coin Block Bash knockback and results-screen coin alignment (bring your own ROM).",
+          "headline_md": "**Tears of the Kingdom, Switch 2 Edition (Switch 2) on PC (TotK NS2E v0.6.0 and v0.6.1)**",
+          "summary_md": "v0.6.0 is now a real release, published Thursday at 6:13 PM CT. Last evening it was only a tag. v0.6.1 followed at 8:45 PM CT and is marked Latest. Its notes say enemies and other things no longer vanish at random after some play, because the graphics card could draw a model from an old copy of the game's memory.",
           "source": {
-            "name": "GitHub (n64hub/mario-party-recomp)",
-            "url": "https://github.com/n64hub/mario-party-recomp/releases"
+            "name": "GitHub",
+            "url": "https://github.com/conongnang/totk-sw2-recomp/releases/tag/v0.6.1"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E3",
-          "headline_md": "**GameCube & Wii emulator Dolphin (Release 2612)**",
-          "summary_md": "Dolphin's Christmas Day Progress Report details Release 2612, highlighting major CPU JIT optimizations aimed at eliminating the remaining non-shader emulation stutters.",
+          "headline_md": "**Pokémon Pokopia (Switch 2) on PC (Recompia 0.26.1 through 0.26.3)**",
+          "summary_md": "Pre-release 0.26.1 came out Thursday at 6:34 PM CT and 0.26.2 at 7:37 PM CT. 0.26.3 came out at 9:16 PM CT and is marked Latest. The hotfixes say everyone in a co-op world needs the same version, and that 0.26.2 fixes the mouse while Always Display Handy Bag is on, plus Rock Smash on wooden fences and paths.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.26.3"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Super Mario Bros. Wonder (Switch 2) on PC (Wondershot v0.4.0 through v0.4.5)**",
+          "summary_md": "Pre-release v0.4.0 came out Friday at 1:30 AM CT and adds a Mods page in the Builder, on Windows and Linux, with GameBanana browsing and automatic conversion of Switch 1 mods for the Switch 2 Edition. Later builds through v0.4.5 at 4:50 AM CT fix controller navigation on that Mods page.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.4.5"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**Bayonetta 3 (Switch) on PC (Witch Time v1.5.0)**",
+          "summary_md": "v1.5.0 was released Friday at 3:13 AM CT and is marked Latest. Above 60 fps, combos no longer end too soon. It also adds optional ambient occlusion, off by default. The author tested both on Linux with an AMD GPU only.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/Zexyen/Witch-Time/releases/tag/v1.5.0"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E6",
+          "headline_md": "**Mario Kart 8 Deluxe (Switch) on PC (MK8-online 0.9.2)**",
+          "summary_md": "0.9.2 was released Thursday at 11:51 PM CT and is marked Latest. With 5 to 8 players, Player 1 can reassign controllers at character selection. The notes also cover launcher crash details, update cleanup, and starting with an empty Vulkan pipeline cache when the old one can't be read.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/Vnnc1/MK8-online/releases/tag/v0.9.2"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E7",
+          "headline_md": "**GameCube and Wii emulator Dolphin (Release 2612)**",
+          "summary_md": "Dolphin's Christmas Day progress report covers Release 2612, including CPU emulation optimizations aimed at the remaining hitches that are not from shader compilation.",
           "source": {
             "name": "Dolphin Emulator Blog",
             "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/"
@@ -177,11 +221,11 @@
           "details_updated": null
         },
         {
-          "id": "E4",
+          "id": "E8",
           "headline_md": "**SNES emulator Super ZSNES (v0.400)**",
-          "summary_md": "zsKnight released Super ZSNES v0.400 alongside returning co-lead pagefault, introducing a 120Hz+ fluidity mode for smoother scrolling, a major UI overhaul, key combo editor, cheat search, and SPC7100 work.",
+          "summary_md": "zsKnight released Super ZSNES v0.400, with returning co-lead pagefault. The notes list a 120Hz+ fluidity mode, a UI overhaul, a key combo editor, cheat search, and SPC7110 chip emulation.",
           "source": {
-            "name": "itch.io (zsKnight)",
+            "name": "itch.io",
             "url": "https://zsnes.itch.io/super-zsnes-android-apk/devlog/1905994/super-zsnes-v0400-released"
           },
           "details_md": null,
@@ -368,7 +412,7 @@
       "id": "weather",
       "title": "Weather",
       "icon": "🌤️",
-      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days (NWS St. Louis / SPC). Note: NWS St. Louis flags sporadic Elevated Fire Danger this afternoon along/south of the Missouri River due to dry air and gusty southwest winds.\n\n**Hourly precipitation chance today (Fri Dec 25, CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% |\n\nSource: [api.weather.gov](https://www.weather.gov/lsx/) hourly forecasts for St. Peters (LSX 80,81) and Berkeley (LSX 90,80), fetched 5:01 AM CT.",
+      "body_md": "No ice storm or tornado threat for St. Peters or Berkeley. No alerts are active for either city, and NWS St. Louis lists no watches, warnings or advisories for Missouri or Illinois. NWS St. Louis says elevated fire danger may be sporadic this afternoon along and south of the Missouri River, because of dry air and southwest winds. ([NWS St. Louis](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD&format=txt))",
       "items": [
         {
           "id": "X1",
