@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-26",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type `more on G3` (or any code) in chat, or tap **More info** on any item and paste the request in chat, and I'll dig into it.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **Russia resumes missile and drone strikes across Ukraine minutes after Christmas truce expires**",
+          "summary_md": "Ballistic missiles hit Kyiv minutes after the 48-hour ceasefire ended Friday night, killing at least one person and knocking out water across much of the city, with additional strikes reported in Zaporizhzhia, Vinnytsia, and Odessa.",
+          "source": {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cqlyyvv34eydo"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "Update: **FAA reroutes South Florida flights over 'special operations' as U.S. warship spotted off Cuba**",
+          "summary_md": "The FAA rerouted certain South Florida-bound flights through Saturday evening over unspecified special operations after a U.S. Navy warship carrying helicopters was spotted near Cuba's northern coast, drawing a rebuke from China.",
+          "source": {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-26-2026/4171471"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Finland summons Russian ambassador after shooting down likely Russian cruise missile**",
+          "summary_md": "Helsinki demanded an explanation for a Dec. 23 airspace violation in which Finland's air force downed what was very likely an explosives-laden Russian cruise missile near Pyhäjärvi.",
+          "source": {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-26-2026/4171471"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Two oil tankers explode after hitting naval mines east of the Strait of Hormuz, Iran says**",
+          "summary_md": "Iran's Revolutionary Guard reported Friday that two tankers caught fire after striking naval mines east of the Strait of Hormuz, claiming both vessels were conducting oil smuggling.",
+          "source": {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-26-2026/4171471"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**Tokyo and Shanghai stocks dip in quiet Christmas trading while U.S. and European markets rest**",
+          "summary_md": "Japan's Nikkei 225 slipped 0.6% to 60,245.04 and the Shanghai Composite fell 0.8% to 3,557.74 on Friday in thin holiday volume after U.S. indexes wrapped a second straight winning week.",
+          "source": {
+            "name": "AP News",
+            "url": "https://apnews.com/article/stocks-markets-trade-japan-china-christmas-trump-479c58d8cc02b7e8fdba1d3caa8e09d1"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**U.S. and China extend trade truce by six months to July 10, 2027, but tariff exclusions still loom**",
+          "summary_md": "Washington and Beijing extended their trade truce through July 10, 2027, though existing Section 301 tariff exclusions remain scheduled to expire on Jan. 9.",
+          "source": {
+            "name": "SplyLine",
+            "url": "https://splyline.com/issues/2026-12-25-the-truce-got-six-months-the-paperwork/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**U.S. holiday retail sales climb 5.7% year over year, led by an 18.4% surge in electronics and software**",
+          "summary_md": "Preliminary Mastercard SpendingPulse figures for Nov. 1–Dec. 20 (ex-gas and autos) show the strongest holiday retail growth since 2022, with e-commerce up 13.7% versus 2.9% in-store.",
+          "source": {
+            "name": "Investing.com / Reuters",
+            "url": "https://www.investing.com/news/company-news/us-holiday-retail-sales-rise-57-with-electronics-leading-gains-93CH-5100249"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Mobile: **Tencent leads minority investment in *Bridge Race* and *Loop Sort* studio Garawell Games**",
+          "summary_md": "Istanbul-based mobile hitmaker Garawell Games secured a minority investment led by Tencent with Laton Ventures joining, underscoring continued backing for scaled hyper- and hybrid-casual studios.",
+          "source": {
+            "name": "Mobidictum",
+            "url": "https://mobidictum.com/garawell-games-investment-tencent-laton-ventures/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "Mobile: ***Block Blast Lite* launches on iPhone after topping 17.5M Android downloads**",
+          "summary_md": "Hungry Studio brought its stripped-down, low-storage *Block Blast Lite* 8x8 endless puzzle edition to the iOS App Store after passing 17.5 million Android installs since September.",
+          "source": {
+            "name": "Gameforce Mobile",
+            "url": "https://www.gameforcemobile.com/news/6529-block-blast-lite-arrives-on-iphone-after-attracting-more-than-seventeen-million-android-do"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "Mobile: ***SNK Crossover* debuts on Android and iOS in Japan with 50+ arcade fighters**",
+          "summary_md": "INDEXG launched the licensed free-to-play 3D RPG on Dec. 25, uniting characters from *King of Fighters*, *Fatal Fury*, *Samurai Shodown*, and *Metal Slug*.",
+          "source": {
+            "name": "Gameforce Mobile",
+            "url": "https://www.gameforcemobile.com/news/6519-snk-crossover-celebrates-christmas-with-more-than-fifty-legendary-arcade-fighters"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "Watch check: No public release yet for the Oct. 2026 r/decomps general Wii U PowerPC-to-x86 lifter, and no credible GTA VI native-PC recomp or port release.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Conker's Bad Fur Day (N64) on PS5 (Conker's Bad Fur Day Recompiled v00.001.004)**",
+          "summary_md": "DevOldSchool released v00.001.004 of the N64 static recompilation running natively on jailbroken PS5 hardware via RT64 and RADV.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Super Mario 3D Land (3DS) on PS3 (3dland-ps3 v1.2)**",
+          "summary_md": "The PS3 static recompilation updated to v1.2, fixing flickering menus and models, lifting the 30 FPS cap at 1080p, and speeding up 60 FPS recovery.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/jpolo1224/3dland-ps3/releases"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Space Harrier (1985 Arcade) on Android (SH-Touch-Recomp v0.5.3)**",
+          "summary_md": "An open-source static Motorola 68000-to-C++ recompiler brings 60 Hz gameplay (with 90/120 Hz interpolation), 21:9 widescreen, and one-thumb portrait touchpad controls to Android ARM64.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/KlaPeWin/SH-Touch-Recomp"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Breath of Fire III (PS1) on PC (Breath of Fire III Recomp v0.5.0)**",
+          "summary_md": "Version 0.5.0 of the PS1 static recompilation adds French disc compatibility and town warps.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**The Settlers 3 (PC) on Windows and Linux (Trivarda v0.1.4)**",
+          "summary_md": "Trivarda v0.1.4 advances its Rust static recompilation of the 1998 strategy classic, translating it to run natively on Windows and Linux without Wine or an emulator.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E6",
+          "headline_md": "**The Evil Within on Android (The Evil Within Android Recomp dev.17)**",
+          "summary_md": "An unofficial Android ARM64 static recompilation adds on-device runtime generation and now reaches the game's main menu.",
+          "source": {
+            "name": "Emu Radar",
+            "url": "https://emu-radar.customfw.xyz/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, weekend Fri–Sun Dec 18–20, 2026 (Monday actuals, The Numbers / Box Office Mojo)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | new | [Avengers: Doomsday](https://www.rottentomatoes.com/m/avengers_doomsday) | $365.3m | new | $365.3m | 1 | 4.0k | Disney | 39% | 82% | 38 |\n| 2 | new | [Dune: Part Three](https://www.rottentomatoes.com/m/dune_part_three) | $78.0m | new | $78.0m | 1 | 3.6k | WB | 78% | 89% | 67 |\n| 3 | 2 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $6.3m | −53% | $302.2m | 5 | 2.9k | Lionsgate | 66% | 94% | 55 |\n| 4 | 1 🔴⬇ | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $3.3m | −77% | $22.3m | 2 | 2.8k | Angel | 43% | 71% | 30 |\n| 5 | 3 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $2.7m | −55% | $69.1m | 4 | 2.6k | Para. | 37% | 86% | 40 |\n| 6 | 4 🔴⬇ | [Hexed](https://www.rottentomatoes.com/m/hexed_2026) | $1.8m | −60% | $50.9m | 4 | 2.3k | Disney | 69% | 89% | 57 |\n| 7 | 5 🔴⬇ | [Ebenezer](https://www.rottentomatoes.com/m/ebenezer_2026) | $1.5m | −59% | $63.2m | 6 | 1.6k | Para. | 54% | 90% | 46 |\n| 8 | new | [It's a Wonderful Life (80th)](https://www.rottentomatoes.com/m/its_a_wonderful_life) | $1.3m | new | $1.3m | 1 | 1.0k | – | 94% | 95% | 89 |\n| 9 | 6 🔴⬇ | [Violent Night 2](https://www.rottentomatoes.com/m/violent_night_2) | $0.8m | −79% | $15.9m | 3 | 1.7k | Univ. | 42% | 81% | 44 |\n| 10 | 9 🔴⬇ | [I Play Rocky](https://www.rottentomatoes.com/m/i_play_rocky) | $0.4m | −83% | $33.5m | 7 | 0.6k | Amazon | 87% | 98% | 68 |\n\nPrev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. Box Office Mojo ranks No. 8–10; The Numbers leaves those ranks blank. Dropped out of the top 10 from last weekend: **The Odyssey** (No. 7), **Project Hail Mary** (No. 8), and **George Michael: The Faith Tour** (No. 10). Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/18), [Box Office Mojo](https://www.boxofficemojo.com/weekend/2026W51/), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/).",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "***Avengers: Doomsday* scores second-best Christmas Eve ever with $24.2M, hitting $519.2M domestic**",
+          "summary_md": "Only *Star Wars: The Force Awakens* ($27.3M) topped *Doomsday*'s Thursday haul, pushing Marvel's tentpole to $519.2M after seven days as the third-highest domestic grosser of 2026.",
+          "source": {
+            "name": "The Hollywood Reporter",
+            "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "***Jumanji: Open World* unboxes $5.6M in Thursday previews ahead of ~$45M Christmas weekend target**",
+          "summary_md": "Sony's $150M franchise entry rolled into 3,757 theaters Friday on pace with studio projections despite its franchise-low 44% Rotten Tomatoes critics score.",
+          "source": {
+            "name": "The Hollywood Reporter",
+            "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Holiday counterprogramming *Werwulf* ($2.3M) and *Mr. Irrelevant* ($1.1M) post solid previews and strong scores**",
+          "summary_md": "Robert Eggers' *Werwulf* (80% RT / 82% audience) is eyeing a high-teens weekend, while David Corenswet's NFL drama *Mr. Irrelevant* (90% RT / 94% audience) targets ~$9M.",
+          "source": {
+            "name": "The Hollywood Reporter",
+            "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "***Doomsday*, *Dune: Part Three*, and *Jumanji* could push Dec. 25–27 past $297M for a Christmas record**",
+          "summary_md": "With Christmas landing on a Friday and *Doomsday* coming off a record $47.2M Monday and $43.5M Tuesday, Deadline projects a historic $297M+ holiday frame.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-jumanji-projection-1237257257/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**Nvidia plans to become a frontier AI model company across five open model families, Jensen Huang says**",
+          "summary_md": "Huang said Nvidia will build frontier models alongside its chips, spanning Nemotron (language), Cosmos (physical AI), Groot (humanoids), Alpamayo (driving), and BioNeMo (biology).",
+          "source": {
+            "name": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/nvidia-plans-frontier-ai-model-company/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Suspected AI-assisted hack on South Korea's customs portal may have exposed 860,000 travelers' data**",
+          "summary_md": "South Korea's Customs Service blocked abnormal access to its online traveler declaration site after a suspected AI-assisted breach potentially leaked names, birth dates, and partial passport numbers.",
+          "source": {
+            "name": "Al Jazeera / Reuters",
+            "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Anthropic's Claude Opus 5.6 spots evidence of a 1968 nuclear test in archival Apollo 8 photos**",
+          "summary_md": "Analyzing historical Apollo 8 imagery alongside corrected spacecraft trajectory records, Opus 5.6 uncovered nuclear test site evidence that had gone unnoticed for decades.",
+          "source": {
+            "name": "Neural Wire",
+            "url": "https://neuralwire.co/articles/dec-25-afternoon-wire-up-nvidia-pivots-to-ai-models-regulation-concerns-and-more/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "Ad monetization: **Meta rolls out iOS ad-revenue optimization for mobile game campaigns during Q5**",
+          "summary_md": "Meta's 2026 Q5 mobile-game marketing guide confirms iOS publishers can target players likely to generate higher in-app ad revenue (not just IAPs) as post-Dec. 21 CPMs hit seasonal lows.",
+          "source": {
+            "name": "Meta Business",
+            "url": "https://business.meta.com/news/q5marketing-for-mobile-game-developers-2026-updates/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "Search ads: **Google tests stripping descriptions out of mobile sponsored search results**",
+          "summary_md": "Google is testing a minimalist mobile ad unit showing only the site icon, name, URL breadcrumb, and headline while removing the descriptive text snippet.",
+          "source": {
+            "name": "Search Engine Watch",
+            "url": "https://searchenginewatch.com/google-tests-sponsored-results-without-descriptions/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T3",
+          "headline_md": "Cybersecurity: **Japan portal breach may have leaked IDs and bank accounts affecting up to 300,000 people**",
+          "summary_md": "Japanese officials said Friday that unauthorized access to a government portal may have exposed national ID numbers of ~9,000 residents and bank account numbers of ~11,000.",
+          "source": {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-26-2026/4171471"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Equities (U.S. closed Fri–Sat; last close Thu Dec 24, 12:00 PM CT): **Dow 50,539.15 (+0.86%), S&P 500 7,430.93 (+0.71%), Nasdaq 25,187.15 (+0.63%)**",
+          "summary_md": "U.S. and European exchanges were closed Friday for Christmas; in Asia's Friday session, Tokyo's Nikkei 225 fell 0.6% to 60,245.04 and Shanghai dropped 0.8% to 3,557.74.",
+          "source": {
+            "name": "AP News",
+            "url": "https://apnews.com/article/stocks-markets-trade-japan-china-christmas-trump-479c58d8cc02b7e8fdba1d3caa8e09d1"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Crypto (Coinbase spot, 5:12 AM CT): **Bitcoin $49,367.73, Ether $1,575.15**",
+          "summary_md": "Bitcoin dipped below $50,000 (down ~$996 from Christmas morning's $50,364.20) while Ether eased ~$37 from $1,612.00 in quiet holiday trading.",
+          "source": {
+            "name": "Coinbase",
+            "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Oil (pre-holiday settlement, quoted Dec 25 CT): **Brent crude $90.80/bbl (+0.7%), WTI crude $80.93/bbl (−0.44%)**",
+          "summary_md": "Crude settled roughly flat for the week ahead of the Christmas closure as Trump's signal against immediate military action on Iran offset escalating Strait of Hormuz ship attacks.",
+          "source": {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days (NWS/SPC/WPC).\n\n**Hourly precipitation chance today (Sat Dec 26, CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 6% | 10% | 15% 🌧 | 22% 🌧 | 24% 🌧 |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 5% | 9% | 15% 🌧 | 22% 🌧 | 26% 🌧 |\n\nSource: [NWS api.weather.gov](https://api.weather.gov/) hourly forecast, fetched 5:10 AM CT Sat Dec 26, 2026 (all times CT).",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters, MO**: partly sunny today, high 52°F, S wind 3–7 mph, 0% daytime precip; tonight mostly cloudy, 20% slight chance of light rain 9:00 PM–1:00 AM CT, low 35°F; no active alerts",
+          "summary_md": "Mild and dry through the daylight hours before a weak front brings a slight chance of light rain late tonight; no active NWS alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley, MO**: mostly cloudy today, high 52°F (falling to ~48°F late afternoon), S wind 8 mph, 0% daytime precip; tonight cloudy, 30% chance of light rain 9:00 PM–3:00 AM CT, low 37°F; no active alerts",
+          "summary_md": "Seasonably mild with increasing clouds today and light rain possible late tonight into early Sunday morning; no active NWS alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**WIRED: \"'Pervert Glasses' Are Just the Start of the Wearable Surveillance Nightmare\"**",
+          "summary_md": "A sharp year-end look at how Meta's Ray-Bans brought always-on eye-level cameras into the mainstream in 2026 and why rival wearables are forcing a broader reckoning over everyday privacy.",
+          "source": {
+            "name": "WIRED",
+            "url": "https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
