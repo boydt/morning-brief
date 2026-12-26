@@ -141,70 +141,136 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "Watch check: No public release yet for the Oct. 2026 r/decomps general Wii U PowerPC-to-x86 lifter, and no credible GTA VI native-PC recomp or port release.",
+      "body_md": "No official Rockstar or Take-Two PC version of GTA VI has been announced.",
       "items": [
         {
           "id": "E1",
-          "headline_md": "**Conker's Bad Fur Day (N64) on PS5 (Conker's Bad Fur Day Recompiled v00.001.004)**",
-          "summary_md": "DevOldSchool released v00.001.004 of the N64 static recompilation running natively on jailbroken PS5 hardware via RT64 and RADV.",
+          "headline_md": "**Super Mario 3D Land (3DS) on PS3 (3dland-ps3 v1.2)**",
+          "summary_md": "Released Friday, Dec. 25 at 5:30 PM CT, marked Latest. The notes say flickering menus and models are fixed, 1080p is no longer held to 30 FPS, and 60 FPS mode returns to 60 within seconds once a scene is light enough.",
           "source": {
-            "name": "Emu Radar",
-            "url": "https://emu-radar.customfw.xyz/"
+            "name": "GitHub",
+            "url": "https://github.com/jpolo1224/3dland-ps3/releases/tag/1.2"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E2",
-          "headline_md": "**Super Mario 3D Land (3DS) on PS3 (3dland-ps3 v1.2)**",
-          "summary_md": "The PS3 static recompilation updated to v1.2, fixing flickering menus and models, lifting the 30 FPS cap at 1080p, and speeding up 60 FPS recovery.",
+          "headline_md": "**Space Harrier (1985 arcade) on Android (SH-Touch-Recomp v0.5.3)**",
+          "summary_md": "Released Friday, Dec. 25 at 8:24 AM CT, marked Latest. The notes say it fixes a one-pixel seam at the road edges in widescreen. This release is an Android APK only.",
           "source": {
             "name": "GitHub",
-            "url": "https://github.com/jpolo1224/3dland-ps3/releases"
+            "url": "https://github.com/KlaPeWin/SH-Touch-Recomp/releases/tag/v0.5.3"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E3",
-          "headline_md": "**Space Harrier (1985 Arcade) on Android (SH-Touch-Recomp v0.5.3)**",
-          "summary_md": "An open-source static Motorola 68000-to-C++ recompiler brings 60 Hz gameplay (with 90/120 Hz interpolation), 21:9 widescreen, and one-thumb portrait touchpad controls to Android ARM64.",
+          "headline_md": "**Breath of Fire III (PS1) on PC (Breath of Fire III Recomp)**",
+          "summary_md": "v0.4.0, Friday, Dec. 25 at 8:52 PM CT, adds the Japanese disc. v0.5.0, Saturday, Dec. 26 at 2:35 AM CT, adds the French disc and warps to visited towns. The notes say both discs run on Windows, Linux, and Android.",
           "source": {
             "name": "GitHub",
-            "url": "https://github.com/KlaPeWin/SH-Touch-Recomp"
+            "url": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/tag/v0.5.0"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E4",
-          "headline_md": "**Breath of Fire III (PS1) on PC (Breath of Fire III Recomp v0.5.0)**",
-          "summary_md": "Version 0.5.0 of the PS1 static recompilation adds French disc compatibility and town warps.",
+          "headline_md": "**The Settlers 3 (PC) on Windows and Linux (Trivarda)**",
+          "summary_md": "v0.1.4 came out Friday, Dec. 25 at 7:07 PM CT. v0.1.6 followed Saturday, Dec. 26 at 4:43 AM CT, marked Latest. The v0.1.6 notes say the game's music device is now in the runtime, while the tutorial battle and the Linux audio output are still unverified. Author notes.",
           "source": {
-            "name": "Emu Radar",
-            "url": "https://emu-radar.customfw.xyz/"
+            "name": "GitHub",
+            "url": "https://github.com/pietrondo/trivarda/releases/tag/v0.1.6"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E5",
-          "headline_md": "**The Settlers 3 (PC) on Windows and Linux (Trivarda v0.1.4)**",
-          "summary_md": "Trivarda v0.1.4 advances its Rust static recompilation of the 1998 strategy classic, translating it to run natively on Windows and Linux without Wine or an emulator.",
+          "headline_md": "**Pokémon Pokopia (Switch 2) on PC (Recompia)**",
+          "summary_md": "Stable v0.27.0, Friday, Dec. 25 at 10:20 PM CT, brings the new launcher. v0.27.1, Saturday, Dec. 26 at 2:06 AM CT, fixes the launcher closing on every start on Macs and adds themes. v0.27.2, Saturday at 2:13 AM CT, marked Latest, fixes a co-op startup problem when copying older saves and adds Recompia Events. Everyone in a co-op world needs the same version.",
           "source": {
-            "name": "Emu Radar",
-            "url": "https://emu-radar.customfw.xyz/"
+            "name": "GitHub",
+            "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.27.2"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E6",
-          "headline_md": "**The Evil Within on Android (The Evil Within Android Recomp dev.17)**",
-          "summary_md": "An unofficial Android ARM64 static recompilation adds on-device runtime generation and now reaches the game's main menu.",
+          "headline_md": "**Breath of the Wild (Wii U) on PC (Sheikah Recomp v0.1.2)**",
+          "summary_md": "Released Friday, Dec. 25 at 7:40 PM CT, marked Latest. It can bring a save over from the zip build, fixes mods that bring their own flag files such as the BOTW Randomizer, and fills 16:10 and 4:3 screens on the title screen and menus.",
           "source": {
-            "name": "Emu Radar",
-            "url": "https://emu-radar.customfw.xyz/"
+            "name": "GitHub",
+            "url": "https://github.com/fudwtf/Sheikah-Recomp/releases/tag/v0.1.2"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E7",
+          "headline_md": "**GTA VI (Xbox Series) on PC (Pivo v1.8.0)**",
+          "summary_md": "Released Friday, Dec. 25 at 6:42 PM CT, marked Latest. The notes say the runtime is rebased onto VODKA 0.9.2. This is an unvetted VODKA fork, not an official PC version.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/sunsetcomp/Pivo/releases/tag/v1.8.0"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E8",
+          "headline_md": "**GTA VI (Xbox Series) on PC (Tequila)**",
+          "summary_md": "v0.7.0, Friday, Dec. 25 at 8:05 PM CT, adds an experimental native PC renderer, off by default. The author measured 42.1 FPS against 30.0 for the classic version on one RTX 4080 SUPER PC. v0.7.1, Friday at 11:30 PM CT, marked Latest, puts the native version's files in the update. NVIDIA RTX only. Unofficial compatibility layer, not an official PC release.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/recompdev/tequila/releases/tag/v0.7.1"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E9",
+          "headline_md": "**Tears of the Kingdom (Switch) on Android (TOTKDroid v0.6.1-beta)**",
+          "summary_md": "Pre-release Friday, Dec. 25 at 8:59 PM CT. The notes say it fixes ground that disappears in the Depths and a close when activating a lightroot, on phones with a Mali GPU. Tested on the author's Mali-G68.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/mamcjr/TOTKDroid/releases/tag/v0.6.1-beta"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E10",
+          "headline_md": "**FAST Fusion (Switch 2) on PC (FZFr v1.0.19)**",
+          "summary_md": "Released Saturday, Dec. 26 at 3:17 AM CT. The notes say it fixes distant shadows that could be missing for a whole race. The author checked only Kuiper Outpost on Linux, and did not test Windows for this version.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/Mcm190/FZFr/releases/tag/v1.0.19"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E11",
+          "headline_md": "**Killzone 2 (PS3) on PC (K2XPC v1.1.1)**",
+          "summary_md": "Released Saturday, Dec. 26 at 4:48 AM CT. The author says big fights on an LCD Steam Deck went from 34 to 46 FPS, and adds button remapping and a modern control preset. Author notes.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/dodoflump/K2XPC/releases/tag/v1.1.1"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E12",
+          "headline_md": "**PS5 emulator KytyPlus v8.9**",
+          "summary_md": "Released Friday, Dec. 25 at 6:10 PM CT, marked Latest. The release page only warns that the Windows build is unsigned. The compare since v8.8 lists a timed-wait fix, loading every shipped title preset, and WWE 2K26 draw fixes.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/Coder787-source/KytyPlus/releases/tag/v8.9"
           },
           "details_md": null,
           "details_updated": null
