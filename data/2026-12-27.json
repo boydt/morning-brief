@@ -12,7 +12,7 @@
         {
           "id": "W1",
           "headline_md": "**Hezbollah confirms its top military commander, Bilal Abu Issa, was killed in an Israeli airstrike south of Beirut**",
-          "summary_md": "It was Israel's first strike near the Lebanese capital in months; Israel says Abu Issa was rebuilding Hezbollah's military capabilities.",
+          "summary_md": "The BBC says it is Israel's most significant attack on Hezbollah since Gadi Eisenkot replaced Benjamin Netanyahu as prime minister this month. Israel accused Abu Issa of directing combat operations and of Hezbollah's force buildup and reconstruction.",
           "source": {
             "name": "BBC",
             "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
@@ -22,7 +22,7 @@
         },
         {
           "id": "W2",
-          "headline_md": "Update: **Russian missiles hit Kyiv about an hour after the Christmas truce ended, killing 1 and wounding 13**",
+          "headline_md": "Update: **Russian missiles hit Kyiv about an hour after the Christmas truce ended, killing 1 and wounding more than a dozen**",
           "summary_md": "Finland also said a Russian military aircraft may have violated its airspace, days after it downed a suspected Russian cruise missile.",
           "source": {
             "name": "AP",
@@ -73,20 +73,9 @@
       "body_md": "Holiday-thin news day; U.S. markets were closed Friday.",
       "items": [
         {
-          "id": "B1",
-          "headline_md": "**Trump says he'll sign the bill curbing China's access to advanced U.S. computing chips**",
-          "summary_md": "He said he'd still use the presidential discretion the bill allows to decide which chips can be sold.",
-          "source": {
-            "name": "AP",
-            "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1"
-          },
-          "details_md": null,
-          "details_updated": null
-        },
-        {
           "id": "B2",
-          "headline_md": "**Some retailers cut costs and redesigned products to avoid holiday price hikes for price-sensitive shoppers**",
-          "summary_md": "Higher gas prices and shipping costs tied to the U.S. war with Iran squeezed budgets this season.",
+          "headline_md": "**Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers**",
+          "summary_md": "AP's story follows shoppers squeezed by higher gasoline prices this holiday season.",
           "source": {
             "name": "AP",
             "url": "https://apnews.com/article/holiday-shopping-prices-increase-consumer-sentiment-eefe2bf81647a25d8d25599efce0ee55"
@@ -114,17 +103,6 @@
       "body_md": null,
       "items": [
         {
-          "id": "G1",
-          "headline_md": "Mobile: **Moon Active enters the sort-puzzle genre with *Sort Perfect***",
-          "summary_md": "Players group objects into categories to clear colorful scenes, a casual format close to hyper-casual sort games.",
-          "source": {
-            "name": "PocketGamer.biz",
-            "url": "https://www.pocketgamer.biz/moon-active-enters-sort-puzzle-genre-with-sort-perfect/"
-          },
-          "details_md": null,
-          "details_updated": null
-        },
-        {
           "id": "G2",
           "headline_md": "Mobile: **Level Infinite and Gameloft will shut down *Gangstar Mirage City* on Feb 22, 2027**",
           "summary_md": "It ends service less than a year after launch, in all supported markets.",
@@ -138,7 +116,7 @@
         {
           "id": "G3",
           "headline_md": "**Fortnite officially announces a *Lord of the Rings* crossover**",
-          "summary_md": "Epic's trailer says the LOTR items are coming to the Fortnite Shop soon.",
+          "summary_md": "Epic confirmed the collaboration is happening soon. The trailer shows Gandalf, Aragorn, Sauron, Legolas and Gollum.",
           "source": {
             "name": "Polygon",
             "url": "https://www.polygon.com/fortnite-lord-of-the-rings-announcement-trailer-lotr-collab/"
@@ -152,12 +130,12 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "Wii U lifter watch: no public general Wii U lifter repo or release found on GitHub today (searched \"Wii U lifter\", \"WiiU recomp\", \"Wii U static recompilation\"). r/decomps and r/emulation returned errors (429) today, so Reddit wasn't checked.",
+      "body_md": "No official Rockstar or Take-Two PC version of GTA VI has been announced.",
       "items": [
         {
           "id": "E1",
-          "headline_md": "**Xenoblade Chronicles 2 (Switch 2 Edition) on PC (XC2 NS2 Recomp v0.6.0)**",
-          "summary_md": "New \"The Conduit Opens\" release of the static recompilation to Windows + Vulkan, published 4:34 AM CT today.",
+          "headline_md": "**Xenoblade Chronicles 2 (Switch 2 Edition) on PC (XC2 NS2 Recomp):** [v0.6.0](https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.6.0)",
+          "summary_md": "Published Sunday at 4:34 AM CT, marked Latest. It adds a companion suite opened with F2: multi-slot saves, a world codex, a model and voice studio, and a fitting room, plus stability and display fixes.",
           "source": {
             "name": "GitHub",
             "url": "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.6.0"
@@ -167,8 +145,8 @@
         },
         {
           "id": "E2",
-          "headline_md": "**Mario Kart World (Switch 2) on PC (mkw-recomp v0.1.28)**",
-          "summary_md": "Fixes dark terrain on 4–6 GB cards, AMD integrated GPUs and Steam Deck, and fixes two memory leaks (3:47 AM CT today).",
+          "headline_md": "**Mario Kart World (Switch 2) on PC (mkw-recomp):** [v0.1.28](https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.28)",
+          "summary_md": "Published Sunday at 3:47 AM CT. It fixes dark terrain on 4–6 GB cards, AMD integrated GPUs and the Steam Deck, puts grass and flowers back, and fixes two memory leaks. It also adds stereoscopic 3D, off by default.",
           "source": {
             "name": "GitHub",
             "url": "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.28"
@@ -178,19 +156,41 @@
         },
         {
           "id": "E3",
-          "headline_md": "Update: **GTA VI (Xbox Series) on PC (Tequila v0.7.2)**",
-          "summary_md": "Adds trophies, fixes for the native PC version and a new Mods page; NVIDIA RTX only (6:19 PM CT Sat).",
+          "headline_md": "**Pokémon Pokopia (Switch 2) on PC (Recompia):** [v0.28.3](https://github.com/Dittobyte/Recompia/releases/tag/v0.28.3)",
+          "summary_md": "Published Saturday at 11:53 PM CT. Four-player co-op is experimental and off by default; the normal limit stays at three. An earlier experimental four-player co-op alpha for Windows came out Saturday at 7:20 PM CT.",
           "source": {
             "name": "GitHub",
-            "url": "https://github.com/recompdev/tequila/releases/tag/v0.7.2"
+            "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.3"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E4",
-          "headline_md": "**Gran Turismo 4 (PS2) on PC (GT4 ReGPU 0.10.12 beta)**",
-          "summary_md": "The decomp-based native port fixes broken textures, a Valencia crash, big grids, replays and wheel setup.",
+          "headline_md": "**Super Mario Bros. Wonder (Switch 2) on PC (Wondershot):** [v0.5.5](https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.5.5)",
+          "summary_md": "Published Sunday at 1:31 AM CT. Online campaign rooms need everyone on v0.5.5. The old Instant input mode is now called Rollback and is experimental.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.5.5"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**Super Mario Maker 2 on PC (SMM2 Recomp):** [v0.8.5](https://github.com/smm2recomp/smm2recomp/releases/tag/v0.8.5)",
+          "summary_md": "Published Sunday at 3:46 AM CT. It adds TV out on iPhone and iPad, fewer shader hitches, and a co-op restart fix. The notes say this release does not change the game code.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/smm2recomp/smm2recomp/releases/tag/v0.8.5"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E6",
+          "headline_md": "**Gran Turismo 4 (PS2) on PC (GT4 ReGPU):** [0.10.12 beta](https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/releases/tag/v0.10.12-beta)",
+          "summary_md": "Published Sunday at 1:26 AM CT. It fixes broken textures, a Valencia crash, cars beside their grid boxes, replays, and wheel setup.",
           "source": {
             "name": "GitHub",
             "url": "https://github.com/zer0ducksgiven/Gran-Turismo-4-ReGPU/releases/tag/v0.10.12-beta"
@@ -199,9 +199,53 @@
           "details_updated": null
         },
         {
-          "id": "E5",
-          "headline_md": "**Halo 2 (original Xbox) on PC and Android (halo2-decompiled test builds)**",
-          "summary_md": "New Windows test build 22 and Android test build 14 of the native port, built from the completed decompilation (posted overnight).",
+          "id": "E7",
+          "headline_md": "**Killzone 2 (PS3) on PC (K2XPC):** [v1.1.2](https://github.com/dodoflump/K2XPC/releases/tag/v1.1.2)",
+          "summary_md": "Published Saturday at 11:39 PM CT. It fixes a crash after the cart ride in Tharsis Refinery and getting stuck at the airlock, and moves Use on the modern preset.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/dodoflump/K2XPC/releases/tag/v1.1.2"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E8",
+          "headline_md": "**Yoshi's Crafted World (Switch) on PC (CraftedRecomp):** [v0.2.2](https://github.com/kirianL/CraftedRecomp/releases/tag/v0.2.2)",
+          "summary_md": "Published Saturday at 10:10 PM CT. It fixes a Windows freeze when switching to fullscreen or changing resolution with VSync off on NVIDIA Vulkan, and adds a depth-of-field setting, off by default.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/kirianL/CraftedRecomp/releases/tag/v0.2.2"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E9",
+          "headline_md": "**P.T. (PS4) on PC:** [v1.1.6](https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.6)",
+          "summary_md": "Published Saturday at 7:05 PM CT. The Concept Movie loop loads faster, fits textures to free video memory, and the classroom door can no longer leave you stuck.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/LoreanXavier/pt-pc/releases/tag/v1.1.6"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E10",
+          "headline_md": "**Demon's Souls (PS5) on Apple Silicon Mac (Boletarian Apple):** [v0.1.7](https://github.com/satperm/boletarian-apple/releases/tag/v0.1.7)",
+          "summary_md": "Published Sunday at 1:42 AM CT. The author says a first session is smoother because more shaders are prepared ahead of play, and reports a small speed gain where the graphics chip is the limit. Still an early Mac port.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/satperm/boletarian-apple/releases/tag/v0.1.7"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E11",
+          "headline_md": "**Halo 2 (original Xbox) on Windows and Android:** [Windows test build 22](https://github.com/kirklandsig/halo2-decompiled/releases/tag/port-test-windows-2026-12-27) and [Android test build 14](https://github.com/kirklandsig/halo2-decompiled/releases/tag/port-test-android-2026-12-27)",
+          "summary_md": "Both are pre-releases, published Sunday at 12:26 AM CT and 12:25 AM CT. Windows build 22 tells apart two saves of one name and tightens match protection. Android build 14 turns the camera at full speed in every direction. These are still early test builds.",
           "source": {
             "name": "GitHub",
             "url": "https://github.com/kirklandsig/halo2-decompiled/releases/tag/port-test-windows-2026-12-27"
@@ -210,12 +254,56 @@
           "details_updated": null
         },
         {
-          "id": "E6",
-          "headline_md": "**Paper Mario: Color Splash and Sonic Boom: Rise of Lyric (Wii U) on PC (Project Lumen Etherion v1.0.2 / Project Boom Boom Boom v0.3.0)**",
-          "summary_md": "Both new Wii U static recomps got RecompLauncher setup fixes on Dec 26.",
+          "id": "E12",
+          "headline_md": "**Paper Mario: Color Splash (Wii U) on PC (Project Lumen Etherion):** [v1.0.2](https://github.com/Kaito-Shirakumo/Project-Lumen-Etherion/releases/tag/v1.0.2)",
+          "summary_md": "Published Saturday at 5:29 AM CT. The notes describe a RecompLauncher setup fix. **Sonic Boom: Rise of Lyric (Wii U) on PC (Project Boom Boom Boom):** [v0.3.0](https://github.com/Kaito-Shirakumo/Project-Boom-Boom-Boom-Recompiled/releases/tag/v0.3.0) at 4:48 AM CT Saturday is the same kind of RecompLauncher setup fix.",
           "source": {
             "name": "GitHub",
             "url": "https://github.com/Kaito-Shirakumo/Project-Lumen-Etherion/releases/tag/v1.0.2"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E13",
+          "headline_md": "**GTA VI (Xbox Series) on PC (Tequila):** [v0.7.2](https://github.com/recompdev/tequila/releases/tag/v0.7.2)",
+          "summary_md": "Published Saturday at 6:19 PM CT. It adds trophies, fixes for the native PC version, and a Mods page. NVIDIA RTX only. This is an unofficial compatibility layer.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/recompdev/tequila/releases/tag/v0.7.2"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E14",
+          "headline_md": "**GTA VI (Xbox Series) on PC (FluidPort):** [v1.1.2](https://github.com/heska99999-ai/FluidPort/releases/tag/v1.1.2), [v1.2.0](https://github.com/heska99999-ai/FluidPort/releases/tag/v1.2.0) and [v1.2.1](https://github.com/heska99999-ai/FluidPort/releases/tag/v1.2.1)",
+          "summary_md": "Published Saturday at 6:07 PM, 7:33 PM and 9:15 PM CT. v1.1.2 redesigns the launcher. v1.2.0 redesigns the in-game F10 menu and adds radio subtitles. v1.2.1 is a city streaming fix and subtitle change. Unvetted.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/heska99999-ai/FluidPort/releases/tag/v1.2.1"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E15",
+          "headline_md": "**GTA VI (Xbox Series) on PC (R&S Studio):** [v0.9.4](https://github.com/Rinlong/rs-studio/releases/tag/v0.9.4)",
+          "summary_md": "Published Saturday at 10:16 PM CT. The notes say the native PC renderer is now on by default. Unvetted.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/Rinlong/rs-studio/releases/tag/v0.9.4"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E16",
+          "headline_md": "**GTA VI (Xbox Series) on PC (LinkoArts / LA-Port):** launcher [v0.8.50](https://github.com/linkoovosh/LA-Port/releases/tag/launcher-v0.8.50)",
+          "summary_md": "Published Sunday at 2:53 AM CT. Crash reports arrive again, frame generation no longer turns itself on, and the NVIDIA driver crash is still not fixed. Unvetted.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/linkoovosh/LA-Port/releases/tag/launcher-v0.8.50"
           },
           "details_md": null,
           "details_updated": null
@@ -275,7 +363,7 @@
         {
           "id": "V5",
           "headline_md": "**Robert Eggers' *Werwulf* is tracking about $18M in fourth place with a B CinemaScore**",
-          "summary_md": "Opening day was $9.25M, at the high end of its $17M forecast, on a $50M net budget.",
+          "summary_md": "Opening day was $9.25M, ahead of the lower end of its $17M forecast, on a $50M net budget.",
           "source": {
             "name": "Deadline",
             "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"
@@ -353,22 +441,11 @@
       "items": [
         {
           "id": "M1",
-          "headline_md": "Crypto (Coinbase spot, 5:06 AM CT): **Bitcoin $49,861.79, Ether $1,596.04**",
-          "summary_md": "Bitcoin is up about 0.9% from Saturday's close of $49,306.39, per Exa's BTC/USD minute data.",
+          "headline_md": "Crypto (Coinbase spot, 5:10 AM CT): **Bitcoin $49,781.66, Ether $1,593.00**",
+          "summary_md": "Saturday morning's brief had Bitcoin at $49,367.73 and Ether at $1,575.15.",
           "source": {
             "name": "Coinbase",
             "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
-          },
-          "details_md": null,
-          "details_updated": null
-        },
-        {
-          "id": "M2",
-          "headline_md": "Asia: **Tokyo and Shanghai shares slipped in thin holiday trading after U.S. stocks posted a second straight winning week**",
-          "summary_md": "Most other Asian markets and U.S./European markets were closed Friday.",
-          "source": {
-            "name": "AP",
-            "url": "https://apnews.com/business"
           },
           "details_md": null,
           "details_updated": null
@@ -379,7 +456,7 @@
       "id": "weather",
       "title": "Weather",
       "icon": "🌤️",
-      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days (NWS LSX discussion: minimal precipitation chances all week; SPC: no severe storms expected Days 1–3).\n\n**Hourly precipitation chance today (Sun Dec 27, CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 2% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 3% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\nSource: [NWS api.weather.gov hourly forecast](https://api.weather.gov/gridpoints/LSX/) (probabilityOfPrecipitation), fetched about 5:05 AM CT.",
+      "body_md": "No ice storm or tornado threat for St. Peters or Berkeley, and no alerts are active for either city. ([NWS St. Louis](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD&format=txt))",
       "items": [
         {
           "id": "X1",
