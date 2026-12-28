@@ -15,7 +15,7 @@
           "summary_md": "Trump said early Monday that U.S. jets destroyed four facilities suspected of housing attack drones; AP reports he named a military facility and naval shipyard at the Port of Havana, a major escalation of the pressure campaign.",
           "source": {
             "name": "Axios",
-            "url": "https://www.axios.com/world/2026/12/28"
+            "url": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones"
           },
           "details_md": null,
           "details_updated": null
@@ -26,7 +26,7 @@
           "summary_md": "A written message sent earlier this month proposed direct talks \"within days,\" in what Axios calls a last-ditch bid to avoid a resumption of the war.",
           "source": {
             "name": "Axios",
-            "url": "https://www.axios.com/world/2026/12/28"
+            "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
           },
           "details_md": null,
           "details_updated": null
@@ -37,7 +37,7 @@
           "summary_md": "The announcement Sunday escalates the administration's campaign against the Somali American community and could cut off support to relatives overseas.",
           "source": {
             "name": "Axios",
-            "url": "https://www.axios.com/world/2026/12/28"
+            "url": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism"
           },
           "details_md": null,
           "details_updated": null
@@ -56,7 +56,7 @@
           "summary_md": "Reversing his pledge to sign the Export Controls Modernization Act, Trump didn't say he'd veto it, so it becomes law without his signature.",
           "source": {
             "name": "Axios",
-            "url": "https://www.axios.com/business/2026/12/28"
+            "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
           },
           "details_md": null,
           "details_updated": null
@@ -152,15 +152,15 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "**Wii U lifter watch: still not public.** u/Mindstormman's GitHub still shows 0 public repos, and a GitHub search of Wii U recomp repos created since Dec 20 found only game-specific projects. No official PC version of GTA VI has been announced.",
+      "body_md": "No official Rockstar or Take-Two PC version of GTA VI has been announced.",
       "items": [
         {
           "id": "E1",
-          "headline_md": "**Final Fantasy X (PS2) on PC (FFX Recomp)** adds optional HD graphics and 60 FPS",
-          "summary_md": "Squall1904's native port of the original PS2 version gets HD rendering and smoother motion in its latest update.",
+          "headline_md": "**Final Fantasy X (PS2) on PC (FFX Recomp)** v1.0.13 adds optional HD graphics and 60 FPS",
+          "summary_md": "Published Saturday at 12:57 PM CT. Optional HD scenery, films, text and menus, plus optional 60 FPS that adds frames without speeding up the game. A later release, [v1.0.14](https://github.com/Squall1904/ffx-recomp/releases/tag/v1.0.14), came out Sunday at 7:16 PM CT and adds Japanese voices and cross-save between language discs. It needs your own European PS2 disc.",
           "source": {
-            "name": "GenerationAmiga",
-            "url": "https://www.generationamiga.com/2026/12/27/final-fantasy-xs-original-ps2-version-gets-a-native-pc-port-with-hd-graphics-and-60-fps/"
+            "name": "GitHub",
+            "url": "https://github.com/Squall1904/ffx-recomp/releases/tag/v1.0.13"
           },
           "details_md": null,
           "details_updated": null
@@ -226,7 +226,7 @@
       "id": "movies",
       "title": "Movies",
       "icon": "🎬",
-      "body_md": "**Domestic top 10, Christmas weekend Fri–Sun Dec 25–27, 2026 (Sunday estimates, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [Avengers: Doomsday](https://www.rottentomatoes.com/m/avengers_doomsday) | $118.0m | −68% | $637.2m | 2 | 4.0k | Disney | 39% | 80% | 38 |\n| 2 | new | [Jumanji: Open World](https://www.rottentomatoes.com/m/jumanji_open_world) | $56.0m | new | $56.0m | 1 | 3.8k | Sony | 44% | 78% | 43 |\n| 3 | 2 🔴⬇ | [Dune: Part Three](https://www.rottentomatoes.com/m/dune_part_three) | $39.3m | −50% | $156.1m | 2 | 3.6k | WB | 77% | 88% | 67 |\n| 4 | new | [Werwulf](https://www.rottentomatoes.com/m/werwulf) | $20.0m | new | $20.0m | 1 | 2.7k | Focus | 80% | 76% | 66 |\n| 5 | new | [The Angry Birds Movie 3](https://www.rottentomatoes.com/m/the_angry_birds_movie_3) | $9.7m | new | $16.9m | 1 | 3.1k | Para. | 25% | 82% | 38 |\n| 6 | new | [Mr. Irrelevant](https://www.rottentomatoes.com/m/mr_irrelevant) | $9.5m | new | $9.5m | 1 | 2.5k | Para. | 91% | 97% | 62 |\n| 7 | – | [The Debut](https://www.rottentomatoes.com/m/the_debut_2026) | $8.0m | +3,012% | $9.2m | 3 | 1.2k | A24 | 92% | 81% | 80 |\n| 8 | 3 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $4.7m | −25% | $312.7m | 6 | 1.9k | Lionsgate | 66% | 93% | 55 |\n| 9 | 5 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $1.8m | −33% | $73.1m | 5 | 1.2k | Univ. | 36% | 85% | 39 |\n| 10 | 4 🔴⬇ | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $1.7m | −47% | $27.0m | 3 | 1.3k | Angel | 42% | 71% | 29 |\n\n_Prev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. The Numbers hadn't ranked #9–10 yet, so they're ordered by its reported grosses. Hexed (6 last week) fell out with $1.1m. Sources: [The Numbers weekend chart](https://www.the-numbers.com/weekend-box-office-chart), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/)._",
+      "body_md": "**Domestic top 10, Christmas weekend Fri–Sun Dec 25–27, 2026 (Sunday estimates, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [Avengers: Doomsday](https://www.rottentomatoes.com/m/avengers_doomsday) | $118.0m | −68% | $637.2m | 2 | 4.0k | Disney | 39% | 80% | 38 |\n| 2 | new | [Jumanji: Open World](https://www.rottentomatoes.com/m/jumanji_open_world) | $56.0m | new | $56.0m | 1 | 3.8k | Sony | 44% | 78% | 43 |\n| 3 | 2 🔴⬇ | [Dune: Part Three](https://www.rottentomatoes.com/m/dune_part_three) | $39.3m | −50% | $156.1m | 2 | 3.6k | WB | 77% | 88% | 67 |\n| 4 | new | [Werwulf](https://www.rottentomatoes.com/m/werwulf) | $20.0m | new | $20.0m | 1 | 2.7k | Focus | 80% | 76% | 66 |\n| 5 | new | [The Angry Birds Movie 3](https://www.rottentomatoes.com/m/the_angry_birds_movie_3) | $9.7m | new | $16.9m | 1 | 3.1k | Para. | 25% | 82% | 38 |\n| 6 | new | [Mr. Irrelevant](https://www.rottentomatoes.com/m/mr_irrelevant) | $9.5m | new | $9.5m | 1 | 2.5k | Para. | 91% | 97% | 62 |\n| 7 | – | [The Debut](https://www.rottentomatoes.com/m/the_debut_2026) | $8.0m | +3,012% | $9.2m | 3 | 1.2k | A24 | 92% | 81% | 80 |\n| 8 | 3 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $4.7m | −25% | $312.7m | 6 | 1.9k | Lionsgate | 66% | 93% | 55 |\n| – | 5 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $1.8m | −33% | $73.1m | 5 | 1.2k | Univ. | 36% | 85% | 39 |\n| – | 4 🔴⬇ | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $1.7m | −47% | $27.0m | 3 | 1.3k | Angel | 42% | 71% | 29 |\n\n_Prev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. The Numbers leaves the ranks for Focker In-Law and Zero A.D. blank; they are listed after No. 8 by its reported grosses. Hexed (6 last week) fell out with $1.1m. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/25), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/)._",
       "items": [
         {
           "id": "V1",
@@ -267,7 +267,7 @@
           "summary_md": "Expanding to 1,230 theaters, it's the best-reviewed film in the top 10 on Metacritic (80).",
           "source": {
             "name": "The Numbers",
-            "url": "https://www.the-numbers.com/weekend-box-office-chart"
+            "url": "https://www.the-numbers.com/box-office-chart/weekend/2026/12/25"
           },
           "details_md": null,
           "details_updated": null
@@ -439,7 +439,7 @@
           "summary_md": "Jim VandeHei's sharp framing of why frontier labs, business, politics, China and ordinary Americans each read every AI development differently.",
           "source": {
             "name": "Axios",
-            "url": "https://www.axios.com/business/2026/12/28"
+            "url": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china"
           },
           "details_md": null,
           "details_updated": null
