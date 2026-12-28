@@ -1,0 +1,450 @@
+{
+  "date": "2026-12-28",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) here, or tap More info on the brief page and paste the request here, and I'll dig in.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **Trump says U.S. fighter jets struck suspected attack-drone sites in Cuba**",
+          "summary_md": "Trump said early Monday that U.S. jets destroyed four facilities suspected of housing attack drones; AP reports he named a military facility and naval shipyard at the Port of Havana, a major escalation of the pressure campaign.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/world/2026/12/28"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "**Scoop: Vance and Bessent told Iran direct talks were needed \"to avoid escalation\"**",
+          "summary_md": "A written message sent earlier this month proposed direct talks \"within days,\" in what Axios calls a last-ditch bid to avoid a resumption of the war.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/world/2026/12/28"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Trump vows to ban U.S. money transfers to Somalia**",
+          "summary_md": "The announcement Sunday escalates the administration's campaign against the Somali American community and could cut off support to relatives overseas.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/world/2026/12/28"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**Trump says he won't sign the China chip-export bill but will let it become law**",
+          "summary_md": "Reversing his pledge to sign the Export Controls Modernization Act, Trump didn't say he'd veto it, so it becomes law without his signature.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/business/2026/12/28"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI-chip servers**",
+          "summary_md": "The cloud firm at the center of a U.S. probe faces two charges over 576 servers worth $161.8 million; it's the seventh company charged in the case.",
+          "source": {
+            "name": "AP",
+            "url": "https://apnews.com/article/singapore-megaspeed-charges-nvidia-chips-transfers-98d10c6a918aaebd940a7efabb7768c2"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**Health costs are soaring, and companies are cutting bonuses and some staff to cope**",
+          "summary_md": "WSJ reports rapidly inflating health-insurance costs are forcing employers into hard choices.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/20261228196/dow-jones-top-company-headlines-at-1-am-et-health-costs-are-skyrocketing-and-companies-are-facing-brutal-choices-holiday"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B4",
+          "headline_md": "**Airlines face a fourth straight day of thousands of delays and cancellations**",
+          "summary_md": "Holiday travel disruption sets up a bumpy Monday for airline stocks.",
+          "source": {
+            "name": "Dow Jones via Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/20261228196/dow-jones-top-company-headlines-at-1-am-et-health-costs-are-skyrocketing-and-companies-are-facing-brutal-choices-holiday"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "Mobile: **Off The Grid opens iOS and Android test sign-ups**",
+          "summary_md": "Gunzilla's cyberpunk battle royale (visuals led by District 9's Neill Blomkamp) is taking early-access applications for mobile, with a Pioneers Pack for testers.",
+          "source": {
+            "name": "iXBT.games",
+            "url": "https://ixbt.games/en/news/2026/12/27/a-battle-royale-with-mixed-reviews-from-the-director-of-district-9-is-heading-to-smartphones-registration-opens-for-off-the-grid-testing.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "**Monument Valley 3 is free on the Epic Games Store until 10 AM CT today**",
+          "summary_md": "Ustwo's optical-illusion puzzler is free to claim and keep this morning only.",
+          "source": {
+            "name": "How To Video Game",
+            "url": "https://howtovideogame.com/gaming-news-december-27-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**Moon Sweepers passes 2 million copies in just over two months**",
+          "summary_md": "The moon-cleaning game, made by two friends, launched Oct 23 and is up for a Steam Award.",
+          "source": {
+            "name": "How To Video Game",
+            "url": "https://howtovideogame.com/gaming-news-december-27-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**Kingdom Hearts IV development is in its final stretch for a 2027 release**",
+          "summary_md": "Co-director Tai Yasue told Famitsu 2027 is the year it finishes and goes on sale, with one of the largest amounts of content in the series.",
+          "source": {
+            "name": "How To Video Game",
+            "url": "https://howtovideogame.com/gaming-news-december-27-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**Wii U lifter watch: still not public.** u/Mindstormman's GitHub still shows 0 public repos, and a GitHub search of Wii U recomp repos created since Dec 20 found only game-specific projects. No official PC version of GTA VI has been announced.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Final Fantasy X (PS2) on PC (FFX Recomp)** adds optional HD graphics and 60 FPS",
+          "summary_md": "Squall1904's native port of the original PS2 version gets HD rendering and smoother motion in its latest update.",
+          "source": {
+            "name": "GenerationAmiga",
+            "url": "https://www.generationamiga.com/2026/12/27/final-fantasy-xs-original-ps2-version-gets-a-native-pc-port-with-hd-graphics-and-60-fps/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Crash Team Racing (PS1) on PC (CTR Native 1.0 RC)** rebuilds the PlayStation game byte for byte",
+          "summary_md": "One codebase now builds both the native PC port and all 14 program files of the US PS1 disc, plus a rewritten renderer and controller fixes.",
+          "source": {
+            "name": "Recomp",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Fallout 4 (PC) decompilation** goes public with all but 43 functions matched",
+          "summary_md": "273,058 of 273,101 functions compile to the original machine code; the repo has no game files.",
+          "source": {
+            "name": "Recomp",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Sonic 1 and 2 (Mega Drive) original source code** released by Hidden Palace",
+          "summary_md": "The 5,000+ file set reveals cut zones, including a never-seen Hidden Palace Zone version; it's not an official Sega release.",
+          "source": {
+            "name": "How To Video Game",
+            "url": "https://howtovideogame.com/gaming-news-december-27-2026/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "Update: **GameCube/Wii emulator Dolphin** faces fan backlash over an AI-assisted change in Release 2612",
+          "summary_md": "Dolphin says a human tested and took responsibility for the small Claude-assisted change and it didn't touch core emulation code.",
+          "source": {
+            "name": "Time Extension",
+            "url": "https://www.timeextension.com/news/2026/12/dolphin-emulator-under-fire-from-fans-after-new-update-features-ai-agent-use"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E6",
+          "headline_md": "⚠️ **ROM site Vimm's Lair turns off downloads after malware attack**",
+          "summary_md": "Visitors were served a Windows file called Installer-setup.exe on Dec 21; anyone who ran it is advised to reinstall Windows and change passwords.",
+          "source": {
+            "name": "Recomp",
+            "url": "https://recompsoftware.com/this-week/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Domestic top 10, Christmas weekend Fri–Sun Dec 25–27, 2026 (Sunday estimates, The Numbers)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [Avengers: Doomsday](https://www.rottentomatoes.com/m/avengers_doomsday) | $118.0m | −68% | $637.2m | 2 | 4.0k | Disney | 39% | 80% | 38 |\n| 2 | new | [Jumanji: Open World](https://www.rottentomatoes.com/m/jumanji_open_world) | $56.0m | new | $56.0m | 1 | 3.8k | Sony | 44% | 78% | 43 |\n| 3 | 2 🔴⬇ | [Dune: Part Three](https://www.rottentomatoes.com/m/dune_part_three) | $39.3m | −50% | $156.1m | 2 | 3.6k | WB | 77% | 88% | 67 |\n| 4 | new | [Werwulf](https://www.rottentomatoes.com/m/werwulf) | $20.0m | new | $20.0m | 1 | 2.7k | Focus | 80% | 76% | 66 |\n| 5 | new | [The Angry Birds Movie 3](https://www.rottentomatoes.com/m/the_angry_birds_movie_3) | $9.7m | new | $16.9m | 1 | 3.1k | Para. | 25% | 82% | 38 |\n| 6 | new | [Mr. Irrelevant](https://www.rottentomatoes.com/m/mr_irrelevant) | $9.5m | new | $9.5m | 1 | 2.5k | Para. | 91% | 97% | 62 |\n| 7 | – | [The Debut](https://www.rottentomatoes.com/m/the_debut_2026) | $8.0m | +3,012% | $9.2m | 3 | 1.2k | A24 | 92% | 81% | 80 |\n| 8 | 3 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $4.7m | −25% | $312.7m | 6 | 1.9k | Lionsgate | 66% | 93% | 55 |\n| 9 | 5 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $1.8m | −33% | $73.1m | 5 | 1.2k | Univ. | 36% | 85% | 39 |\n| 10 | 4 🔴⬇ | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $1.7m | −47% | $27.0m | 3 | 1.3k | Angel | 42% | 71% | 29 |\n\n_Prev = last weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. The Numbers hadn't ranked #9–10 yet, so they're ordered by its reported grosses. Hexed (6 last week) fell out with $1.1m. Sources: [The Numbers weekend chart](https://www.the-numbers.com/weekend-box-office-chart), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/)._",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "Update: **Christmas weekend came in at about $273M, the third-best weekend of 2026**",
+          "summary_md": "Doomsday's $1.54B worldwide pushed Disney past $6B at the 2026 global box office, the first studio to get there this year.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "***Jumanji: Open World* is the franchise's second-best opening**",
+          "summary_md": "Sony's social campaign reached 1.1B followers before release, a record for the series, per RelishMix.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Robert Eggers' *Werwulf* howls past expectations**",
+          "summary_md": "Its opening nearly matched Eggers' *Nosferatu* ($21.6M) and beat earlier wolf films; it opens abroad Jan 1.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**A24's *The Debut* jumped 3,012% as it went wide**",
+          "summary_md": "Expanding to 1,230 theaters, it's the best-reviewed film in the top 10 on Metacritic (80).",
+          "source": {
+            "name": "The Numbers",
+            "url": "https://www.the-numbers.com/weekend-box-office-chart"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**OpenAI claims a proof of the full Birch and Swinnerton-Dyer conjecture**",
+          "summary_md": "Eight manuscripts posted to its openai/math repo Dec 27 claim the proof; they have not been independently verified.",
+          "source": {
+            "name": "SuperObserver",
+            "url": "https://superobserver.ai/digest/digest-2026-12-27/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Google DeepMind adds safeguards blocking Gemini from breaking cryptography**",
+          "summary_md": "Rolling out on Gemini Carbon and Neon, with an explicit ban coming to its prohibited-use policy.",
+          "source": {
+            "name": "SuperObserver",
+            "url": "https://superobserver.ai/digest/digest-2026-12-27/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A3",
+          "headline_md": "**Mistral says a third party accessed some Vibe sandboxes**",
+          "summary_md": "Affected sandboxes were created Nov 3–4; Mistral is notifying some users.",
+          "source": {
+            "name": "SuperObserver",
+            "url": "https://superobserver.ai/digest/digest-2026-12-27/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "App stores: **Lovable now lets non-coders build native iPhone and Android apps, but Apple still decides**",
+          "summary_md": "4,000+ people have generated store builds since Dec 17; Apple rejected roughly 22% of 9.1M submissions in 2025.",
+          "source": {
+            "name": "Fortune",
+            "url": "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "**SK hynix starts HBM4E mass production ahead of schedule**",
+          "summary_md": "The 8-high 32GB part tops 16Gbps per pin with 20%+ better power efficiency than HBM4.",
+          "source": {
+            "name": "The CODEW",
+            "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-28-2026.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": null,
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Futures (2:20 AM CT): **S&P 500 −0.56%, Nasdaq-100 −1.18%, Dow −119 pts (−0.23%)**",
+          "summary_md": "Stocks slipped into the year's final trading week after the Cuba strikes.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Safe havens (2:20 AM CT): **gold down over 1% to ~$3,600/oz; Brent erased earlier gains**",
+          "summary_md": "Bitcoin was also down 3.9% at that time.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Asia: **Kospi −2.15%, Hang Seng −1.24%, Nikkei −0.52%**",
+          "summary_md": "Europe's STOXX 600 opened flat.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M4",
+          "headline_md": "Crypto (Coinbase spot, 5:07 AM CT): **Bitcoin $48,236.11, Ether $1,534.80**",
+          "summary_md": "Both are below Sunday morning's levels ($49,781.66 / $1,593.00).",
+          "source": {
+            "name": "Coinbase",
+            "url": "https://www.coinbase.com/price/bitcoin"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days: no active NWS alerts for either point, no Hazardous Weather Outlook issued by NWS St. Louis, and its forecast discussion calls for dry, seasonably mild weather this week with the next widespread rain chance next weekend ([NWS St. Louis discussion](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD)).\n\n**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 2% | 3% | 4% | 5% | 6% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 2% | 3% | 3% | 3% |\n\n_Source: [api.weather.gov hourly forecast](https://api.weather.gov/), fetched 5:04 AM CT._",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters, MO**: mostly cloudy, high near 46°F, low tonight ~31°F",
+          "summary_md": "Dry today, with rain chances of 6% or less into tonight; no active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley, MO**: patchy fog 7–8 AM, then mostly cloudy, high near 46°F, low ~32°F",
+          "summary_md": "Dry, with rain chances of 3% or less; no active alerts.",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**Axios: \"The five parallel AI universes\"**",
+          "summary_md": "Jim VandeHei's sharp framing of why frontier labs, business, politics, China and ordinary Americans each read every AI development differently.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/business/2026/12/28"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
