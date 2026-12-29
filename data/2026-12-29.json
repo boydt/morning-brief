@@ -45,10 +45,10 @@
         {
           "id": "W4",
           "headline_md": "**Putin offers a rare near-apology for a missile that entered Finnish airspace**",
-          "summary_md": "He blamed a malfunction; the Guardian looks at whether it really was an accident.",
+          "summary_md": "He blamed a technical malfunction, and Finland's president said Putin had apologized.",
           "source": {
             "name": "The Guardian",
-            "url": "https://www.theguardian.com/world/2026/dec/29/all"
+            "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland"
           },
           "details_md": null,
           "details_updated": null
@@ -174,11 +174,11 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "Wii U lifter watch: the r/decomps poster's general Wii U lifter still isn't public (checked web/GitHub search results and r/decomps today).",
+      "body_md": "No official Rockstar or Take-Two PC version of GTA VI has been announced.",
       "items": [
         {
           "id": "E1",
-          "headline_md": "⚠️ **GTA VI (Xbox Series) on PC (DegurimeDEV's C recompilation)**: claims all game code is now C",
+          "headline_md": "⚠️ **GTA VI (Xbox Series) on PC (DegurimeDEV's C recompilation):** developer claims all game code is now C",
           "summary_md": "All 556 system functions reportedly work, but 0 of 318 graphics functions do and there's no download; treat any \"GTA 6 PC download\" as a scam.",
           "source": {
             "name": "Notebookcheck",
@@ -189,18 +189,18 @@
         },
         {
           "id": "E2",
-          "headline_md": "**Kessen III (PS2) on PC (Kessen III PC 0.1.0)**: early beta, built with PS2Recomp",
-          "summary_md": "Your PC translates and compiles the game from your own US disc (about 6-7 minutes once); adds 16:9 and up to 8x resolution.",
+          "headline_md": "**Kessen III (PS2) on PC (Kessen III PC):** v0.1.0 is an early beta built with PS2Recomp",
+          "summary_md": "Your PC builds the game from your own US disc and adds an experimental wider view and up to 8x resolution; the author says only the first few battles have been played to the end.",
           "source": {
-            "name": "r/decomps",
-            "url": "https://www.reddit.com/r/decomps/new/"
+            "name": "GitHub",
+            "url": "https://github.com/nacholuver1/kessen3-pc/releases/tag/v0.1.0"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E3",
-          "headline_md": "**LittleBigPlanet (PS3) on Android (LBP Recomp 0.1.0)**: first public test build of a native port",
+          "headline_md": "**LittleBigPlanet (PS3) on Android (LBP Recomp):** 0.1.0 is the first public test build of a native port",
           "summary_md": "Released Dec 25, it runs up to 30 fps with no emulator, translating the original code to run directly on Android.",
           "source": {
             "name": "Notebookcheck",
@@ -210,34 +210,12 @@
           "details_updated": null
         },
         {
-          "id": "E4",
-          "headline_md": "**Switch 2 emulator Eglantine 1.2.0** adds a Quick Start wizard and frame generation",
-          "summary_md": "Released Dec 28 for Windows, Linux, macOS and Android, it also adds more complete experimental save states.",
-          "source": {
-            "name": "EmuNews",
-            "url": "https://www.emunews.fr/en/systems/nintendo-switch-2.html"
-          },
-          "details_md": null,
-          "details_updated": null
-        },
-        {
           "id": "E5",
-          "headline_md": "**Morrowind (PC) engine OpenMW 0.52** removes the light limit",
-          "summary_md": "Lua mods can now add their own weather, skills and magic schools.",
+          "headline_md": "**Morrowind (PC) engine (OpenMW):** 0.52 adds optional lighting that removes the per-object light limit",
+          "summary_md": "Released Dec 24, it also lets Lua mods add their own weather, skills and magic schools.",
           "source": {
-            "name": "Recomp",
-            "url": "https://recompsoftware.com/this-week/"
-          },
-          "details_md": null,
-          "details_updated": null
-        },
-        {
-          "id": "E6",
-          "headline_md": "**Take-Two takes down LarpCity, Vodka and more GTA VI (Xbox Series) PC ports**",
-          "summary_md": "GitHub removed one network of 2,441 repos under the Dec 22 DMCA notice.",
-          "source": {
-            "name": "Recomp",
-            "url": "https://recompsoftware.com/this-week/"
+            "name": "OpenMW",
+            "url": "https://openmw.org/2026/openmw-0-52-0-released/"
           },
           "details_md": null,
           "details_updated": null
@@ -278,7 +256,7 @@
           "summary_md": "Deadline's global Christmas roundup also has *Dune 3* nearing $400M.",
           "source": {
             "name": "Deadline",
-            "url": "https://deadline.com/v/box-office/"
+            "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/"
           },
           "details_md": null,
           "details_updated": null
@@ -286,10 +264,10 @@
         {
           "id": "V4",
           "headline_md": "**This week's lone new release: *Pendulum* (Fri, Jan 1)**",
-          "summary_md": "A horror-thriller with Joseph Gordon-Levitt and Phoebe Dynevor; I found no opening projection.",
+          "summary_md": "It's a horror-thriller starring Joseph Gordon-Levitt and Phoebe Dynevor.",
           "source": {
-            "name": "PremiereRadar",
-            "url": "https://premiereradar.com/en/movies/new-this-week/"
+            "name": "Rotten Tomatoes",
+            "url": "https://www.rottentomatoes.com/m/pendulum_2027"
           },
           "details_md": null,
           "details_updated": null
@@ -381,8 +359,8 @@
           "headline_md": "Subscriptions: **UK web sellers owe a separate cooling-off notice starting Jan 1**",
           "summary_md": "RevenueCat says its own Billing product doesn't send it yet; if the notice is missing, refunds can stay open for up to 12 months.",
           "source": {
-            "name": "Mobile Radar",
-            "url": "https://demirdelen.com/mobile-radar"
+            "name": "RevenueCat",
+            "url": "https://www.revenuecat.com/blog/growth/uk-subscription-rules-2027"
           },
           "details_md": null,
           "details_updated": null
@@ -393,7 +371,7 @@
       "id": "markets",
       "title": "Markets",
       "icon": "📈",
-      "body_md": "Gold: I couldn't find a reputable live quote this run.",
+      "body_md": null,
       "items": [
         {
           "id": "M1",
@@ -431,7 +409,7 @@
         {
           "id": "M4",
           "headline_md": "Crypto (Coinbase spot, 5:10 AM CT): **Bitcoin $48,205.28, Ether $1,545.60**",
-          "summary_md": "These are spot prices from Coinbase's public API.",
+          "summary_md": "",
           "source": {
             "name": "Coinbase",
             "url": "https://www.coinbase.com/price/bitcoin"
@@ -483,7 +461,7 @@
           "summary_md": "It's a quick read on what could steer stocks next year after a wobbly 2026 for the AI trade, which is useful framing as the yield streak rattles markets.",
           "source": {
             "name": "Axios",
-            "url": "https://www.axios.com/business/2026/12/29"
+            "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027"
           },
           "details_md": null,
           "details_updated": null
