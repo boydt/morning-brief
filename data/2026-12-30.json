@@ -11,8 +11,8 @@
       "items": [
         {
           "id": "W1",
-          "headline_md": "**Trump suggests Iran may have supplied technology for Cuba's weapons**",
-          "summary_md": "Speaking in Florida, Trump said some equipment hit in the U.S. strikes on Havana was \"new technology\" that \"could have been Iran\"; Putin called Cuba's president to express solidarity.",
+          "headline_md": "Update: **Trump suggests Iran may have supplied technology for Cuba's weapons**",
+          "summary_md": "Speaking in Florida, Trump said some of the weapons technology found in Cuba's stockpiles was \"new technology\" and \"could have been Iran.\"",
           "source": {
             "name": "Anadolu",
             "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-30-2026/4175271"
@@ -22,7 +22,7 @@
         },
         {
           "id": "W2",
-          "headline_md": "**Iran's IRGC Navy says two tankers caught fire in the Strait of Hormuz**",
+          "headline_md": "Update: **Iran's IRGC Navy says two tankers caught fire in the Strait of Hormuz**",
           "summary_md": "It accused the unnamed vessels of smuggling oil and gave no cause for the explosions or word on casualties.",
           "source": {
             "name": "Anadolu",
@@ -75,10 +75,10 @@
         {
           "id": "B1",
           "headline_md": "**SK Hynix plans to buy about $7B of ASML equipment**",
-          "summary_md": "The purchase supports its memory-chip production.",
+          "summary_md": "The chip-making equipment is due to arrive over the next two years to expand its memory-chip production.",
           "source": {
-            "name": "Morningstar / Dow Jones",
-            "url": "https://www.morningstar.com/news/dow-jones/202612301226/dow-jones-top-company-headlines-at-5-am-et-sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-inside"
+            "name": "Seoul Economic Daily",
+            "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools"
           },
           "details_md": null,
           "details_updated": null
@@ -86,10 +86,10 @@
         {
           "id": "B2",
           "headline_md": "**Reckitt to pay up to $425M to settle preemie baby-formula lawsuits**",
-          "summary_md": "The suits alleged its formulas for premature infants caused harm.",
+          "summary_md": "The suits alleged its formulas for premature infants caused a serious intestinal disease, which Reckitt denies.",
           "source": {
-            "name": "Morningstar / Dow Jones",
-            "url": "https://www.morningstar.com/news/dow-jones/20261230793/dow-jones-top-company-headlines-at-3-am-et-google-says-hackers-stole-code-from-two-gemini-models-reckitt"
+            "name": "Reckitt",
+            "url": "https://www.reckitt.com/us/news/reckitt-resolves-more-than-80-percent-of-filed-claims-against-mead-mohnson-in-us-nec-litigation/"
           },
           "details_md": null,
           "details_updated": null
@@ -97,10 +97,10 @@
         {
           "id": "B3",
           "headline_md": "**South Korea blocks Naver's $11B takeover of crypto exchange operator Dunamu**",
-          "summary_md": "The Fair Trade Commission said the deal risked substantially restricting competition in payments and digital-asset exchanges; Naver fell 1.4%.",
+          "summary_md": "The Fair Trade Commission said the deal risked substantially restricting competition in payments and digital-asset exchanges.",
           "source": {
-            "name": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081"
           },
           "details_md": null,
           "details_updated": null
@@ -110,8 +110,8 @@
           "headline_md": "**Court filings detail Meta's push to pirate, then scan, the world's books for AI**",
           "summary_md": "Dow Jones reports the filings show extensive pirating and a pivot to scanning physical books to keep up with AI rivals.",
           "source": {
-            "name": "Morningstar / Dow Jones",
-            "url": "https://www.morningstar.com/news/dow-jones/202612301226/dow-jones-top-company-headlines-at-5-am-et-sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-inside"
+            "name": "Dow Jones via Tiger Brokers",
+            "url": "https://www.itiger.com/news/2695405184"
           },
           "details_md": null,
           "details_updated": null
@@ -129,8 +129,8 @@
           "headline_md": "Mobile: **Puzzle & Dragons starts its first Apothecary Diaries collab**",
           "summary_md": "It runs until 7:59 PM CT Jan 6, with a free Egg Machine earned by raising your Quest Level.",
           "source": {
-            "name": "How To Video Game",
-            "url": "https://howtovideogame.com/gaming-news-december-29-2026/"
+            "name": "GungHo via Games Press",
+            "url": "https://www.gamespress.com/en-US/Puzzle-Dragons-Brews-Up-a-Collaboration-With-The-Apothecary-Diaries"
           },
           "details_md": null,
           "details_updated": null
@@ -140,8 +140,8 @@
           "headline_md": "**Blood Strike gives away Black Clover skins starting Jan 1**",
           "summary_md": "Log in Jan 1–3 for the free Noelle character skin; two more items unlock through Jan 15.",
           "source": {
-            "name": "How To Video Game",
-            "url": "https://howtovideogame.com/gaming-news-december-29-2026/"
+            "name": "Blood Strike on Steam",
+            "url": "https://store.steampowered.com/news/app/3199170/view/364392227660631074"
           },
           "details_md": null,
           "details_updated": null
@@ -151,8 +151,8 @@
           "headline_md": "**Steam's Best of 2026 is out**",
           "summary_md": "MECCHA CHAMELEON is the only 2026 release in the most-played top 12; top new earners include Modern Warfare 4, Forza Horizon 6 and Subnautica 2.",
           "source": {
-            "name": "How To Video Game",
-            "url": "https://howtovideogame.com/gaming-news-december-29-2026/"
+            "name": "Steam",
+            "url": "https://store.steampowered.com/charts/bestofyear/2026"
           },
           "details_md": null,
           "details_updated": null
@@ -162,8 +162,8 @@
           "headline_md": "**Actor sues Rockstar, saying GTA 6's Boobie Ike uses his likeness**",
           "summary_md": "George Anthony Richardson alleges breach of contract; the credited actor, Mike Forbs, rejected the claim, and no court has ruled.",
           "source": {
-            "name": "How To Video Game",
-            "url": "https://howtovideogame.com/gaming-news-december-29-2026/"
+            "name": "Eurogamer",
+            "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness"
           },
           "details_md": null,
           "details_updated": null
@@ -173,8 +173,8 @@
           "headline_md": "**Warhammer 40,000: Dark Heresy slips four weeks to Feb 25, 2027**",
           "summary_md": "Owlcat says it wants more time to refine the RPG; the beta stays open until Feb 11.",
           "source": {
-            "name": "How To Video Game",
-            "url": "https://howtovideogame.com/gaming-news-december-29-2026/"
+            "name": "Owlcat Games on Steam",
+            "url": "https://store.steampowered.com/news/app/3710600/view/448834719639932116"
           },
           "details_md": null,
           "details_updated": null
@@ -184,8 +184,8 @@
           "headline_md": "**The Survivalists is free on the Epic Games Store until 10 AM CT today**",
           "summary_md": "Team17's co-op survival sandbox is today's holiday giveaway.",
           "source": {
-            "name": "How To Video Game",
-            "url": "https://howtovideogame.com/gaming-news-december-29-2026/"
+            "name": "Epic Games Store",
+            "url": "https://store.epicgames.com/en-US/p/the-survivalists-a43bfc"
           },
           "details_md": null,
           "details_updated": null
@@ -196,12 +196,23 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "Wii U lifter watch: r/decomps was readable today, and no public repo or release from the October general Wii U lifter post turned up. GTA VI: nothing new since yesterday's DegurimeDEV report; no official PC version exists, so treat any \"GTA 6 PC download\" as a scam.",
+      "body_md": "No official Rockstar or Take-Two PC version of GTA VI has been announced; treat any \"GTA 6 PC download\" as a scam.",
       "items": [
         {
           "id": "E1",
-          "headline_md": "**Twilight Princess HD (Wii U) on PC (Twilight Princess HD: Recompiled — Windows Edition)** hits v1.0",
-          "summary_md": "The native Windows recomp now reaches about 120 FPS in a heavy test area, adds 21:9/32:9 UI layouts and fixes crosshair aim; it's a single-game project, not the general Wii U lifter.",
+          "headline_md": "**Demon's Souls (PS5) on PC (Regaliant):** v0.3.2 targets crashes and graphics problems on AMD and NVIDIA cards",
+          "summary_md": "Out at 4:15 AM CT, it fixes visual effects on an RX 6750 XT; the author says some of the other fixes haven't been tested on the affected cards.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/SulphurS16/Regaliant/releases/tag/v0.3.2"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**Twilight Princess HD (Wii U) on Windows (Twilight Princess HD: Recompiled — Windows Edition):** v1.0 adds 21:9 and 32:9 UI layouts",
+          "summary_md": "An unnamed developer reports about 120 FPS in a heavy test area, up from 88, and fixes to crosshair aim; those figures haven't been checked independently.",
           "source": {
             "name": "rvs-everyth.ing",
             "url": "https://rvs-everyth.ing/stories/twilight-princess-hd-recompilation-for-windows-reaches-v1-0-with-120-fps-and-ult/"
@@ -210,34 +221,23 @@
           "details_updated": null
         },
         {
-          "id": "E2",
-          "headline_md": "**Alundra (PS1) unofficial Steam remaster** paused after original developer denies involvement",
-          "summary_md": "Matrix said it had no part in the release and raised it with Sony; the new publisher claims Sony's trademark lapsed and paused the launch until Sony responds.",
-          "source": {
-            "name": "Recomp This Week",
-            "url": "https://recompsoftware.com/this-week/"
-          },
-          "details_md": null,
-          "details_updated": null
-        },
-        {
           "id": "E3",
-          "headline_md": "**PS4 emulator shadPS4 0.22.0** rewrites its memory manager and linker",
-          "summary_md": "Released Dec 23, it also expands NGS2 audio and adds a 31-language on-screen keyboard.",
+          "headline_md": "**Yoshi's Crafted World (Switch) on PC (CraftedRecomp):** v0.4.5 fixes a freeze and adds easier RecompLauncher setup",
+          "summary_md": "The developer reproduced and resolved a freeze reported in level 2, and the launcher can now prepare and start the game directly.",
           "source": {
-            "name": "Retro Replay",
-            "url": "https://retro-replay.com/week-in-emulation-december-21-28-2026/"
+            "name": "GitHub",
+            "url": "https://github.com/kirianL/CraftedRecomp/releases/tag/v0.4.5"
           },
           "details_md": null,
           "details_updated": null
         },
         {
           "id": "E4",
-          "headline_md": "**Game Boy Advance emulator mGBA 0.11.0** lands after a long wait",
-          "summary_md": "Lua scripts can now draw images and text over the game, useful for overlays and tools, and GBA linking was rewritten.",
+          "headline_md": "**Halo 2 (original Xbox) on Android (halo2-decompiled):** test build 26 adds System Link play over Wi-Fi",
+          "summary_md": "The 1:31 AM CT test build also includes changes to try on slower phones.",
           "source": {
-            "name": "Retro Replay",
-            "url": "https://retro-replay.com/week-in-emulation-december-21-28-2026/"
+            "name": "GitHub",
+            "url": "https://github.com/kirklandsig/halo2-decompiled/releases/tag/port-test-android-2026-12-30c"
           },
           "details_md": null,
           "details_updated": null
@@ -318,8 +318,8 @@
           "headline_md": "**Google says an attacker stole code from two Gemini 4 models over Christmas**",
           "summary_md": "An employee-credential vulnerability let the intruder copy code for Gemini 4 Hydrogen and Carbon from a cloud test environment Dec 24–25; Google is working with the FBI.",
           "source": {
-            "name": "SuperObserver",
-            "url": "https://superobserver.ai/digest/digest-2026-12-29/"
+            "name": "Google",
+            "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
           },
           "details_md": null,
           "details_updated": null
@@ -329,8 +329,8 @@
           "headline_md": "**Amodei, Altman, Zuckerberg, Musk and Pichai to testify at a Feb 9 House hearing**",
           "summary_md": "Incoming Energy and Commerce chair Frank Pallone announced it Tuesday.",
           "source": {
-            "name": "SuperObserver",
-            "url": "https://superobserver.ai/digest/digest-2026-12-29/"
+            "name": "House Energy and Commerce Democrats",
+            "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
           },
           "details_md": null,
           "details_updated": null
@@ -340,8 +340,8 @@
           "headline_md": "**OpenBMB open-sources MiniCPM-o 5.5**",
           "summary_md": "The 35B mixture-of-experts model can listen, watch and talk while calling tools, under Apache 2.0.",
           "source": {
-            "name": "SuperObserver",
-            "url": "https://superobserver.ai/digest/digest-2026-12-29/"
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
           },
           "details_md": null,
           "details_updated": null
@@ -351,8 +351,8 @@
           "headline_md": "**China's Moore Threads unveils S6000 and T1000 AI chips**",
           "summary_md": "It also showed a design for 100,000-GPU clusters.",
           "source": {
-            "name": "SuperObserver",
-            "url": "https://superobserver.ai/digest/digest-2026-12-29/"
+            "name": "CFI (Chinese)",
+            "url": "https://www.cfi.net.cn/p20261229000506.html"
           },
           "details_md": null,
           "details_updated": null
@@ -401,21 +401,10 @@
         {
           "id": "T4",
           "headline_md": "**Wyoming declares an emergency over a possibly AI-assisted cyberattack**",
-          "summary_md": "State systems were disrupted from about Dec 8 through Christmas; cybersecurity stocks rallied.",
+          "summary_md": "The governor declared it Dec 28 after attacks began around Dec 8; officials say some personal information was stolen.",
           "source": {
-            "name": "The Code W",
-            "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-30-2026.html"
-          },
-          "details_md": null,
-          "details_updated": null
-        },
-        {
-          "id": "T5",
-          "headline_md": "**New York signs strict limits on hyperscale data centers**",
-          "summary_md": "Tech companies must pay their own electric bills and invest locally, and residents get more say.",
-          "source": {
-            "name": "The Code W",
-            "url": "https://www.thecodew.com/2026/12/daily-tech-briefing-december-30-2026.html"
+            "name": "Wyoming Public Media",
+            "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-28/gordon-declares-state-of-emergency-over-cyberattacks"
           },
           "details_md": null,
           "details_updated": null
@@ -442,7 +431,7 @@
         {
           "id": "M2",
           "headline_md": "**Fed minutes out at 1 PM CT today**",
-          "summary_md": "They cover December's 25-point hike to 4%–4.25%; the median forecast sees two more hikes in 2027.",
+          "summary_md": "They cover December's 0.25-point hike to 4%–4.25%; the median forecast sees two more hikes in 2027.",
           "source": {
             "name": "CNBC",
             "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
