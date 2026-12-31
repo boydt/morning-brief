@@ -14,8 +14,8 @@
           "headline_md": "**Russia–Ukraine 48-hour New Year's truce is in effect**",
           "summary_md": "The ceasefire started at 3:01 PM CT Wednesday and runs until 3:01 PM CT Friday, covering New Year's Eve and Day.",
           "source": {
-            "name": "Anadolu",
-            "url": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407"
+            "name": "Anadolu on Russia–Ukraine",
+            "url": "https://www.aa.com.tr/en/russia-ukraine-war/new-years-ceasefire-between-russia-ukraine-goes-into-effect/4176306"
           },
           "details_md": null,
           "details_updated": null
@@ -25,8 +25,8 @@
           "headline_md": "Update: **Trump weighs a fresh round of strikes on Iran; Tehran says it's \"ready for war\"**",
           "summary_md": "The NYT reports top officials met at Mar-a-Lago Wednesday with no final decision, and Iran reports seven tankers hit mines in the Strait of Hormuz since Wednesday night.",
           "source": {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+            "name": "The Guardian on Iran",
+            "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates?page=with%3Ablock-6b3633088f0848269f6e6888#block-6b3633088f0848269f6e6888"
           },
           "details_md": null,
           "details_updated": null
@@ -34,10 +34,10 @@
         {
           "id": "W3",
           "headline_md": "Update: **Trump formally notifies Congress of US strikes on a Cuban naval shipyard**",
-          "summary_md": "Cuba's president says the strikes also damaged stove and cookware plants in Havana, and Cuba says no negotiations with the US are underway.",
+          "summary_md": "Cuba's president says the strikes also damaged stove and cookware plants in Havana, and Cuba says no negotiations with the US are underway. [AFP on Cuba's response](https://www.afp.com/en/cuba-vows-never-kneel-us-wake-airstrike)",
           "source": {
-            "name": "Anadolu",
-            "url": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407"
+            "name": "AP",
+            "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a"
           },
           "details_md": null,
           "details_updated": null
@@ -47,8 +47,8 @@
           "headline_md": "**US says Türkiye's move to get rid of its S-400s opens the way to renewed F-35 cooperation**",
           "summary_md": "A State Department spokesman told Anadolu it's significant progress, though NDAA legal requirements still have to be met before any F-35 transfers.",
           "source": {
-            "name": "Anadolu",
-            "url": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407"
+            "name": "Anadolu on Türkiye",
+            "url": "https://www.aa.com.tr/en/turkiye/us-says-progress-with-turkiye-on-s-400-issue-paving-way-for-renewed-f-35-cooperation/4176240"
           },
           "details_md": null,
           "details_updated": null
@@ -58,8 +58,8 @@
           "headline_md": "**UN peacekeeping force UNIFIL ends its mandate in Lebanon**",
           "summary_md": "The mission now starts a drawdown and withdrawal expected to take about a year.",
           "source": {
-            "name": "Anadolu",
-            "url": "https://aa.com.tr/en/world/morning-briefing-dec-31-2026/4176407"
+            "name": "Anadolu on Lebanon",
+            "url": "https://www.aa.com.tr/en/middle-east/unifil-concludes-mandate-in-lebanon-begins-one-year-withdrawal-process/4176330"
           },
           "details_md": null,
           "details_updated": null
@@ -77,8 +77,8 @@
           "headline_md": "**Trump puts a 15% tariff on refined copper imports from Jan 1, rising to 30% in 2028**",
           "summary_md": "London copper jumped as much as 9% on the news, and miners Antofagasta and Glencore led London's gainers.",
           "source": {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+            "name": "The Guardian on copper",
+            "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates?page=with%3Ablock-6b360b238f0848269f6e67c0#block-6b360b238f0848269f6e67c0"
           },
           "details_md": null,
           "details_updated": null
@@ -100,7 +100,7 @@
           "summary_md": "It's the first prediction-market bill to pass both chambers of this Congress and covers federally regulated markets.",
           "source": {
             "name": "Axios",
-            "url": "https://www.axios.com/technology/2026/12/30"
+            "url": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban"
           },
           "details_md": null,
           "details_updated": null
@@ -122,15 +122,15 @@
       "id": "games",
       "title": "Games & mobile",
       "icon": "🎮",
-      "body_md": "No new hyper-casual-specific news turned up in the sources read this morning.",
+      "body_md": null,
       "items": [
         {
           "id": "G1",
           "headline_md": "**MECCHA CHAMELEON sold 22 million copies in 2026**",
           "summary_md": "The hide-and-seek hit (Steam in June, Switch 2 in September) plans new platforms in 2027, and its studio LEMORION is making a new competitive multiplayer game.",
           "source": {
-            "name": "How To Video Game",
-            "url": "https://howtovideogame.com/gaming-news-december-30-2026/"
+            "name": "Steam",
+            "url": "https://store.steampowered.com/news/app/4704690/view/448834719639932261"
           },
           "details_md": null,
           "details_updated": null
@@ -140,8 +140,8 @@
           "headline_md": "**PS Plus January games: Ghost of Yotei Legends, Kena, Party Animals, Tails of Iron 2**",
           "summary_md": "All tiers can claim them Jan 5–Feb 1; Legends is the standalone co-op mode, not the main story.",
           "source": {
-            "name": "How To Video Game",
-            "url": "https://howtovideogame.com/gaming-news-december-30-2026/"
+            "name": "PlayStation Blog",
+            "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/"
           },
           "details_md": null,
           "details_updated": null
@@ -151,8 +151,8 @@
           "headline_md": "**Another Crab's Treasure is free on the Epic Games Store until 10 AM CT today**",
           "summary_md": "A mystery game replaces it at 10 AM CT and stays free until Jan 7.",
           "source": {
-            "name": "How To Video Game",
-            "url": "https://howtovideogame.com/gaming-news-december-30-2026/"
+            "name": "Epic Games Store",
+            "url": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46"
           },
           "details_md": null,
           "details_updated": null
@@ -162,8 +162,8 @@
           "headline_md": "Update: **GTA 6 lawsuit filings show Rockstar's emails to the actor suing over Boobie Ike**",
           "summary_md": "Rockstar's casting director wrote that only his voice was used and he was never scanned; he disputes that, and no court has ruled.",
           "source": {
-            "name": "How To Video Game",
-            "url": "https://howtovideogame.com/gaming-news-december-30-2026/"
+            "name": "IGN",
+            "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness"
           },
           "details_md": null,
           "details_updated": null
@@ -173,8 +173,8 @@
           "headline_md": "**Anna's Quest is free to keep on GOG until 8 AM CT Jan 2**",
           "summary_md": "It's Daedalic's DRM-free, hand-drawn point-and-click adventure.",
           "source": {
-            "name": "How To Video Game",
-            "url": "https://howtovideogame.com/gaming-news-december-30-2026/"
+            "name": "GOG",
+            "url": "https://www.gog.com/en/game/annas_quest"
           },
           "details_md": null,
           "details_updated": null
@@ -185,7 +185,7 @@
       "id": "emulation",
       "title": "Video Game Emulation",
       "icon": "🕹️",
-      "body_md": "**Wii U lifter watch: still not public.** GitHub and web searches turned up only older Wii U recomp tools (nWiiURecomp, CafeRecomp, RebrewU, NativeU, rpxrecomp); the r/decomps page loaded but showed no lifter post. **GTA VI:** no credible native-PC recomp, port or emulation news; treat any \"GTA 6 PC download\" as a scam.",
+      "body_md": "**GTA VI:** no official or credible native-PC release; treat any \"GTA 6 PC download\" as a scam.",
       "items": [
         {
           "id": "E1",
@@ -467,7 +467,7 @@
       "id": "weather",
       "title": "Weather",
       "icon": "🌤️",
-      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days: no active NWS alerts for either point, SPC's Day 1–3 severe risks are in Southern California and the central/southern Plains, and NWS St. Louis expects mild weather with the next widespread rain (90%+ chance) late Sunday into Monday, rain only with lows in the 40s ([NWS St. Louis discussion](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD), [SPC](https://www.spc.noaa.gov/products/outlook/)). SPC's Day 4–8 page served an outdated copy this morning, so that outlook couldn't be checked. This morning's freezing fog is in southwestern Illinois, not Missouri.\n\n**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 1% |\n\n_Source: [api.weather.gov hourly forecast](https://api.weather.gov/), fetched 5:05 AM CT._",
+      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days: no active NWS alerts for either point, SPC's Day 1–3 severe risks are in Southern California and the central/southern Plains, and NWS St. Louis expects mild weather with the next widespread rain (90%+ chance) late Sunday into Monday, rain only with lows in the 40s ([NWS St. Louis discussion](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD), [SPC](https://www.spc.noaa.gov/products/outlook/)). This morning's freezing fog is in southwestern Illinois, not Missouri.\n\n**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 1% |\n\n_Source: [api.weather.gov hourly forecast](https://api.weather.gov/), fetched 5:05 AM CT._",
       "items": [
         {
           "id": "X1",
