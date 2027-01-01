@@ -1,0 +1,384 @@
+{
+  "date": "2027-01-01",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) in chat, or tap **More info** on an item and paste the request into chat, and I'll dig into it.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "**More than 40 dead and dozens missing after a Kashmir avalanche buries a village**",
+          "summary_md": "Rescue work in the remote Gurez valley entered its second day, with bad weather hampering efforts and the death toll expected to rise.",
+          "source": {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cw0778394981o"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "Update: **Trump says nothing imminent is planned against Iran**",
+          "summary_md": "He accused Tehran of \"misbehaving\" after Iran said it was ready to confront any new aggression.",
+          "source": {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/ckeqqr4qwpv7o"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "Update: **Raúl Castro says Cuba will overcome obstacles as Trump suggests the Castro family could leave**",
+          "summary_md": "Trump said he expects the Castro family to leave Cuba and that all options remain on the table.",
+          "source": {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/c6d99l5721g3o"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "**Israeli strikes kill 13 Palestinians in Gaza, rescuers say**",
+          "summary_md": "The BBC reports near-daily attacks have continued since Prime Minister Gadi Eisenkot took office.",
+          "source": {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cmzxx0gyj8k0o"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**Tornado hits Los Angeles as a powerful storm disrupts California's New Year celebrations**",
+          "summary_md": "Southern California is bracing for continued heavy rain, high winds and possible flooding.",
+          "source": {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cw622g1xkmn2o"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**Trump raises US tariffs on Canadian vehicles from 25% to 35%**",
+          "summary_md": "The increase takes effect in a week, and Canadian Prime Minister Mark Carney called the tariffs entirely unjustified.",
+          "source": {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cxr556j571y1o"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Trump signs a law banning sales of Chinese cars in the US until at least 2042**",
+          "summary_md": "Lawmakers had raised concerns about national security and jobs, even though existing tariffs already largely kept those cars out.",
+          "source": {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cr622xg3x9z9o"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B3",
+          "headline_md": "**UK energy price cap rises 26% as new charges take effect**",
+          "summary_md": "Ofgem's higher cap applies to variable tariffs in England, Scotland and Wales, and 20 million homes will receive a £100 payment.",
+          "source": {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cmlyy8yv9z7yo"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": null,
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "**PocketGamer.biz's 2026 mobile games of the year include Pixel Flow and Warhammer Survivors**",
+          "summary_md": "Its year-end roundup also features Pokémon Champions and Where Winds Meet.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/pocketgamerbizs-mobile-goty-warhammer-survivors-pokmon-champions-pixel-flow-where-winds-meet/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "**Curve Games and TT Games executives receive UK New Year honours**",
+          "summary_md": "Curve Games CEO Stuart Dinsey and TT Games VP Jonathan Smith were awarded OBEs for services to the games industry.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/stuart-dinsey-and-jonathan-smith-among-gaming-execs-in-new-year-honours-list/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**Games industry layoffs could reach 20,000 in 2027, Amir Satvat predicts**",
+          "summary_md": "Satvat, founder of Always Supporting the Games Community, which tracks industry job losses, made the forecast.",
+          "source": {
+            "name": "PocketGamer.biz",
+            "url": "https://www.pocketgamer.biz/amir-satvat-games-industry-layoffs-could-hit-20000-in-2027/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "**GTA VI:** this morning's tracker check found only an update to the unvetted R&S Studio fork; no verified new native-PC release was found.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**Nintendo Switch 2 emulator Eglantine v1.3.0 adds cloud saves and a redesigned interface**",
+          "summary_md": "The stable release adds save syncing and backups, improves rendering performance, adds an option to unlock frame rates, and drops OpenGL so Vulkan is the only renderer.",
+          "source": {
+            "name": "GitHub on Eglantine",
+            "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.3.0"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**PS3 games on PC (ps3recomp) v0.21.0 improves compatibility of recompiled games**",
+          "summary_md": "The release merges 44 pull requests from 13 contributors, making system-library error codes and data structures closer to the console's and fixing save-data callbacks.",
+          "source": {
+            "name": "GitHub on ps3recomp",
+            "url": "https://github.com/sp00nznet/ps3recomp/releases/tag/v0.21.0"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Xenoblade Chronicles 3 (Switch 2) on PC (xc3-ns2-recomp) gets a development test build**",
+          "summary_md": "Build 0.0.4.pr89 is only for developers and testers; regular users should wait for a stable release.",
+          "source": {
+            "name": "GitHub on xc3-ns2-recomp",
+            "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.4.pr89"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "**Nintendo 3DS emulator Azahar 2128.0-alpha2 removes some Vulkan driver restrictions**",
+          "summary_md": "The alpha rebuilds existing shader caches, so performance may dip temporarily, and some Samsung and AYN devices may see new graphics problems.",
+          "source": {
+            "name": "GitHub on Azahar",
+            "url": "https://github.com/azahar-emu/azahar/releases/tag/2128.0-alpha2"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**PS2 emulator PCSX2 v2.9.282 fixes disc and video decoding timing**",
+          "summary_md": "It follows v2.9.281, released two minutes earlier, which fixes a graphics texture-cache issue.",
+          "source": {
+            "name": "GitHub on PCSX2",
+            "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.282"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Latest domestic weekend box office, Fri–Sun Dec 25–27, 2026 (The Numbers; grosses unchanged since yesterday's brief)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [Avengers: Doomsday](https://www.rottentomatoes.com/m/avengers_doomsday) | $117.6m | −68% | $637.0m | 2 | 4.0k | Disney | 39% | 79% | 38 |\n| 2 | new | [Jumanji: Open World](https://www.rottentomatoes.com/m/jumanji_open_world) | $55.6m | new | $55.6m | 1 | 3.8k | Sony | 41% | 78% | 43 |\n| 3 | 2 🔴⬇ | [Dune: Part Three](https://www.rottentomatoes.com/m/dune_part_three) | $39.0m | −50% | $155.8m | 2 | 3.6k | WB | 77% | 87% | 67 |\n| 4 | new | [Werwulf](https://www.rottentomatoes.com/m/werwulf) | $20.1m | new | $20.1m | 1 | 2.7k | Focus | 78% | 75% | 66 |\n| 5 | new | [The Angry Birds Movie 3](https://www.rottentomatoes.com/m/the_angry_birds_movie_3) | $9.7m | new | $16.9m | 1 | 3.1k | Para. | 28% | 82% | 39 |\n| 6 | new | [Mr. Irrelevant](https://www.rottentomatoes.com/m/mr_irrelevant) | $9.5m | new | $9.5m | 1 | 2.5k | Para. | 89% | 96% | 62 |\n| 7 | – | [The Debut](https://www.rottentomatoes.com/m/the_debut_2026) | $8.0m | +3,012% | $9.2m | 3 | 1.2k | A24 | 92% | 87% | 80 |\n| 8 | 3 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $4.8m | −24% | $312.8m | 6 | 1.9k | Lionsgate | 66% | 93% | 55 |\n| – | 5 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $1.9m | −31% | $73.2m | 5 | 1.2k | Univ. | 36% | 85% | 39 |\n| – | 4 🔴⬇ | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $1.7m | −49% | $27.0m | 3 | 1.3k | Angel | 41% | 71% | 29 |\n\n_Prev = previous weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. The Numbers leaves ranks blank for Focker In-Law and Zero A.D.; they're listed by gross. Box office figures were re-checked this morning; Zero A.D.'s scores were checked this morning, and the other review scores are carried over from yesterday, Dec 31. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/25), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/)._",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "***Edward Scissorhands* and *The Nightmare Before Christmas* screenwriter Caroline Thompson dies at 70**",
+          "summary_md": "She died of ALS on Dec. 29 at her ranch in Santa Ynez, California.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/film/people-news/caroline-thompson-dead-nightmare-before-christmas-1236987097/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**Netflix and Skydance had a rough 2026 while Lionsgate and Starz soared**",
+          "summary_md": "Variety says Netflix was down 33.6% for the year and Skydance down 38.1% through the Dec. 30 close.",
+          "source": {
+            "name": "Variety",
+            "url": "https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "***Focker In-Law* reaches $74.2M domestic through Wednesday**",
+          "summary_md": "It earned $330,325 on Wednesday, Dec. 30, down 47% from the same day the previous week.",
+          "source": {
+            "name": "The Numbers on Focker In-Law",
+            "url": "https://www.the-numbers.com/movie/Focker-in-Law-%282026%29"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**TechCrunch looks at the AI projects and startups that shut down**",
+          "summary_md": "Its running list includes Character.ai's October bankruptcy and OpenAI-backed note-taking app Mem, which plans to close in January.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "**Woolworths says a cyberattack caused A$1 billion ($647M) in losses this month**",
+          "summary_md": "The Australian supermarket chain had to shut down its online operations after a breach affecting the data of 14 million customers.",
+          "source": {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cm933gg8dwl2o"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": "US stock markets are closed today for New Year's Day ([CNBC](https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html)). Current gold and major stock-mover data: not found.",
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Update: US close (Thu Dec 31, 3 PM CT): **S&P 500 −0.90% to 7,265.61, Nasdaq −0.96% to 24,493.17, Dow −0.88% to 49,520.78**",
+          "summary_md": "Stocks ended 2026 with a fourth straight daily loss; for the full year, the S&P 500 gained 6.1%, the Nasdaq 5.4% and the Dow 3%.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Update: Oil (Thu Dec 31): **Brent rose 7% and WTI rose nearly 6%**",
+          "summary_md": "Oil jumped after The New York Times reported the White House was weighing new strikes on Iran; today's oil prices were not found.",
+          "source": {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M3",
+          "headline_md": "Crypto (Coinbase spot, 5:16 AM CT): **Bitcoin $49,558.82, Ether $1,618.34**",
+          "summary_md": "Spot prices from Coinbase's public price API.",
+          "source": {
+            "name": "Coinbase",
+            "url": "https://api.coinbase.com/v2/prices/BTC-USD/spot"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No active NWS alerts for St. Peters or Berkeley, and NWS St. Louis lists no watches, warnings or advisories for Missouri or Illinois. It expects mild weather through next week, with drizzle Saturday night into Sunday and widespread rain (90%+ chance) Sunday night ([NWS St. Louis discussion](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD)).\n\n**Hourly chance of precipitation today (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 1% | 1% | 1% | 1% | 0% | 0% | 0% | 0% | 0% | 1% | 1% |\n| Berkeley | 1% | 1% | 1% | 1% | 0% | 0% | 0% | 1% | 1% | 1% | 1% | 1% | 1% | 0% | 0% | 0% | 1% | 1% | 1% |\n\n_Source: [api.weather.gov hourly forecast](https://api.weather.gov/), fetched 5:16 AM CT._",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters, MO**: mostly cloudy, high near 58°F, low tonight ~43°F",
+          "summary_md": "The chance of rain or snow is 1% today and tonight, with light southeast winds and no active alerts; patchy fog is possible late tonight after 5 AM.",
+          "source": {
+            "name": "NWS St. Peters",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley, MO**: mostly cloudy, high near 57°F, low tonight ~43°F",
+          "summary_md": "The chance of rain or snow is 1% today and tonight, with light southeast winds and no active alerts; patchy fog is possible late tonight after 4 AM.",
+          "source": {
+            "name": "NWS Berkeley",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**TechCrunch: \"AI is coming up with math that even experts find strange\"**",
+          "summary_md": "It explains the technique TechCrunch says OpenAI's agents used to tackle difficult math problems, including the Riemann hypothesis, and the dispute with Anthropic over who got there first.",
+          "source": {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
