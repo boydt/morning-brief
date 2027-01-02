@@ -1,0 +1,406 @@
+{
+  "date": "2027-01-02",
+  "title": "Morning Brief - Prem",
+  "intro_md": "Type \"more on G3\" (or any code) here, or tap More info on the brief page and paste the request here, and I'll dig into it.",
+  "sections": [
+    {
+      "id": "world",
+      "title": "World",
+      "icon": "🌍",
+      "body_md": null,
+      "items": [
+        {
+          "id": "W1",
+          "headline_md": "Update: **US and Israel launch airstrikes across Iran, reigniting the 10-month-old war**",
+          "summary_md": "Strikes hit about 30 Iranian cities and targeted Supreme Leader Mojtaba Khamenei (fate unknown), and Iran fired back at US and Israeli sites across the region; Trump has a press conference set for 8 AM CT today.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W2",
+          "headline_md": "**Cyprus issues an emergency alert as Greece sends a frigate to bolster its air defenses**",
+          "summary_md": "Cyprus told residents to limit movement and avoid military sites and crowds as the Middle East war reignites.",
+          "source": {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2027/01/02"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W3",
+          "headline_md": "**Ukraine says Russian attacks killed 16 during the New Year ceasefire**",
+          "summary_md": "Kyiv logged 9,775 violations of the 48-hour truce, Moscow claims 4,000+ Ukrainian violations, and a third truce is planned Jan 6-8 for Orthodox Christmas.",
+          "source": {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2027/01/02/ukraine-says-russian-attacks-killed-16-during-new-year-ceasefire"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W4",
+          "headline_md": "Update: **Cuba shows reporters the Havana drone site hit by US strikes, calling the drones 'defensive'**",
+          "summary_md": "Cuba says the site held up to 30 aerial and 50 naval drones, while newly declassified US intelligence warns Havana could put US interests at risk.",
+          "source": {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/c94ggked2rzjo"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "W5",
+          "headline_md": "**Colombian military strike kills 31 members of a drug-trafficking group**",
+          "summary_md": "President Abelardo De La Espriella, backed by Trump, has pledged a crackdown on traffickers since taking office in August.",
+          "source": {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2027/01/02"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "icon": "💼",
+      "body_md": null,
+      "items": [
+        {
+          "id": "B1",
+          "headline_md": "**Where the tariff refunds are going: debt paydown, cash piles, factories and some price cuts**",
+          "summary_md": "Axios looks at how companies are using the billions refunded after 2026's tariffs were struck down.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/business/2027/01/02"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "B2",
+          "headline_md": "**Pinterest Predicts 2027: Shrek aesthetics, pigeon-inspired makeup and pillow forts**",
+          "summary_md": "Pinterest's annual trend report says eccentric, self-expressive hobbies and looks will be in demand, a useful read for brand and ad planners.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/business/2027/01/02"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "Games & mobile",
+      "icon": "🎮",
+      "body_md": "No hyper-casual-specific news turned up in the last 24 hours.",
+      "items": [
+        {
+          "id": "G1",
+          "headline_md": "**Skyblivion, the fan remake of Oblivion in the Skyrim engine, launches March 20, 2027**",
+          "summary_md": "The date marks Oblivion's 21st anniversary, and the team released 30+ minutes of new footage in its final developer diary.",
+          "source": {
+            "name": "PC Gamer",
+            "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G2",
+          "headline_md": "**Sony sues the US government for a prompt tariff refund**",
+          "summary_md": "The Dec 28 suit at the Court of International Trade follows the Supreme Court striking down the 2025 tariffs, which Sony had blamed for a $50 PS5 price hike.",
+          "source": {
+            "name": "Kotaku",
+            "url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G3",
+          "headline_md": "**Like a Dragon creator Toshihiro Nagoshi breaks his silence after his studio's closure**",
+          "summary_md": "He apologized for not delivering Gang of Dragon after NetEase pulled funding, and said he'll return to his roots.",
+          "source": {
+            "name": "VGC",
+            "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "G4",
+          "headline_md": "**id Software and MachineGames confirm their next games, with Wolfenstein 3 on the way**",
+          "summary_md": "Xbox also launched Slaughter mode, an endless horde mode for Doom: The Dark Ages.",
+          "source": {
+            "name": "Polygon",
+            "url": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "emulation",
+      "title": "Video Game Emulation",
+      "icon": "🕹️",
+      "body_md": "Wii U lifter watch: no public repo or release from the r/decomps poster found today (a new GitHub repo called CafeRecomp claims to be a Wii U recomp tool but is empty, with 0 stars, so it's unverified). No credible GTA VI native-PC news, and no new PS5 or Switch 2 breakthroughs.",
+      "items": [
+        {
+          "id": "E1",
+          "headline_md": "**inFAMOUS (PS3) on PC (SamiEnazi's native port)** hits 248-278 fps at 1080p on an RTX 2070 Super",
+          "summary_md": "The static-recompilation port runs on Windows and Linux with no emulator, adding up to 4K, ultrawide and mouse aim; it's had six updates since launching Dec 29.",
+          "source": {
+            "name": "Digital Citizen",
+            "url": "https://www.digitalcitizen.life/infamous-unofficial-native-pc-port-240-fps-rtx-2070-super/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E2",
+          "headline_md": "**The Conduit (Wii) on PC (The Conduit Recomp)** reaches v0.3.0 with 60 fps and optional ray tracing",
+          "summary_md": "Victor Marcinschi's recomp turns the 2009 Wii shooter into a native 64-bit Windows program with mouse aim; you build it from your own copy.",
+          "source": {
+            "name": "CDRomance",
+            "url": "https://cdromance.com/news/the-conduit-leaves-the-wii-for-pc-with-an-unofficial-native-port-60-fps-and-ray-tracing"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E3",
+          "headline_md": "**Wii U emulation on iPhone, iPad and Apple TV (ManicEMU v2.1.1)** adds a new MeloCafe core",
+          "summary_md": "The release adds GamePad touch and motion, local multiplayer for up to 8, JIT and per-game patches, plus a Pokéwalker for iPhone and Apple Watch.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/Manic-EMU/ManicEMU/releases/tag/v2.1.1"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E4",
+          "headline_md": "Update: **PS3 games on PC (ps3recomp) v0.22.0** merges 67 pull requests",
+          "summary_md": "The RSX memory copy engine now works, fixing wrong textures and black foliage in games like Folklore and Gran Turismo 5.",
+          "source": {
+            "name": "GitHub",
+            "url": "https://github.com/sp00nznet/ps3recomp/releases/tag/v0.22.0"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "E5",
+          "headline_md": "**x86 games on RISC-V (Felix86 27.01)** doubles performance from a year ago",
+          "summary_md": "About 200 games are confirmed working, with up to 83% of native speed in benchmarks.",
+          "source": {
+            "name": "OSnews",
+            "url": "https://www.osnews.com/story/147404/felix86-27-01-released-now-runs-more-x86-games-on-risc-v-faster/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "movies",
+      "title": "Movies",
+      "icon": "🎬",
+      "body_md": "**Latest domestic weekend box office, Fri–Sun Dec 25–27, 2026 (The Numbers; final actuals, unchanged; New Year's weekend numbers arrive Sunday)**\n\n| # | Prev | Title | Wknd | Chg | Total | Wks | Thtrs | Dist | RT Crit | RT Aud | MC |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 1 ➖ | [Avengers: Doomsday](https://www.rottentomatoes.com/m/avengers_doomsday) | $117.6m | −68% | $637.0m | 2 | 4.0k | Disney | 39% | 79% | 38 |\n| 2 | new | [Jumanji: Open World](https://www.rottentomatoes.com/m/jumanji_open_world) | $55.6m | new | $55.6m | 1 | 3.8k | Sony | 41% | 78% | 43 |\n| 3 | 2 🔴⬇ | [Dune: Part Three](https://www.rottentomatoes.com/m/dune_part_three) | $39.0m | −50% | $155.8m | 2 | 3.6k | WB | 77% | 87% | 67 |\n| 4 | new | [Werwulf](https://www.rottentomatoes.com/m/werwulf) | $20.1m | new | $20.1m | 1 | 2.7k | Focus | 78% | 75% | 66 |\n| 5 | new | [The Angry Birds Movie 3](https://www.rottentomatoes.com/m/the_angry_birds_movie_3) | $9.7m | new | $16.9m | 1 | 3.1k | Para. | 28% | 82% | 39 |\n| 6 | new | [Mr. Irrelevant](https://www.rottentomatoes.com/m/mr_irrelevant) | $9.5m | new | $9.5m | 1 | 2.5k | Para. | 89% | 96% | 62 |\n| 7 | – | [The Debut](https://www.rottentomatoes.com/m/the_debut_2026) | $8.0m | +3,012% | $9.2m | 3 | 1.2k | A24 | 92% | 87% | 80 |\n| 8 | 3 🔴⬇ | [Sunrise on the Reaping](https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping) | $4.8m | −24% | $312.8m | 6 | 1.9k | Lionsgate | 66% | 93% | 55 |\n| – | 5 🔴⬇ | [Focker In-Law](https://www.rottentomatoes.com/m/focker_in_law) | $1.9m | −31% | $73.2m | 5 | 1.2k | Univ. | 36% | 85% | 39 |\n| – | 4 🔴⬇ | [Zero A.D.](https://www.rottentomatoes.com/m/zero_ad_the_birth_of_christ) | $1.7m | −49% | $27.0m | 3 | 1.3k | Angel | 41% | 71% | 29 |\n\n_Prev = previous weekend's rank; titles link to Rotten Tomatoes; RT Crit/RT Aud = Rotten Tomatoes critics/audience; MC = Metacritic. The Numbers leaves ranks blank for Focker In-Law and Zero A.D.; they're listed by gross. Box office figures re-checked this morning (Sat Jan 2); review scores carried over from the last two briefs. Sources: [The Numbers](https://www.the-numbers.com/box-office-chart/weekend/2026/12/25), [Rotten Tomatoes](https://www.rottentomatoes.com/), [Metacritic](https://www.metacritic.com/)._",
+      "items": [
+        {
+          "id": "V1",
+          "headline_md": "***Avengers: Doomsday* passed $700M domestic on Dec 30 and is tracking for 60M+ in its third weekend**",
+          "summary_md": "Day 13 matched Spider-Man: Brand New Day's pace and was three days faster than The Force Awakens.",
+          "source": {
+            "name": "Media Play News",
+            "url": "https://www.mediaplaynews.com/avengers-doomsday-poised-for-third-straight-weekend-win-as-new-years-box-office-remains-unchanged/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V2",
+          "headline_md": "**Vertical's horror thriller *Pendulum* is the weekend's only new wide release, on 1,187 screens**",
+          "summary_md": "GKIDS' *Look Back* also opened Jan 1, and A24's *The Debut* expands again Jan 8.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V3",
+          "headline_md": "**Luca Guadagnino's *Artificial* averaged $90,700 per theater in its 5-screen debut**",
+          "summary_md": "Neon's Andrew Garfield film about Sam Altman and OpenAI expands to more San Francisco-area screens.",
+          "source": {
+            "name": "The Numbers",
+            "url": "https://www.the-numbers.com/box-office-chart/weekend/2026/12/25"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "V4",
+          "headline_md": "**Deadline expects 2027 domestic box office around $9.5B, down from 2026's $10.5B record**",
+          "summary_md": "Gower Street projects $10.4B, with Avengers: Secret Wars vs. The Hunt for Gollum set for Dec 17.",
+          "source": {
+            "name": "Deadline",
+            "url": "https://deadline.com/2026/12/box-office-2027-preview-1237259239/"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI",
+      "icon": "🤖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "A1",
+          "headline_md": "**Anthropic says it 'unintentionally' sent Claude chat titles and some location data to fraud vendor Sift for 2+ years**",
+          "summary_md": "It's the second Claude privacy incident in a week, coming days after it removed a hidden device-tracking module from the desktop app.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "A2",
+          "headline_md": "**Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI models**",
+          "summary_md": "He told the FT development should stop until safety is addressed, but gave no timeline, and a pause would need a law Trump could veto.",
+          "source": {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech, app stores & ads",
+      "icon": "📱",
+      "body_md": null,
+      "items": [
+        {
+          "id": "T1",
+          "headline_md": "**Google raises Pixel 11 prices by up to $350**",
+          "summary_md": "The base Pixel 11 Pro goes from $1,099 to $1,199 and the 1TB model from $1,449 to $1,799, as AI demand squeezes memory supply.",
+          "source": {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "T2",
+          "headline_md": "**AdMob: Louisiana and Vermont opt-out signal rules take effect for ads starting Jan 1**",
+          "summary_md": "Google turns on restricted data processing for ad requests from those states when it receives Global Privacy Control signals, which can trim personalized-ad revenue there.",
+          "source": {
+            "name": "Google AdMob Help",
+            "url": "https://support.google.com/admob/answer/15269273?hl=en"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "title": "Markets",
+      "icon": "📈",
+      "body_md": "US stock and futures markets are closed for the weekend; no new session since Thursday's close (covered yesterday). Gold wasn't checked this morning.",
+      "items": [
+        {
+          "id": "M1",
+          "headline_md": "Oil (weekend trading, Sat morning CT): **US crude (WTI) jumped nearly 8% on IG's platform** after the Iran strikes",
+          "summary_md": "Traders are watching for Iranian attacks on regional energy sites, and the US suspended security support for ships crossing the Strait of Hormuz, per Bloomberg.",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "M2",
+          "headline_md": "Crypto (Coinbase spot, 5:09 AM CT): **Bitcoin $47,168.42, Ether $1,527.96**",
+          "summary_md": "Both are down from yesterday's 5:16 AM CT quotes ($49,558.82 and $1,618.34).",
+          "source": {
+            "name": "Coinbase",
+            "url": "https://www.coinbase.com/price/bitcoin"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Weather",
+      "icon": "🌤️",
+      "body_md": "No ice storm or tornado threat for the St. Louis area in the next 7 days (NWS/SPC): no active alerts for either point, temps stay above freezing all week, and SPC's only nearby severe risk is a Day 2 (Sun) marginal risk from northeast Texas into southwest Missouri, not St. Louis ([SPC Day 2](https://www.spc.noaa.gov/products/outlook/day2otlk.html), [NWS St. Louis discussion](https://forecast.weather.gov/product.php?site=LSX&issuedby=LSX&product=AFD)). Heads-up: widespread showers (90%+ chance) Sunday night.\n\n**Hourly chance of precipitation today, Sat Jan 2 (CT)**\n\n| City | 5a | 6a | 7a | 8a | 9a | 10a | 11a | 12p | 1p | 2p | 3p | 4p | 5p | 6p | 7p | 8p | 9p | 10p | 11p |\n|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|\n| St. Peters | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n| Berkeley | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |\n\n_Source: [NWS api.weather.gov hourly forecast](https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299), fetched 5:09 AM CT._",
+      "items": [
+        {
+          "id": "X1",
+          "headline_md": "**St. Peters, MO**: mostly cloudy, high near 52°F, low tonight around 40°F",
+          "summary_md": "Rain chance is 0% today and 8% tonight, with an east wind of 6-14 mph. There are no alerts; drizzle is possible Sunday (45%) and showers are likely Sunday night (95%).",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7875&lon=-90.6299"
+          },
+          "details_md": null,
+          "details_updated": null
+        },
+        {
+          "id": "X2",
+          "headline_md": "**Berkeley, MO**: mostly cloudy, high near 51°F, low tonight around 39°F",
+          "summary_md": "Rain chance is 0% today and 5% tonight, with an east-southeast wind of 8-15 mph. There are no alerts; drizzle is possible Sunday (44%) and showers are likely Sunday night (100%).",
+          "source": {
+            "name": "NWS",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=38.7545&lon=-90.3312"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    },
+    {
+      "id": "worth-reading",
+      "title": "Worth reading in full",
+      "icon": "📖",
+      "body_md": null,
+      "items": [
+        {
+          "id": "R1",
+          "headline_md": "**Axios: \"The AI outlook IS the economic outlook\"**",
+          "summary_md": "Neil Irwin boils 2027's economy down to three AI questions: whether the boom keeps going, how fast it disrupts jobs, and how big its risks get.",
+          "source": {
+            "name": "Axios",
+            "url": "https://www.axios.com/business/2027/01/02"
+          },
+          "details_md": null,
+          "details_updated": null
+        }
+      ]
+    }
+  ]
+}
